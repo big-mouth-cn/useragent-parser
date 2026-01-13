@@ -1,4 +1,4 @@
-华为智选手机型号汇总
+华为智选设备型号汇总
 U-MAGIC 优畅享
 优畅享 20 Plus:
 VP001: 优畅享 20 Plus 5G
@@ -26,14 +26,16 @@ TYH631M: 麦芒 20 5G
 TYH632M: 麦芒 A20 5G
 麦芒 30:
 TYH641M: 麦芒 30 5G
+麦芒 40:
+TYH651M-02: 麦芒 40 5G
 NZONE
-NZONE S7:
+NZONE S7 (Giant):
 SP100: NZONE S7 5G
-NZONE S7 Pro:
+NZONE S7 Pro (Coco):
 SP200: NZONE S7 Pro 5G
-NZONE S7 Pro+:
+NZONE S7 Pro+ (Monica):
 SP300: NZONE S7 Pro+ 5G
-NZONE 50 Pro:
+NZONE 50 Pro (Ballon):
 SP210 SP210T: NZONE 50 Pro 5G
 Hi nova
 Hi nova 9:
@@ -54,6 +56,8 @@ Hi nova 11:
 MIZ-BD00: Hi nova 11 5G
 Hi nova 12 SE:
 SUP-BD00: Hi nova 12 SE 5G
+Hi nova 12z:
+SPR-BD00: Hi nova 12z 5G
 雷鸟 FFALCON
 雷鸟 FF1:
 F810: 雷鸟 FF1 5G
@@ -78,4 +82,32 @@ MKY-AN20: Hi 畅享 70 5G / Hi 畅享 70m 5G
 Hi 畅享 70 Pro:
 BAL-AN20: Hi 畅享 70 Pro 5G
 Hi 畅享 70 Plus (Jerry):
-JEY-AN00: Hi 畅享 70 Plus
+JEY-AN00: Hi 畅享 70 Plus 5G
+Hi 畅享 80 / Hi 畅享 80S (Jiaolong):
+JLG-AN00: Hi 畅享 80 5G / Hi 畅享 80S 5G
+Hi 畅享 80 GT (Jiaolong):
+JLG-AN80: Hi 畅享 80 GT 5G
+Hi 畅享 80 Pro:
+SHR-AN00: Hi 畅享 80 Pro 5G
+Hi 畅享 80 Plus:
+SNP-AN00: Hi 畅享 80 Plus 5G
+WIKO X70:
+CHE-AN00: WIKO X70
+Hi MatePad:
+BRO-W00: Hi MatePad
+Hi MateBook 14:
+MASH-16: Hi MateBook 14 (16GB 内存)
+MASH-32: Hi MateBook 14 (32GB 内存)
+MASI-16: Hi MateBook 14 酷睿 Ultra 2 (16GB 内存) (方形键盘)
+MASC-24: Hi MateBook 14 酷睿 Ultra 2 (24GB 内存) (圆形键盘)
+MASC-32: Hi MateBook 14 酷睿 Ultra 2 (32GB 内存) (圆形键盘)
+MNCAA-16: Hi MateBook 14 锐龙 200 (16GB 内存) (方形键盘)
+MNCAA-32: Hi MateBook 14 锐龙 200 (32GB 内存) (方形键盘)
+MNCAC-32: Hi MateBook 14 锐龙 200 (32GB 内存) (圆形键盘)
+Hi MateBook D 14:
+LYOI-16: Hi MateBook D 14 (16GB 内存)
+LYOI-32: Hi MateBook D 14 (32GB 内存)
+Hi MateBook D 16:
+NICG-16: Hi MateBook D 16 (13 代酷睿) (16GB 内存)
+NICI-16: Hi MateBook D 16 (16GB 内存)
+NICI-32: Hi MateBook D 16 (32GB 内存)

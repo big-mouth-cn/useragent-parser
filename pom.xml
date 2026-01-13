@@ -4,7 +4,7 @@
 
     <groupId>io.github.big-mouth-cn</groupId>
     <artifactId>useragent-parser</artifactId>
-    <version>20241212</version>
+    <version>20260113</version>
     <packaging>jar</packaging>
 
     <name>useragent-parser</name>

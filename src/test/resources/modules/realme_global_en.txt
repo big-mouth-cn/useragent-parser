@@ -88,6 +88,8 @@ realme 11 Pro 5G:
 RMX3771: realme 11 Pro 5G
 realme 11 Pro+ 5G:
 RMX3741: realme 11 Pro+ 5G
+realme 12:
+RMX3871: realme 12 4G
 realme 12 5G:
 RMX3999: realme 12 5G
 realme 12x 5G:
@@ -98,14 +100,44 @@ realme 12 Pro 5G (coffee-a):
 RMX3842: realme 12 Pro 5G
 realme 12 Pro+ 5G (coffee):
 RMX3840: realme 12 Pro+ 5G
+realme 13:
+RMX3871: realme 13 4G
 realme 13 5G:
 RMX3951: realme 13 5G
 realme 13+ 5G:
 RMX5000: realme 13+ 5G
-realme 13 Pro 5G:
-RMX3990: realme 13 Pro 5G
+realme 13 Pro 5G / realme 14 Pro Lite 5G:
+RMX3990: realme 13 Pro 5G / realme 14 Pro Lite 5G
 realme 13 Pro+ 5G:
 RMX3921: realme 13 Pro+ 5G
+realme 14 5G (dongfeng):
+RMX5070: realme 14 5G Global
+realme 14x 5G:
+RMX3940: realme 14x 5G India
+RMX3943: realme 14x 5G Global
+realme 14T 5G (dongfeng):
+RMX5074: realme 14T 5G Global
+RMX5078: realme 14T 5G India
+realme 14 Pro 5G:
+RMX5056: realme 14 Pro 5G India
+RMX5057: realme 14 Pro 5G Global
+realme 14 Pro+ 5G (piaget):
+RMX5051: realme 14 Pro+ 5G India
+RMX5054: realme 14 Pro+ 5G Global
+realme 15 5G:
+RMX5106: realme 15 5G
+realme 15 Pro 5G (neutron):
+RMX5101: realme 15 Pro 5G
+realme 15T 5G (chopard):
+RMX5111: realme 15T 5G
+realme 15 Lite 5G:
+RMX5000: realme 15 Lite 5G
+realme 15x 5G:
+RMX5250: realme 15x 5G
+realme 16 Pro 5G:
+RMX5120: realme 16 Pro 5G
+realme 16 Pro+ 5G:
+RMX5131: realme 16 Pro+ 5G
 X series
 realme X:
 RMX1901: realme X
@@ -148,14 +180,18 @@ RMX3301: realme GT 2 Pro 5G
 realme GT NEO 3:
 RMX3561: realme GT NEO 3
 RMX3563: realme GT NEO 3 150W
-realme GT NEO 3T:
+realme GT NEO 3T (spartan):
 RMX3371: realme GT NEO 3T
-realme GT 3 (senna-C):
+realme GT 3 (senna-c):
 RMX3709: realme GT 3 240W
 realme GT 6:
 RMX3851: realme GT 6
 realme GT 6T:
 RMX3853: realme GT 6T
+realme GT 7 (cayman-b):
+RMX5061: realme GT 7
+realme GT 7T (brz-b):
+RMX5085: realme GT 7T
 realme GT 7 Pro:
 RMX5011: realme GT 7 Pro
 C series
@@ -213,6 +249,8 @@ RMX3760: realme C53 Global
 RMX3762: realme C53 India
 realme C55:
 RMX3710: realme C55
+realme C60:
+RMX3834: realme C60
 realme C61:
 RMX3939 RMX3930: realme C61 Global
 RMX3933: realme C61 India
@@ -222,16 +260,34 @@ RMX3950: realme C63 5G
 realme C65:
 RMX3910: realme C65
 RMX3997: realme C65 5G
+realme C65s:
+RMX3939: realme C65s
 realme C67:
 RMX3890: realme C67
 RMX3782: realme C67 5G
+realme C71:
+RMX5303: realme C71
+realme C73:
+RMX3945: realme C73 5G
 realme C75:
 RMX3941: realme C75
+RMX3943: realme C75 5G India
+RMX3963: realme C75 5G Global
+realme C75x:
+RMX5020: realme C75x
+realme C85:
+RMX5253: realme C85 5G
+realme C85 Pro:
+RMX5555: realme C85 Pro
 Note series
 realme Note 50:
 RMX3834: realme Note 50
 realme Note 60:
 RMX3933: realme Note 60
+realme Note 60x:
+RMX3938: realme Note 60x
+realme Note 70 / realme Note 70T:
+RMX5313: realme Note 70 / realme Note 70T
 U series
 realme U1:
 RMX1831 RMX1833: realme U1
@@ -244,6 +300,22 @@ realme P1 Speed:
 RMX5004: realme P1 Speed 5G
 realme P2 Pro:
 RMX3987: realme P2 Pro 5G
+realme P3 (dongfeng):
+RMX5070 RMX5079: realme P3 5G
+realme P3x:
+RMX3944: realme P3x 5G
+realme P3 Pro:
+RMX5032: realme P3 Pro 5G
+realme P3 Ultra:
+RMX5030 RMX5031: realme P3 Ultra 5G
+realme P3 Lite:
+RMX3943: realme P3 Lite 5G
+realme P4:
+RMX5110: realme P4 5G
+realme P4 Pro:
+RMX5116: realme P4 Pro 5G
+realme P4x:
+RMX5108: realme P4x 5G
 Narzo series
 realme Narzo (nemo):
 RMX2002: realme Narzo Indonesia
@@ -308,6 +380,16 @@ realme NARZO 70x:
 RMX3998: realme NARZO 70x 5G
 realme NARZO 70 Turbo:
 RMX5003: realme NARZO 70 Turbo 5G
+realme NARZO 80 Pro:
+RMX5033: realme NARZO 80 Pro 5G
+realme NARZO 80x:
+RMX3944: realme NARZO 80x 5G
+realme NARZO 80 Lite:
+RMX3945: realme NARZO 80 Lite 5G
+realme NARZO 90 (chopard):
+RMX5111: realme NARZO 90 5G
+realme NARZO 90x:
+RMX5264: realme NARZO 90x 5G
 Tablets
 realme Pad:
 RMP2102: realme Pad LTE
@@ -321,3 +403,5 @@ RMP2108: realme Pad X Wi-Fi
 realme Pad 2:
 RMP2204: realme Pad 2 LTE
 RMP2205: realme Pad 2 Wi-Fi
+realme Pad 2 Lite:
+RMP2402: realme Pad 2 Lite

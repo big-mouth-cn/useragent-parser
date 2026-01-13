@@ -129,15 +129,15 @@ M2101K9R: 小米 11 Lite 5G 日本版
 [K9A] 小米 11 Lite (courbet):
 M2101K9AG: 小米 11 Lite 4G 国际版
 M2101K9AI: 小米 11 Lite 4G 印度版
-[K9D] Xiaomi 11 青春活力版 / Xiaomi 11 Lite 5G NE (lisa):
+[K9D] Xiaomi 11 青春活力版 / Xiaomi 11 Lite 5G NE / Xiaomi 11 Lite NE 5G (lisa):
 2107119DC: Xiaomi 11 青春活力版 国行版
 2109119DG: Xiaomi 11 Lite 5G NE 国际版
 2109119DI: Xiaomi 11 Lite NE 5G 印度版
-[K11] 小米 11i (haydn):
+[K11] 小米 11i (haydn) (haydnpro):
 M2012K11G: 小米 11i 国际版
-[K11A] 小米 11X (aliothin):
+[K11A] 小米 11X (alioth) (aliothin):
 M2012K11AI: 小米 11X 印度版
-[K11] 小米 11X Pro (haydnin):
+[K11] 小米 11X Pro (haydn) (haydnin):
 M2012K11I: 小米 11X Pro 印度版
 [K11R] Xiaomi 11T (agate) (amber):
 21081111RG: Xiaomi 11T 国际版
@@ -221,6 +221,33 @@ A402XM: Xiaomi 14T Pro 日本版 (SoftBank)
 24129PN74I: Xiaomi 15 印度版
 [O2] Xiaomi 15 Pro (haotian):
 2410DPN6CC: Xiaomi 15 Pro
+[O1] Xiaomi 15 Ultra (xuanyuan):
+25019PNF3C: Xiaomi 15 Ultra 国行版
+25010PN30C: Xiaomi 15 Ultra 双卫星版 国行版
+25010PN30G: Xiaomi 15 Ultra 国际版
+25010PN30I: Xiaomi 15 Ultra 印度版
+[O2S] Xiaomi 15S Pro (dijun):
+25042PN24C: Xiaomi 15S Pro
+[O12A] Xiaomi 15T (goya):
+25069PTEBG: Xiaomi 15T 国际版
+[O12U] Xiaomi 15T Pro (klimt):
+2506BPN68G: Xiaomi 15T Pro 国际版
+2506BPN68R: Xiaomi 15T Pro 日本版 (无锁)
+[P3] Xiaomi 17 (pudding):
+25113PN0EC: Xiaomi 17 国行版
+25113PN0EG: Xiaomi 17 国际版
+25113PN0EI: Xiaomi 17 印度版
+[Q200] Xiaomi 17 Pro (pandora):
+25098PN5AC: Xiaomi 17 Pro
+[P2] Xiaomi 17 Pro Max (popsicle):
+2509FPN0BC: Xiaomi 17 Pro Max
+[P1] Xiaomi 17 Ultra (nezha):
+2512BPNDAC: Xiaomi 17 Ultra 国行版
+2512BPNDAG: Xiaomi 17 Ultra 国际版
+2512BPNDAI: Xiaomi 17 Ultra 印度版
+[P1S] Xiaomi 17 Ultra by Leica / Leitzphone powered by Xiaomi (nezha):
+25128PNA1C: Xiaomi 17 Ultra by Leica 国行版
+25128PNA1G: Leitzphone powered by Xiaomi 国际版
 小米 Note 系列
 [X5] 小米 Note (virgo):
 2014616: 小米 Note 双网通版
@@ -274,9 +301,11 @@ M2011J18C: MIX FOLD 小米折叠屏手机
 [N8] Xiaomi MIX Flip (ruyi):
 2405CPX3DC: Xiaomi MIX Flip 国行版
 2405CPX3DG: Xiaomi MIX Flip 国际版
+[O8] Xiaomi MIX Flip 2 (bixi):
+2505APX7BC: Xiaomi MIX Flip 2 国行版
 小米 Max 系列
 [B3] 小米 Max (hydrogen):
-2016001: 小米 Max 标准版 全网通版
+2016001: 小米 Max 标准版 国行版
 2016002: 小米 Max 标准版 国际版
 [B3_PRO] 小米 Max (helium):
 2016007: 小米 Max 高配版
@@ -308,6 +337,8 @@ M1910F4E: 小米 CC9 Pro
 23046PNC9C: Xiaomi Civi 3
 [N9] Xiaomi Civi 4 Pro (chenfeng):
 24053PY09C: Xiaomi Civi 4 Pro
+[O9] Xiaomi Civi 5 Pro (luming):
+25067PYE3C: Xiaomi Civi 5 Pro
 小米 Play 系列
 [F9] 小米 Play (lotus):
 M1901F9E: 小米 Play 全网通版
@@ -362,7 +393,20 @@ M2105K81C: 小米平板 5 Pro 5G
 [O81] Xiaomi Pad 7 Pro (muyu):
 24091RPADC: Xiaomi Pad 7 Pro 国行版
 24091RPADG: Xiaomi Pad 7 Pro 国际版
-红米 / Redmi 数字系列
+[O80] Xiaomi Pad 7 Ultra (jinghu):
+25032RP42C: Xiaomi Pad 7 Ultra
+[O81A] Xiaomi Pad 7S Pro 12.5 (violin):
+25053RP5CC: Xiaomi Pad 7S Pro 12.5
+[O88] Xiaomi Pad Mini (turner):
+25079RPDCG: Xiaomi Pad Mini 国际版
+[P82] Xiaomi Pad 8 (yupei):
+25097RP43C: Xiaomi Pad 8 国行版
+25097RP43G: Xiaomi Pad 8 国际版
+25097RP43I: Xiaomi Pad 8 印度版
+[P81] Xiaomi Pad 8 Pro (piano):
+25091RP04C: Xiaomi Pad 8 Pro 国行版
+25091RP04G: Xiaomi Pad 8 Pro 国际版
+红米 / REDMI 数字系列
 [H2TD] 红米手机 (wt93007) (HM2013022):
 2013022: 红米手机 移动版
 [H2W] 红米手机 (wt98007) (HM2013023):
@@ -561,17 +605,18 @@ A401XM: Redmi 12 5G 日本版 (SoftBank)
 2212ARNC4L: Redmi 12C 拉美版 / 日本版
 [C3TN] Redmi 12C (earth) (aether):
 22126RN91Y: Redmi 12C 国际版 (NFC)
-[N19A] Redmi 13 (moon) (tides):
-2404ARN45A: Redmi 13 国际版
+[N19A] Redmi 13 / REDMI 13x (moon) (tides):
+2404ARN45A: Redmi 13 国际版 / REDMI 13x 国际版
 2404ARN45I: Redmi 13 印度版
-[N19L] Redmi 13 (moon) (tides):
-24049RN28L: Redmi 13 拉美版
-[N19E] Redmi 13 (moon):
-24040RN64Y: Redmi 13 国际版 (NFC)
+[N19L] Redmi 13 / REDMI 13x (moon) (tides):
+24049RN28L: Redmi 13 拉美版 / REDMI 13x 拉美版
+[N19E] Redmi 13 / REDMI 13x (moon):
+24040RN64Y: Redmi 13 国际版 (NFC) / REDMI 13x 国际版 (NFC)
 [N19] Redmi 13 5G (breeze):
 2406ERN9CI: Redmi 13 5G 印度版
-[C3U] Redmi 13C (gale):
+[C3UA] Redmi 13C (gale):
 23106RN0DA: Redmi 13C 国际版
+[C3U] Redmi 13C (gale):
 2311DRN14I: Redmi 13C 印度版
 [C3UL] Redmi 13C (gale):
 23100RN82L: Redmi 13C 拉美版
@@ -589,9 +634,37 @@ A401XM: Redmi 12 5G 日本版 (SoftBank)
 2409BRN2CL: Redmi 14C 拉美版 / 日韩版
 [C3N] Redmi 14C (lake):
 2409BRN2CY: Redmi 14C 国际版 (NFC)
-[C3F] Redmi 14R 5G (flame):
-2411DRN47C: Redmi 14R 5G
-红米 / Redmi Note 系列
+[C3F] Redmi 14C 5G (flame) (blaze):
+2411DRN47G: Redmi 14C 5G 国际版
+2411DRN47R: Redmi 14C 5G 日本版
+[C3F] Redmi 14C 5G / Redmi 14R 5G (flame):
+2411DRN47C: Redmi 14R 5G 国行版
+2411DRN47I: Redmi 14C 5G 印度版
+[O19A] REDMI 15 (creek):
+25062RN2DA: REDMI 15 国际版
+25062RN2DY: REDMI 15 国际版 (NFC)
+25062RN2DE: REDMI 15 欧洲版
+25062RN2DL: REDMI 15 拉美版
+[O19] REDMI 15 5G (spring):
+25057RN09G: REDMI 15 5G 国际版
+25057RN09E: REDMI 15 5G 欧洲版
+25057RN09I: REDMI 15 5G 印度版
+25057RN09R: REDMI 15 5G 日本版 (无锁)
+A501XM: REDMI 15 5G 日本版 (SoftBank)
+[P15A] REDMI 15C (dew):
+25078RA3EA: REDMI 15C 国际版
+25078RA3EY: REDMI 15C 国际版 (NFC)
+25078RA3EE: REDMI 15C 欧洲版
+25078RA3EL: REDMI 15C 拉美版
+[P15] REDMI 15C 5G (tornado):
+2508CRN2BC: REDMI 15C 5G 国行版
+2508CRN2BG: REDMI 15C 5G 国际版
+2508CRN2BE: REDMI 15C 5G 欧洲版
+2508CRN2BI: REDMI 15C 5G 印度版
+2508CRN2BR: REDMI 15C 5G 日本版
+[P15X] REDMI 15R 5G (tornado):
+25082RNC1C: REDMI 15R 5G
+红米 / REDMI Note 系列
 [H3W] 红米 Note (lcsh92_wet_gb9):
 2014018: 红米 Note 联通 3G 标准版
 2013121: 红米 Note 联通 3G 增强版
@@ -830,10 +903,12 @@ M2104K10AC: Redmi Note 10 Pro 5G 国行版
 [N6] Redmi Note 13 Pro (emerald):
 23117RA68G: Redmi Note 13 Pro 国际版
 [N16] Redmi Note 13 Pro (garnet):
-2312DRA50C 2312CRAD3C: Redmi Note 13 Pro 国行版
+2312DRA50C : Redmi Note 13 Pro 国行版 (LPDDR4x + UFS 2.2)
 2312DRA50G: Redmi Note 13 Pro 5G 国际版
 2312DRA50I: Redmi Note 13 Pro 5G 印度版
 XIG05: Redmi Note 13 Pro 5G 日本版 (KDDI)
+[N16S] Redmi Note 13 Pro (garnet):
+2312CRAD3C: Redmi Note 13 Pro 国行版 (LPDDR5 + UFS 3.1)
 [N16U] Redmi Note 13 Pro+ (zircon):
 23090RA98C: Redmi Note 13 Pro+ 国行版
 23090RA98G: Redmi Note 13 Pro+ 5G 国际版
@@ -843,11 +918,18 @@ XIG05: Redmi Note 13 Pro 5G 日本版 (KDDI)
 2406ERN9CC: Redmi Note 13R
 [N17A] Redmi Note 13R Pro (gold):
 2311FRAFDC: Redmi Note 13R Pro
-[O17] Redmi Note 14 5G (beryl):
+[O7] Redmi Note 14 (tanzanite):
+24117RN76G: Redmi Note 14 国际版
+24117RN76E: Redmi Note 14 欧洲版
+24117RN76L: Redmi Note 14 拉美版
+24117RN76O: Redmi Note 14 国际版 (NFC)
+[O17] Redmi Note 14 5G / Redmi Note 14 SE 5G (beryl):
 24094RAD4C: Redmi Note 14 5G 国行版
-24094RAD4I: Redmi Note 14 5G 印度版
+24094RAD4I: Redmi Note 14 5G 印度版 / Redmi Note 14 SE 5G 印度版
 [O17] Redmi Note 14 5G (beryl) (citrine):
 24094RAD4G: Redmi Note 14 5G 国际版
+[N6R] Redmi Note 14S (emerald):
+2502FRA65G: Redmi Note 14S 国际版
 [O6] Redmi Note 14 Pro (obsidian):
 24116RACCG: Redmi Note 14 Pro 国际版
 [O16] Redmi Note 14 Pro (malachite):
@@ -858,6 +940,30 @@ XIG05: Redmi Note 13 Pro 5G 日本版 (KDDI)
 24115RA8EC: Redmi Note 14 Pro+ 国行版
 24115RA8EG: Redmi Note 14 Pro+ 5G 国际版
 24115RA8EI: Redmi Note 14 Pro+ 5G 印度版
+[P7] REDMI Note 15 (spinel):
+2510DRA23G: REDMI Note 15 国际版
+2510DRA23E: REDMI Note 15 欧洲版
+2510DRA23L: REDMI Note 15 拉美版
+[P17] REDMI Note 15 (kunzite):
+25098RA98C: REDMI Note 15 国行版
+25098RA98G: REDMI Note 15 5G 国际版
+25098RA98E: REDMI Note 15 5G 欧洲版
+25098RA98I: REDMI Note 15 5G 印度版
+[P6] REDMI Note 15 Pro (charoite):
+25100RA69G: REDMI Note 15 Pro 国际版
+[P16] REDMI Note 15 Pro (lapis):
+25080RABDC: REDMI Note 15 Pro 国行版
+25080RABDG: REDMI Note 15 Pro 5G 国际版
+25080RABDI: REDMI Note 15 Pro 5G 印度版
+25080RABDR: REDMI Note 15 Pro 5G 日本版
+[P16U] REDMI Note 15 Pro+ (flourite):
+2510ERA8BC: REDMI Note 15 Pro+ 国行版
+2510ERA8BG: REDMI Note 15 Pro+ 5G 国际版
+2510ERA8BI: REDMI Note 15 Pro+ 5G 印度版
+[P16US] REDMI Note 15 Pro+ (flourite):
+25104RADAC: REDMI Note 15 Pro+ 卫星消息版
+[O19] REDMI Note 15R (spring):
+25057RA09C: REDMI Note 15R
 Redmi X 系列
 [J7A] Redmi 10X 5G (atom):
 M2004J7AC: Redmi 10X 5G
@@ -865,10 +971,14 @@ M2004J7AC: Redmi 10X 5G
 M2004J7BC: Redmi 10X Pro 5G
 [J15S] Redmi 10X 4G (merlin):
 M2003J15SC: Redmi 10X 4G
-Redmi Turbo 系列
+REDMI Turbo 系列
 [N16T] Redmi Turbo 3 (peridot):
 24069RA21C: Redmi Turbo 3
-Redmi K 系列
+[O10S] REDMI Turbo 4 (rodin):
+24129RT7CC: REDMI Turbo 4
+[O10U] REDMI Turbo 4 Pro (onyx):
+25053RT47C: REDMI Turbo 4 Pro
+REDMI K 系列
 [F10] Redmi K20 (davinci):
 M1903F10A: Redmi K20 全网通版
 M1903F10C: Redmi K20 运营商全网通版
@@ -899,8 +1009,10 @@ M2006J10C: Redmi K30 至尊纪念版
 M2007J3SC: Redmi K30S 至尊纪念版
 [K11A] Redmi K40 (alioth):
 M2012K11AC: Redmi K40
-[K11] Redmi K40 Pro / Redmi K40 Pro+ (haydn):
-M2012K11C: Redmi K40 Pro / Redmi K40 Pro+
+[K11] Redmi K40 Pro (haydn):
+M2012K11C: Redmi K40 Pro
+[K11] Redmi K40 Pro+ (haydn) (haydnpro):
+M2012K11C: Redmi K40 Pro+
 [K10] Redmi K40 游戏增强版 (ares):
 M2012K10C: Redmi K40 游戏增强版
 [L11R] Redmi K40S (munch):
@@ -935,8 +1047,17 @@ M2012K10C: Redmi K40 游戏增强版
 24117RK2CC: REDMI K80
 [O11U] REDMI K80 Pro (miro):
 24122RKC7C: REDMI K80 Pro
+[O11US] REDMI K80 Pro 冠军版 (miro):
 24127RK2CC: REDMI K80 Pro 冠军版
-其他红米 Redmi 手机
+[O12] REDMI K80 至尊版 (dali):
+25060RK16C: REDMI K80 至尊版
+[P11] REDMI K90 (annibale):
+2510DRK44C: REDMI K90
+[P11U] REDMI K90 Pro Max (myron):
+25102RKBEC: REDMI K90 Pro Max
+[P11UIP] REDMI K90 Pro Max (myron):
+25102RK69C: REDMI K90 Pro Max 冠军版
+其他 REDMI 手机
 [H3C] 红米 Pro (omega):
 2016020: 红米 Pro 标准版
 2016021: 红米 Pro 高配版 / 尊享版
@@ -981,7 +1102,11 @@ M1903C3GI: Redmi Go 印度版
 2409BRN2CG: Redmi A3 Pro 国际版
 [C3F2] Redmi A4 5G (warm):
 24116RNC1I: Redmi A4 5G 印度版
-Redmi 平板
+[C3Z] REDMI A5 (serenity):
+25028RN03G 25028RN03A 25028RN03Y: REDMI A5 国际版
+25028RN03I: REDMI A5 印度版
+25028RN03L: REDMI A5 拉美版
+REDMI 平板
 [L83] Redmi Pad (yunluo):
 22081283C: Redmi Pad 国行版
 22081283G: Redmi Pad 国际版
@@ -1005,6 +1130,26 @@ Redmi 平板
 [N85X] Redmi Pad SE 8.7 4G (spark):
 24076RP19G: Redmi Pad SE 8.7 4G 国际版
 24076RP19I: Redmi Pad SE 4G 印度版
+[O84] REDMI Pad 2 (taiko):
+25040RP0AC: REDMI Pad 2 国行版
+25040RP0AG: REDMI Pad 2 国际版
+25040RP0AI: REDMI Pad 2 印度版
+25040RP0AE: REDMI Pad 2 欧洲版
+25040RP0AL: REDMI Pad 2 拉美版
+[O84X] REDMI Pad 2 4G (koto):
+2505DRP06G: REDMI Pad 2 4G 国际版
+2505DRP06I: REDMI Pad 2 4G 印度版
+2505DRP06E: REDMI Pad 2 4G 欧洲版
+[P83] REDMI Pad 2 Pro (flute):
+25099RP13C: REDMI Pad 2 Pro 国行版
+25099RP13G: REDMI Pad 2 Pro 国际版
+25099RP13I: REDMI Pad 2 Pro 印度版
+[P83X] REDMI Pad 2 Pro 5G (organ):
+2509BRP2DC: REDMI Pad 2 Pro 5G 国行版
+2509BRP2DG: REDMI Pad 2 Pro 5G 国际版
+2509BRP2DI: REDMI Pad 2 Pro 5G 印度版
+[O88] REDMI K Pad (turner):
+25079RPDCC: REDMI K Pad
 POCO 手机
 [E10] POCO F1 (beryllium):
 M1805E10A: POCO F1
@@ -1017,7 +1162,7 @@ M2104K10I: POCO F3 GT 印度版
 [L11R] POCO F4 (munch):
 22021211RG: POCO F4 国际版
 22021211RI: POCO F4 印度版
-[L10] POGO F4 GT (ingres):
+[L10] POCO F4 GT (ingres):
 21121210G: POCO F4 GT 国际版
 [M16T] POCO F5 (marble):
 23049PCD8G: POCO F5 国际版
@@ -1030,6 +1175,17 @@ M2104K10I: POCO F3 GT 印度版
 24069PC21I: POCO F6 印度版
 [N11] POCO F6 Pro (vermeer):
 23113RKC6G: POCO F6 Pro 国际版
+[O10U] POCO F7 (onyx):
+25053PC47G: POCO F7 国际版
+25053PC47I: POCO F7 印度版
+[O11] POCO F7 Pro (zorn):
+24117RK2CG: POCO F7 Pro 国际版
+[O11U] POCO F7 Ultra (miro):
+24122RKC7G: POCO F7 Ultra 国际版
+[P11] POCO F8 Pro (annibale):
+2510DPC44G: POCO F8 Pro 国际版
+[P11U] POCO F8 Ultra (myron):
+25102PCBEG: POCO F8 Ultra 国际版
 [G7B] POCO X2 (phoenixin):
 M1912G7BI: POCO X2 印度版
 [J20C] POCO X3 (surya) (karna):
@@ -1102,8 +1258,6 @@ M2103K19PI: POCO M3 Pro 5G 印度版
 2207117BPG: POCO M5s 国际版
 [N19AP] POCO M6 (moon):
 2404APC5FG: POCO M6 国际版
-[N19AP] POCO M6 (moon) (tides):
-2404APC5FI: POCO M6 印度版
 [C3VP] POCO M6 5G (air):
 23128PC33I: POCO M6 5G 印度版
 [N19P] POCO M6 Plus 5G (breeze):
@@ -1112,10 +1266,20 @@ M2103K19PI: POCO M3 Pro 5G 印度版
 2312FPCA6G: POCO M6 Pro 国际版
 [M19P] POCO M6 Pro 5G (sky):
 23076PC4BI: POCO M6 Pro 5G 印度版
+[O19AP] POCO M7 (creek):
+25062PC34G: POCO M7 国际版
+25062PC34E: POCO M7 欧洲版
 [C3FP] POCO M7 5G (flame):
 24108PCE2I: POCO M7 5G 印度版
+[O19] POCO M7 Plus 5G (spring):
+25057PC09I: POCO M7 Plus 5G 印度版
 [O17P] POCO M7 Pro 5G (beryl) (citrine):
 2409FPCC4G: POCO M7 Pro 5G 国际版
+[P17] POCO M8 5G (kunzite):
+25118PC98G: POCO M8 5G 国际版
+25118PC98I: POCO M8 5G 印度版
+[P16U] POCO M8 Pro 5G (flourite):
+2510EPC8BG: POCO M8 Pro 5G 国际版
 [C3M] POCO C3 (angelicain):
 M2006C3MI: POCO C3 印度版
 [C3M2] POCO C31 (angelicain):
@@ -1138,19 +1302,34 @@ M2006C3MI: POCO C3 印度版
 2310FPCA4G: POCO C65 国际版
 [C3UP] POCO C65 (gale):
 2310FPCA4I: POCO C65 印度版
+[C3Z] POCO C71 (serenity):
+25028PC03G 25028PC03Y: POCO C71 国际版
+25028PC03I: POCO C71 印度版
+25028PC03L: POCO C71 拉美版
 [C3NP] POCO C75 (lake):
 2410FPCC5G: POCO C75 国际版
 [C3NP] POCO C75 (lake) (pond):
 2410FPCC5I: POCO C75 印度版
 [C3F2] POCO C75 5G (warm):
 24116PCC1I: POCO C75 5G 印度版
+[P15A] POCO C85 (dew):
+25078PC3EG: POCO C85 国际版
+25078PC3EE: POCO C85 欧洲版
+[P15] POCO C85 5G (tornado):
+2508CPC2BI: POCO C85 5G 印度版
 POCO 平板
 [N83P] POCO Pad (dizi):
 2405CPCFBG: POCO Pad Wi-Fi 国际版
 [N83U] POCO Pad 5G (ruan):
 24074PCD2I: POCO Pad 5G 印度版
+[O82P] POCO Pad X1 (uke):
+25099RP08G: POCO Pad X1 国际版
+[P83P] POCO Pad M1 (flute):
+2509ARPBDG: POCO Pad M1 国际版
 其他系列
 小米米家翻译机 (Babel):
 FYJ01QP: 小米米家翻译机
 [K91] CyberDog 仿生四足机器人:
 21051191C: CyberDog 仿生四足机器人
+[P802] Xiaomi YU7 后排移动控制屏 (konghou):
+2503CVPC6C: Xiaomi YU7 后排移动控制屏

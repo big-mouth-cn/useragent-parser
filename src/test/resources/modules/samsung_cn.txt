@@ -119,6 +119,14 @@ Galaxy S24+ (e2q):
 SM-S9260: Galaxy S24+
 Galaxy S24 Ultra (e3q):
 SM-S9280: Galaxy S24 Ultra
+Galaxy S25 (pa1q):
+SM-S9310: Galaxy S25
+Galaxy S25+ (pa2q):
+SM-S9360: Galaxy S25+
+Galaxy S25 Edge (psq):
+SM-S9370: Galaxy S25 Edge
+Galaxy S25 Ultra (pa3q):
+SM-S9380: Galaxy S25 Ultra
 Galaxy Note 系列
 Galaxy Note:
 GT-I9220: Galaxy Note 公开版
@@ -187,6 +195,10 @@ Galaxy Z Fold5 (q5q):
 SM-F9460: Galaxy Z Fold5
 Galaxy Z Fold6 (q6q):
 SM-F9560: Galaxy Z Fold6
+Galaxy Z Fold7 (q7q):
+SM-F9660: Galaxy Z Fold7
+Galaxy Z TriFold (q7mq):
+SM-F9680: Galaxy Z TriFold
 Galaxy Z Flip (bloomq):
 SM-F7000: Galaxy Z Flip
 Galaxy Z Flip 5G (bloomxq):
@@ -199,6 +211,10 @@ Galaxy Z Flip5 (b5q):
 SM-F7310: Galaxy Z Flip5
 Galaxy Z Flip6 (b6q):
 SM-F7410: Galaxy Z Flip6
+Galaxy Z Flip7 (b7s):
+SM-F7660: Galaxy Z Flip7
+Galaxy Z Flip7 FE (b7r):
+SM-F7610: Galaxy Z Flip7 FE
 Galaxy A 系列
 Galaxy A3 (a3ltechn):
 SM-A3000: Galaxy A3 公开版
@@ -269,6 +285,8 @@ Galaxy A54 5G (a54x):
 SM-A5460: Galaxy A54 5G
 Galaxy A55 5G (a55x):
 SM-A5560: Galaxy A55 5G
+Galaxy A56 5G (a56x):
+SM-A5660: Galaxy A56 5G
 Galaxy F 系列
 Galaxy F52 5G (f52x):
 SM-E5260: Galaxy F52 5G
@@ -372,6 +390,8 @@ SM-W7024: 三星 W24 Flip
 SM-W9025: 三星 W25
 三星 W25 Flip (b6q):
 SM-W7025: 三星 W25 Flip
+三星 W26 (q7q):
+SM-W9026: 三星 W26
 三星其他手机系列
 Galaxy Folder (eliteltechn):
 SM-G1600: Galaxy Folder
@@ -470,6 +490,24 @@ Galaxy Tab S10 Ultra (gts10uwifi):
 SM-X920: Galaxy Tab S10 Ultra WLAN
 Galaxy Tab S10 Ultra (gts10u):
 SM-X926C: Galaxy Tab S10 Ultra 5G
+Galaxy Tab S10 FE (gts10fewifi):
+SM-X520: Galaxy Tab S10 FE WLAN
+Galaxy Tab S10 FE (gts10fe):
+SM-X526C: Galaxy Tab S10 FE 5G
+Galaxy Tab S10 FE+ (gts10fepwifi):
+SM-X620: Galaxy Tab S10 FE+ WLAN
+Galaxy Tab S10 FE+ (gts10fep):
+SM-X626C: Galaxy Tab S10 FE+ 5G
+Galaxy Tab S10 Lite (gts10litewifi):
+SM-X400: Galaxy Tab S10 Lite WLAN
+Galaxy Tab S11 (gts11wifi):
+SM-X730: Galaxy Tab S11 WLAN
+Galaxy Tab S11 (gts11):
+SM-X736C: Galaxy Tab S11 5G
+Galaxy Tab S11 Ultra (gts11uwifi):
+SM-X930: Galaxy Tab S11 Ultra WLAN
+Galaxy Tab S11 Ultra (gts11u):
+SM-X936C: Galaxy Tab S11 Ultra 5G
 Galaxy Tab A 系列
 Galaxy Tab A 8.0 (gt58wifichn):
 SM-T350: Galaxy Tab A 8.0 WLAN
@@ -517,6 +555,10 @@ Galaxy Tab A9+ (gta9pwifi):
 SM-X210: Galaxy Tab A9+ WLAN
 Galaxy Tab A9+ (gta9p):
 SM-X216C: Galaxy Tab A9+ 5G
+Galaxy Tab A11+ (gta11pwifi):
+SM-X230: Galaxy Tab A11+ WLAN
+Galaxy Tab A11+ (gta11p):
+SM-X236C: Galaxy Tab A11+ 5H
 Galaxy Tab 系列
 Galaxy Tab4 7.0 (degaswifi):
 SM-T230: Galaxy Tab4 7.0 WLAN
@@ -579,3 +621,13 @@ Galaxy Watch7 (fresh7ul):
 SM-L3150: Galaxy Watch7 LTE 44mm
 Galaxy Watch Ultra (projectx2ul):
 SM-L7050: Galaxy Watch Ultra LTE 47mm
+Galaxy Watch8 (fresh8bs):
+SM-L320: Galaxy Watch8 蓝牙版 40mm
+Galaxy Watch8 (fresh8bl):
+SM-L330: Galaxy Watch8 蓝牙版 44mm
+Galaxy Watch8 (fresh8ul):
+SM-L3350: Galaxy Watch8 LTE 44mm
+Galaxy Watch8 Classic (wise8bs):
+SM-L500: Galaxy Watch8 Classic 蓝牙版 46mm
+Galaxy Watch8 Classic (wise8us):
+SM-L5050: Galaxy Watch8 Classic LTE 46mm
