@@ -11,7 +11,7 @@
 
 ### Gradle
 ```angular2html
-implementation 'io.github.big-mouth-cn:useragent-parser:20241212'
+implementation 'io.github.big-mouth-cn:useragent-parser:20260113'
 ```
 
 ### Maven
@@ -19,7 +19,7 @@ implementation 'io.github.big-mouth-cn:useragent-parser:20241212'
 <dependency>
     <groupId>io.github.big-mouth-cn</groupId>
     <artifactId>useragent-parser</artifactId>
-    <version>20241212</version>
+    <version>20260113</version>
 </dependency>
 ```
 
