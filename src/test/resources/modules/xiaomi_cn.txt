@@ -138,10 +138,16 @@ M2101K9C: 小米 11 青春版
 25098PN5AC: Xiaomi 17 Pro
 [P2] Xiaomi 17 Pro Max (popsicle):
 2509FPN0BC: Xiaomi 17 Pro Max
-[P1] Xiaomi 17 Ultra (nezha):
-2512BPNDAC: Xiaomi 17 Ultra
+[P1] Xiaomi 17 Ultra / Xiaomi 17 Ultra by Leica (nezha):
+2512BPNDAC: Xiaomi 17 Ultra / Xiaomi 17 Ultra by Leica (非卫星)
 [P1S] Xiaomi 17 Ultra by Leica (nezha):
-25128PNA1C: Xiaomi 17 Ultra by Leica
+25128PNA1C: Xiaomi 17 Ultra by Leica (卫星通讯)
+[P3S] Xiaomi 17 Max (byron):
+2605EPN8EC: Xiaomi 17 Max
+[P12A] Xiaomi 17T (chagall):
+M531DA: Xiaomi 17T
+[P12U] Xiaomi 17T Pro (warhol):
+M025EC: Xiaomi 17T Pro
 小米 Note 系列
 [X5] 小米 Note (virgo):
 2014616: 小米 Note 双网通版
@@ -483,8 +489,8 @@ M2104K10AC: Redmi Note 10 Pro
 2406ERN9CC: Redmi Note 13R
 [N17A] Redmi Note 13R Pro (gold):
 2311FRAFDC: Redmi Note 13R Pro
-[O17] Redmi Note 14 5G (beryl):
-24094RAD4C: Redmi Note 14 5G
+[O17] Redmi Note 14 5G / REDMI Note 15R Pro (beryl):
+24094RAD4C: Redmi Note 14 5G / REDMI Note 15R Pro
 [O16] Redmi Note 14 Pro (malachite):
 24090RA29C: Redmi Note 14 Pro
 [O16U] Redmi Note 14 Pro+ (amethyst):
@@ -513,6 +519,10 @@ REDMI Turbo 系列
 24129RT7CC: REDMI Turbo 4
 [O10U] REDMI Turbo 4 Pro (onyx):
 25053RT47C: REDMI Turbo 4 Pro
+[P10] REDMI Turbo 5 (klee):
+2511FRT34C: REDMI Turbo 5
+[P10U] REDMI Turbo 5 Max (dash):
+2602BRT18C: REDMI Turbo 5 Max
 REDMI K 系列
 [F10] Redmi K20 (davinci):
 M1903F10A: Redmi K20 全网通版
@@ -586,7 +596,9 @@ M2012K10C: Redmi K40 游戏增强版
 25102RKBEC: REDMI K90 Pro Max
 [P11UIP] REDMI K90 Pro Max (myron):
 25102RK69C: REDMI K90 Pro Max 冠军版
-其他红米手机
+[P12] REDMI K90 Max (prague):
+2604FRK1EC: REDMI K90 Max
+其他 REDMI 手机
 [H3C] 红米 Pro (omega):
 2016020: 红米 Pro 标准版
 2016021: 红米 Pro 高配版 / 尊享版
@@ -594,6 +606,8 @@ M2012K10C: Redmi K40 游戏增强版
 M1803E6E: 红米 S2 全网通版
 M1803E6T: 红米 S2 移动 4G+ 版
 M1803E6C: 红米 S2 联通电信定制版
+[P25] REDMI R70 5G / REDMI R70m 5G (somalia):
+26020RN1AC: REDMI R70 5G / REDMI R70m 5G
 REDMI 平板
 [L83] Redmi Pad (yunluo):
 22081283C: Redmi Pad
@@ -611,12 +625,22 @@ REDMI 平板
 25099RP13C: REDMI Pad 2 Pro
 [P83X] REDMI Pad 2 Pro 5G (organ):
 2509BRP2DC: REDMI Pad 2 Pro 5G
+[P85] REDMI Pad 2 SE (guitar):
+2603ARP14C: REDMI Pad 2 SE
+[P85X] REDMI Pad 2 SE 4G (erhu):
+2604ERP4DC: REDMI Pad 2 SE 4G
 [O88] REDMI K Pad (turner):
 25079RPDCC: REDMI K Pad
+[P88] REDMI K Pad 2 (yili):
+26048RP6AC: REDMI K Pad 2
 其他系列
 小米米家翻译机 (Babel):
 FYJ01QP: 小米米家翻译机
 [K91] CyberDog 仿生四足机器人:
 21051191C: CyberDog 仿生四足机器人
-[P802] Xiaomi YU7 后排移动控制屏 (konghou):
-2503CVPC6C: Xiaomi YU7 后排移动控制屏
+小米澎湃智能座舱:
+2405AVPB7C: 小米澎湃智能座舱 (第一代 SU7/SU7 Ultra)
+小米澎湃智能座舱 (suiren):
+25033VP3FC: 小米澎湃智能座舱 (YU7/新一代 SU7)
+[P802] 小米汽车后排移动控制屏 (konghou):
+2503CVPC6C: 小米汽车后排移动控制屏

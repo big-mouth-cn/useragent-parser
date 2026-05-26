@@ -122,6 +122,11 @@ V2509A: vivo X300
 vivo X300 Pro (PD2502):
 V2502A: vivo X300 Pro
 V2502DA: vivo X300 Pro 卫星通信版
+vivo X300s (PD2548):
+V2548A: vivo X300s
+vivo X300 Ultra (PD2547):
+V2547A: vivo X300 Ultra
+V2547DA: vivo X300 Ultra 卫星通信版
 vivo S 系列
 vivo S1 (PD1831):
 V1831A: vivo S1 全网通版
@@ -194,10 +199,14 @@ vivo S30 (PD2464):
 V2464A: vivo S30
 vivo S30 Pro mini (PD2465):
 V2465A: vivo S30 Pro mini
-vivo S50 (PD2528):
-V2528A: vivo S50
+vivo S50 / vivo S50t (PD2528):
+V2528A: vivo S50 / vivo S50t
 vivo S50 Pro mini (PD2527):
 V2527A: vivo S50 Pro mini
+vivo S60 (PD2571):
+V2571A: vivo S60
+vivo S60 元气版 (PD2572):
+V2572A: vivo S60 元气版
 vivo Y 系列
 vivo Y3 (PD1901):
 V1901A: vivo Y3 全网通版
@@ -277,8 +286,8 @@ vivo Y50 (PD1965):
 V1965A: vivo Y50
 vivo Y50t (PD2023):
 V2023EA: vivo Y50t
-vivo Y37t / vivo Y50 (2025) / vivo Y50i / vivo Y50e / vivo Y50s (PD2443):
-V2443A: vivo Y37t 5G / vivo Y50 5G / vivo Y50i 5G / vivo Y50e 5G / vivo Y50s 5G
+vivo Y37t / vivo Y37+ / vivo Y50 (2025) / vivo Y50i / vivo Y50e / vivo Y50s (PD2443):
+V2443A: vivo Y37t 5G / vivo Y37+ 5G / vivo Y50 5G / vivo Y50i 5G / vivo Y50e 5G / vivo Y50s 5G
 vivo Y50m / vivo Y50c (PD2443):
 V2443BA: vivo Y50m 5G / vivo Y50c 5G
 vivo Y51s (PD2019):
@@ -305,6 +314,12 @@ vivo Y55s (PD2164):
 V2164A: vivo Y55s 5G
 vivo Y55t (PD2279):
 V2279A: vivo Y55t 5G
+vivo Y60 / vivo Y6t (PD2559):
+V2559A: vivo Y60 5G / vivo Y6t 5G
+vivo Y60m (PD2559):
+V2559BA: vivo Y60m 5G
+vivo Y6m (PD2532):
+V2532BA: vivo Y6m
 vivo Y70s (PD2002):
 V2002A: vivo Y70s 5G
 vivo Y70t (PD2019):
@@ -396,8 +411,12 @@ vivo Y500 (PD2506):
 V2506A: vivo Y500
 vivo Y500 Pro (PD2516):
 V2516A: vivo Y500 Pro
-vivo Y500i (PD2531):
-V2531A: vivo Y500i
+vivo Y500i / vivo Y500s / vivo Y6 (PD2531):
+V2531A: vivo Y500i / vivo Y500s / vivo Y6
+vivo Y600 Pro (PD2561):
+V2561A: vivo Y600 Pro
+vivo Y600 Turbo (PD2553):
+V2553A: vivo Y600 Turbo
 vivo T 系列
 vivo T1 (PD2115):
 V2115A: vivo T1
@@ -499,6 +518,10 @@ iQOO 13 (PD2408):
 V2408A: iQOO 13
 iQOO 15 (PD2505):
 V2505A: iQOO 15
+iQOO 15 Ultra (PD2546):
+V2546A: iQOO 15 Ultra
+iQOO 15T (PD2564):
+V2564A: iQOO 15T
 iQOO Neo 系列
 iQOO Neo (PD1914):
 V1914A: iQOO Neo 全网通版
@@ -594,6 +617,10 @@ iQOO Z10x (PD2445):
 V2445A: iQOO Z10x
 iQOO Z11 Turbo (PD2536):
 V2536A: iQOO Z11 Turbo
+iQOO Z11 (PD2551):
+V2551A: iQOO Z11
+iQOO Z11x (PD2532):
+V2532A: iQOO Z11x
 iQOO U 系列
 iQOO U1 (PD2023):
 V2023A: iQOO U1
@@ -630,6 +657,8 @@ vivo Pad5e (DPD2345):
 PA2535: vivo Pad5e
 vivo Pad SE (DPD2424):
 PA2511: vivo Pad SE
+vivo Pad6 Pro (DPD2540):
+PA2671: vivo Pad6 Pro
 iQOO Pad (DPD2307):
 iPA2375: iQOO Pad
 iQOO Pad Air (DPD2305):
@@ -644,6 +673,8 @@ iQOO Pad5 Pro (DPD2438):
 iPA2575: iQOO Pad5 Pro
 iQOO Pad5e (DPD2345):
 iPA2537: iQOO Pad5e
+iQOO Pad6 Pro:
+iPA2673: iQOO Pad6 Pro
 穿戴设备
 vivo WATCH:
 WA2052: vivo WATCH 42mm

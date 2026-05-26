@@ -65,6 +65,8 @@ HUAWEI Mate 60 Pro (Allen):
 ALN-LX9: HUAWEI Mate 60 Pro
 HUAWEI Mate 70 Pro (Pillar):
 PLR-L29: HUAWEI Mate 70 Pro
+HUAWEI Mate 80 Pro (Sagittarius):
+SGT-LX9: HUAWEI Mate 80 Pro
 HUAWEI Mate Xs (Tahiti):
 TAH-N29m: HUAWEI Mate Xs Dual SIM
 HUAWEI Mate Xs 2 (Palau):
@@ -238,12 +240,18 @@ HUAWEI nova 13 Pro (MillaS):
 MIS-LX9: HUAWEI nova 13 Pro
 HUAWEI nova 13i (Cartier):
 CTR-L91: HUAWEI nova 13i
-HUAWEI nova 14:
+HUAWEI nova 14 (Taylor):
 TLR-LX9: HUAWEI nova 14
-HUAWEI nova 14 Pro:
+HUAWEI nova 14 Pro (Milla):
 MIA-LX9: HUAWEI nova 14 Pro
 HUAWEI nova 14i (Santiago):
 STG-LX2: HUAWEI nova 14i
+HUAWEI nova 15 (Pushkin):
+PSN-LX9: HUAWEI nova 15 Pro
+HUAWEI nova 15 Pro (Klee):
+KLE-LX9: HUAWEI nova 15 Pro
+HUAWEI nova 15 Max (Chenzhen):
+CHZ-LX1: HUAWEI nova 15 Max
 HUAWEI nova Y60 (Wukong):
 WKG-LX9: HUAWEI nova Y60
 HUAWEI nova Y61 / HUAWEI nova Y62 / HUAWEI nova Y62 Plus (Eevee):
@@ -373,7 +381,7 @@ TGR-W09: HUAWEI MatePad 11.5 S Wi-Fi
 HUAWEI MatePad 11.5 (Taoxingzhi):
 TXZ-W09: HUAWEI MatePad 11.5 2025 Wi-Fi
 HUAWEI MatePad 11.5 S (Salinger):
-SLG-W09: HUAWEI MatePad 11.5 S 2025 Wi-Fi
+SLG-W09: HUAWEI MatePad 11.5 S 2026 Wi-Fi
 HUAWEI MatePad Air (Debussy2):
 DBY2-W09: HUAWEI MatePad Air Wi-Fi
 DBY2-L09: HUAWEI MatePad Air LTE
@@ -400,6 +408,10 @@ HUAWEI MatePad Pro 12.2 (Miro):
 MRO-W09: HUAWEI MatePad Pro 12.2 Wi-Fi
 HUAWEI MatePad Pro 12.2 2025 (Morandi):
 MRDI-W09: HUAWEI MatePad Pro 12.2 2025 Wi-Fi
+HUAWEI MatePad Pro Max:
+GEM-W09: HUAWEI MatePad Pro Max 13.2 Wi-Fi
+HUAWEI MatePad Mini (Mclaren):
+MLR-W09: HUAWEI MatePad Mini 8.8 Wi-Fi
 HUAWEI MatePad Paper (Hemingway):
 HMW-W09: HUAWEI MatePad Paper Wi-Fi
 HUAWEI MediaPad T2 7.0 (Baggio):

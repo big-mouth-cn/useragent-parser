@@ -47,12 +47,18 @@ vivo X200 Pro (PD2405F):
 V2413: vivo X200 Pro
 vivo X200 FE (PD2465F):
 V2503 V2505: vivo X200 FE
+vivo X200T (PD2458F):
+V2561: vivo X200T
 vivo X Fold5 (PD2436F):
 V2429: vivo X Fold5
 vivo X300 (PD2509F):
 V2515: vivo X300
 vivo X300 Pro (PD2502F):
 V2514: vivo X300 Pro
+vivo X300 FE (PD2527F):
+V2537 V2542: vivo X300 FE
+vivo X300 Ultra (PD2547F):
+V2562: vivo X300 Ultra
 vivo V series
 vivo V15 (PD1831F):
 vivo 1819: vivo V15
@@ -124,7 +130,7 @@ vivo V40 Pro (PD2362F):
 V2347: vivo V40 Pro
 vivo V40e (PD2406F):
 V2403: vivo V40e
-vivo V40 Lite:
+vivo V40 Lite (PD2432F):
 V2424: vivo V40 Lite Indonesia
 vivo V40 Lite 5G (PD2343F):
 V2340 V2341: vivo V40 Lite 5G Global
@@ -132,29 +138,33 @@ vivo V40 Lite 5G:
 V2417 V2418: vivo V40 Lite 5G Indonesia
 vivo V40 SE (PD2358F):
 V2342: vivo V40 SE
-vivo V40 SE 5G:
+vivo V40 SE 5G (PD2341F):
 V2337: vivo V40 SE 5G
 V2418: vivo V40 SE 80W
 vivo V50 (PD2437F):
 V2427 V2448 V2451: vivo V50
-vivo V50 Pro:
-V2504: vivo V50 Pro
 vivo V50e (PD2438F):
 V2428: vivo V50e
-vivo V50 Lite:
+vivo V50 Lite (PD2448F):
 V2441: vivo V50 Lite
 vivo V50 Lite 5G (PD2447F):
 V2440 V2450 V2453: vivo V50 Lite 5G
-Jovi V50 Lite (PD2447F):
-V2440: Jovi V50 Lite
-vivo V60:
+vivo V60 (PD2503F):
 V2511 V2512: vivo V60
-vivo V60 Lite:
-V2530: vivo V60 Lite
-vivo V60 Lite 5G:
+vivo V60 Lite (PD2448F):
+V2530 V2549: vivo V60 Lite
+vivo V60 Lite 5G (PD2512F):
 V2529: vivo V60 Lite 5G
-vivo V60e:
+vivo V60e (PD2504F):
 V2513: vivo V60e
+vivo V70 (PD2529F):
+V2538 V2539 V2540: vivo V70
+vivo V70 Elite (PD2528F):
+V2548: vivo V70 Elite
+vivo V70 FE (PD2539F):
+V2550 V2551 V2552 V2558: vivo V70 FE
+vivo V70 Lite 5G (PD2512F):
+V2615 V2637: vivo V70 Lite 5G
 vivo S series
 vivo S1 (PD1913F):
 vivo 1907: vivo S1
@@ -197,10 +207,18 @@ vivo T4 Lite 5G (PD2443F):
 V2509: vivo T4 Lite 5G
 vivo T4R 5G (PD2438F):
 V2518: vivo T4R 5G
-vivo T4 Pro:
+vivo T4 Pro (PD2503F):
 V2510: vivo T4 Pro
 vivo T4 Ultra (PD2430F):
 V2504: vivo T4 Ultra
+vivo T5 Pro (PD2553F):
+V2568: vivo T5 Pro
+vivo T5x 5G (PD2532F):
+V2545: vivo T5x 5G
+vivo T5 Lite 5G (PD2542F):
+V2603: vivo T5 Lite 5G
+vivo T5 Lite 44W 5G:
+V2557: vivo T5 Lite 44W 5G
 vivo Y series
 vivo Y1s (PD2014F):
 vivo 1929 vivo 2015 vivo 2015_21: vivo Y1s
@@ -210,9 +228,9 @@ vivo Y5:
 vivo 1902: vivo Y5
 vivo Y01 (PD2140F):
 V2118: vivo Y01
-vivo Y01A:
+vivo Y01A (PD2140NF):
 V2166: vivo Y01A
-vivo Y02:
+vivo Y02 (PD2236F):
 V2213 V2217 V2234_PK V2236: vivo Y02
 vivo Y02A (PD2336F):
 V2234: vivo Y02A
@@ -225,13 +243,21 @@ V2332 V2406: vivo Y03
 vivo Y03t (PD2420F):
 V2344 V2409: vivo Y03t
 vivo Y04 (PD2442F):
-V2430 V2438 V2531: vivo Y04
+V2430 V2438 V2531 V2547: vivo Y04
 vivo Y04e (PD2442F):
 V2532: vivo Y04e
-vivo Y04s:
+vivo Y04s (PD2442F):
 V2531: vivo Y04s
+vivo Y05 (PD2541F):
+V2556 V2565: vivo Y05
+vivo Y11 5G (PD2542F):
+V2575: vivo Y11 5G
 vivo Y11s (PD2042F):
 V2028: vivo Y11s
+vivo Y11d (PD2541F):
+V2555 V2578 V2580: vivo Y11d
+vivo Y11e (PD2541F):
+V2577: vivo Y11e
 vivo Y12 (PD1901F):
 vivo 1904: vivo Y12
 vivo Y12A (PD2060F):
@@ -270,11 +296,11 @@ vivo Y18i (PD2360F):
 V2414: vivo Y18i
 vivo Y19:
 vivo 1915: vivo Y19
+vivo Y19 5G (PD2443F):
+V2432: vivo Y19 5G
 vivo Y19s (PD2420F):
 V2419 V2423: vivo Y19s
-Jovi Y19s (PD2420F):
-V2425 V2454: Jovi Y19s
-vivo Y19s 5G:
+vivo Y19s 5G (PD2420F):
 V2541: vivo Y19s 5G
 vivo Y19s Pro (PD2420F):
 V2419 V2458 V2507 V2508 V2519: vivo Y19s Pro
@@ -304,21 +330,25 @@ vivo Y21 (PD2139F):
 V2111: vivo Y21
 vivo Y21A (PD2139F):
 V2149 V2111-EG: vivo Y21A
-vivo Y21e (PD2158F):
-V2140: vivo Y21e
+vivo Y21e (2022) (PD2158F):
+V2140: vivo Y21e (2022)
 vivo Y21G (PD2138F):
 V2152: vivo Y21G
 vivo Y21s (PD2138F):
 V2110 V2136: vivo Y21s
 vivo Y21T (PD2158F):
 V2131 V2135: vivo Y21T
-vivo Y21d:
+vivo Y21d (PD2510DF):
 V2520 V2524 V2525 V2535 V2560: vivo Y21d
+vivo Y21e (2025) (PD2510DF):
+V2525: vivo Y21e (2025)
+vivo Y21 5G (PD2542F):
+V2553 V2554: vivo Y21 5G
 vivo Y22 (PD2226F):
 V2207 V2238: vivo Y22
 vivo Y22s (PD2228F):
 V2206: vivo Y22s
-vivo Y22t:
+vivo Y22t (PD2226F):
 V2313: vivo Y22t
 vivo Y27 (PD2281F):
 V2249: vivo Y27
@@ -326,7 +356,7 @@ vivo Y27 5G (PD2279F):
 V2248 V2302: vivo Y27 5G
 vivo Y27s (PD2280F):
 V2322 V2335: vivo Y27s
-vivo Y28:
+vivo Y28 (PD2365CF):
 V2352 V2353: vivo Y28
 vivo Y28 5G (PD2318F):
 V2315: vivo Y28 5G
@@ -336,9 +366,7 @@ vivo Y28e 5G (PD2357F):
 V2407: vivo Y28e 5G
 vivo Y29 (PD2446F):
 V2434 V2435: vivo Y29
-Jovi Y29 (PD2446F):
-V2445: Jovi Y29
-vivo Y29 5G:
+vivo Y29 5G (PD2421F):
 V2420: vivo Y29 5G
 vivo Y29s 5G (PD2443F):
 V2446: vivo Y29s 5G
@@ -348,10 +376,16 @@ vivo Y30 5G (PD2197F):
 V2160: vivo Y30 5G
 vivo Y31 (PD2068F):
 V2036 V2036_21: vivo Y31
-vivo Y31 5G:
+vivo Y31 5G (PD2511F):
 V2521: vivo Y31 5G
-vivo Y31 Pro 5G:
+vivo Y31 Pro 5G (PD2445F):
 V2534: vivo Y31 Pro 5G
+vivo Y31d (PD2533F):
+V2543 V2546 V2582 V2611 V2636: vivo Y31d
+vivo Y31d Pro (PD2533F):
+V2543: vivo Y31d Pro
+vivo Y31e 5G (PD2511F):
+V2533: vivo Y31e 5G
 vivo Y33 (PD2103F):
 V2057: vivo Y33
 vivo Y33A (PD2142F):
@@ -370,12 +404,12 @@ vivo Y38 5G (PD2343F):
 V2343: vivo Y38 5G
 vivo Y39 5G (PD2444F):
 V2436 V2443 V2447: vivo Y39 5G
-Jovi Y39 5G (PD2444F):
-V2444: Jovi Y39 5G
 vivo Y51 (PD2044F):
 V2024 V2030 V2035: vivo Y51
 vivo Y51s (PD2044F):
 V2031 V2031_21: vivo Y51s
+vivo Y51 Pro 5G (PD2532F):
+V2544 V2613: vivo Y51 Pro 5G
 vivo Y52 5G (PD2069F):
 V2053: vivo Y52 5G
 vivo Y53s (PD2103F):
@@ -412,7 +446,7 @@ vivo Y100 5G (PD2257F):
 V2239 V2327: vivo Y100 5G
 vivo Y100A 5G (PD2251F):
 V2222: vivo Y100A 5G
-vivo Y200:
+vivo Y200 (PD2358F):
 V2424 V2425: vivo Y200
 vivo Y200 5G (PD2326F):
 V2307: vivo Y200 5G
@@ -422,15 +456,15 @@ vivo Y200e 5G (PD2341F):
 V2336: vivo Y200e 5G
 vivo Y300 5G (PD2418F):
 V2416: vivo Y300 5G
-vivo Y300+ 5G:
+vivo Y300+ 5G (PD2422F):
 V2422: vivo Y300+ 5G
 vivo Y300 Pro 5G:
 V2402: vivo Y300 Pro 5G
-vivo Y400:
+vivo Y400 (PD2470F):
 V2455: vivo Y400
-vivo Y400 5G:
+vivo Y400 5G (PD2469F):
 V2506: vivo Y400 5G
-vivo Y400 Pro 5G:
+vivo Y400 Pro 5G (PD2451F):
 V2439: vivo Y400 Pro 5G
 iQOO Smartphones
 iQOO 3 (PD1964F):
@@ -511,6 +545,40 @@ iQOO Z10 Lite 5G (PD2443F):
 I2409: iQOO Z10 Lite 5G
 iQOO Z10 Lite:
 I2502: iQOO Z10 Lite
-iQOO Z10R 5G:
+iQOO Z10R 5G (PD2438F):
 I2410: iQOO Z10R 5G India
+iQOO Z10R 5G:
 I2505: iQOO Z10R 5G Global
+iQOO Z11 5G (PD2553F):
+I2512: iQOO Z11 5G
+iQOO Z11x 5G (PD2532F):
+I2507: iQOO Z11x 5G
+iQOO Z11 Lite 5G (PD2542F):
+I2510: iQOO Z11 Lite 5G
+iQOO Z11 Lite 44W 5G:
+I2515: iQOO Z11 Lite 44W 5G
+JOVI Smartphones
+JOVI X300 FE (PD2527F):
+J2505: JOVI X300 FE
+JOVI X300 Ultra (PD2547F):
+J2510: JOVI X300 Ultra
+JOVI V50 (PD2437F):
+V2427: JOVI V50
+JOVI V50 Lite 5G (PD2447F):
+V2440: JOVI V50 Lite 5G
+JOVI V70 5G (PD2529F):
+J2507: JOVI V70 5G
+JOVI Y19s (PD2420F):
+V2425 V2454: JOVI Y19s
+JOVI Y21 (PD2510DF):
+J2503: JOVI Y21
+JOVI Y21 5G (PD2542F):
+J2508: JOVI Y21 5G
+JOVI Y29 (PD2446F):
+V2445: JOVI Y29
+JOVI Y29s 5G (PD2443F):
+V2459: JOVI Y29s 5G
+JOVI Y31 (PD2533HF):
+J2506: JOVI Y31
+JOVI Y39 5G (PD2444F):
+V2444: JOVI Y39 5G

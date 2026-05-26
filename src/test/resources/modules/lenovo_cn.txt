@@ -4,7 +4,7 @@
 Lenovo L78011 Lenovo L78012: 联想 Z5
 联想 Z5 Pro (zap):
 Lenovo L78031: 联想 Z5 Pro
-联想 Z5 Pro (heart):
+联想 Z5 Pro GT (heart):
 Lenovo L78032: 联想 Z5 Pro GT
 联想 Z5s (jd2019):
 Lenovo L78071: 联想 Z5s
@@ -48,6 +48,8 @@ Lenovo L70081: 拯救者电竞手机 2 Pro
 Lenovo L71091: 联想拯救者 Y70
 联想拯救者 Y90 (diablo):
 Lenovo L71061: 联想拯救者 Y90
+联想拯救者 Y70 新一代 (avr):
+XT2611-1: 联想拯救者 Y70 新一代
 联想乐檬 K12 (guam):
 XT2081-4: 联想乐檬 K12
 联想乐檬 K12 Pro (cebu):
@@ -101,6 +103,10 @@ TB370FU: 小新 Pad Pro 12.7 天玑版
 TB375FC: 小新 Pad Pro 12.7 2025
 小新平板 Pro GT (topaz):
 TB710FU: 小新平板 Pro GT
+联想 AI 平板 小新 Pro 13 (malbec):
+TB376FC: 联想 AI 平板 小新 Pro 13
+联想 AI 平板 小新 Pro GT 13:
+TB378FC: 联想 AI 平板 小新 Pro GT 13
 小新 Pad Studio (calla):
 TB351FU: 小新 Pad Studio
 小新学习平板 (spruce):
@@ -132,8 +138,14 @@ TB320FC: 拯救者平板 Y700 2023
 TB321FU: 拯救者平板 Y700 2025
 拯救者平板 Y700 四代 (elden):
 TB322FC: 拯救者平板 Y700 四代
+联想 AI 平板 拯救者 Y700 五代 (baldur):
+TB323FU: 联想 AI 平板 拯救者 Y700 五代
 拯救者平板 Y900 (inception):
 TB570FU TB570ZU: 拯救者平板 Y900
+联想 AI 平板 拯救者 Y900 11 (beryl):
+TB711FU: 联想 AI 平板 拯救者 Y900 11
+联想 AI 平板 拯救者 Y900 13:
+TB522FU: 联想 AI 平板 拯救者 Y900 13
 联想天骄平板电脑 (p11_plus) (arnoii):
 Lenovo TB-J616F Lenovo TB-J616N: 联想天骄平板电脑
 联想 TAB4:
@@ -227,6 +239,8 @@ TB373ZC: 联想昭阳 K12 (二代) 12.7 英寸 5G 版
 联想昭阳 K12c (cava):
 TB361FU: 联想昭阳 K12c 12.1 英寸 Wi-Fi 版
 TB361ZU: 联想昭阳 K12c 12.1 英寸 5G 版
+联想昭阳 K13 (malbec):
+TB391FC: 联想昭阳 K13 13 英寸 Wi-Fi 版
 联想昭阳 G11 (barley):
 TB-X802F: 联想昭阳 G11 10.95 英寸 Wi-Fi 版
 联想昭阳 G12 (citrus):

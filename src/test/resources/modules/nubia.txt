@@ -124,6 +124,8 @@ Z2461: nubia Neo 3
 Z2464N: nubia Neo 3 5G
 nubia Neo 3 GT:
 Z2465N: nubia Neo 3 GT 5G
+nubia Neo 5 GT:
+Z2570N: nubia Neo 5 GT 5G
 nubia Music:
 Z2353: nubia Music
 nubia Music 2 / nubia Music Pro:
@@ -134,6 +136,8 @@ nubia Focus 2:
 Z2462N: nubia Focus 2 5G
 nubia Focus 2 Ultra:
 Z2463N: nubia Focus 2 Ultra 5G
+nubia Fold:
+A502ZT: nubia Fold SoftBank
 nubia Air:
 Z2468N: nubia Air
 nubia A56:
@@ -142,6 +146,7 @@ nubia A75:
 Z6255CA: nubia A75
 nubia A76:
 Z2474 Z6657CA: nubia A76
+Z2469N: nubia A76 5G
 nubia V50 Vita:
 nubia 8550: nubia V50 Vita
 nubia V60:
@@ -156,6 +161,10 @@ nubia V70 Max:
 Z2467: nubia V70 Max
 nubia S:
 A403ZT: nubia S 5G SoftBank
+nubia S2e:
+A507ZT: nubia S2e SoftBank
+nubia S2R:
+Z6305R: nubia S2R
 努比亚平板
 nubia Pad 3D:
 LPD-20W: nubia Pad 3D
@@ -212,6 +221,8 @@ NX789J: 红魔 10S Pro / 红魔 10S Pro+
 NX809J: 红魔 11 Pro / 红魔 11 Pro+
 红魔 11 Air:
 NX799J: 红魔 11 Air
+红魔 11S Pro / 红魔 11S Pro+:
+NX809J: 红魔 11S Pro / 红魔 11S Pro+
 红魔平板
 红魔电竞平板:
 NP01J: 红魔电竞平板 5G

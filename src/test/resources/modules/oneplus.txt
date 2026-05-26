@@ -177,10 +177,18 @@ PLR110: 一加 Ace 6T 国行版
 CPH2767: 一加 15R 印度版
 CPH2769: 一加 15R 欧洲版 / 国际版
 CPH2771: 一加 15R 北美版
-一加 Turbo 6 (volkswagen):
+一加 15T (fairlady):
+PLZ110: 一加 15T 国行版
+一加 Ace 6 至尊版:
+PMB110: 一加 Ace 6 至尊版 国行版
+一加 Turbo 6 / 一加 Nord 6 (volkswagen):
 PLU110: 一加 Turbo 6 国行版
-一加 Turbo 6V (prado):
+CPH2793: 一加 Nord 6 印度版
+CPH2795: 一加 Nord 6 国际版
+一加 Turbo 6V / 一加 Nord CE 6 (prado):
 PLY110: 一加 Turbo 6V 国行版
+CPH2805: 一加 Nord CE 6 印度版
+CPH2807: 一加 Nord CE 6 国际版
 一加 Nord (avicii):
 AC2001: 一加 Nord 印度版
 AC2003: 一加 Nord 欧洲版 / 国际版
@@ -219,6 +227,8 @@ CPH2621: 一加 Nord CE 4 Lite 欧洲版 / 国际版
 一加 Nord CE 5 (honda):
 CPH2717: 一加 Nord CE 5 印度版
 CPH2719: 一加 Nord CE 5 国际版
+一加 Nord CE 6 Lite:
+CPH2943: 一加 Nord CE 6 Lite 印度版
 一加 Nord N10 (billie8):
 BE2025: 一加 Nord N10 Metro 版
 BE2026: 一加 Nord N10 北美版
@@ -267,6 +277,9 @@ OPD2504: 一加平板 Go 2 Wi-Fi
 OPD2505: 一加平板 Go 2 5G
 一加平板 2 (2025) (himalaya-o):
 OPD2508: 一加平板 2 (2025) 国行版
+一加平板 3 Pro / 一加平板 4:
+OPD2513: 一加平板 3 Pro 国行版
+OPD2514: 一加平板 4 国际版
 一加手表/手环
 一加 Band (audio):
 W101IN: 一加 Band 印度版
@@ -285,3 +298,5 @@ OPWWE231: 一加手表 2 国际版
 ~OPWW251: 一加手表 3 国行版~
 OPWWE251: 一加手表 3 国际版
 OPWE242: 一加手表 3 43mm 国际版
+一加手表 4:
+OPWWE261: 一加手表 4 国际版

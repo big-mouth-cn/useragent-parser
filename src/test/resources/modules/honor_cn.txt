@@ -36,7 +36,7 @@ VER-AN10: 荣耀 Magic V2
 VER-AN10: 荣耀 Magic V2 至臻版
 荣耀 Magic V2 RSR 保时捷设计 (Veyron):
 VER-AN10: 荣耀 Magic V2 RSR 保时捷设计
-荣耀 Magic Vs2 (Veyron):
+荣耀 Magic Vs2 (VeyronS):
 VER-AN00: 荣耀 Magic Vs2
 荣耀 Magic6 (Bvlgari):
 BVL-AN00: 荣耀 Magic6
@@ -75,6 +75,9 @@ BKQ-AN90: 荣耀 Magic8 Pro (16GB+1TB)
 LDY-AN00: 荣耀 Magic8 Pro Air
 荣耀 Magic8 RSR 保时捷设计:
 BKQ-AN20: 荣耀 Magic8 RSR 保时捷设计
+荣耀 Magic V6 (Phenom):
+PNM-AN10: 荣耀 Magic V6
+PNM-AN20: 荣耀 Magic V6 (16GB+1TB)
 荣耀数字系列 (HONOR 系列 / N 系列)
 荣耀 6 (Mogolia):
 H60-L01: 荣耀 6 移动版
@@ -204,20 +207,25 @@ MAA-AN10: 荣耀 100 Pro
 ELI-AN00: 荣耀 200
 荣耀 200 Pro (EllieP):
 ELP-AN00: 荣耀 200 Pro
-荣耀 300:
+荣耀 300 (Mina):
 AMM-AN00: 荣耀 300
-荣耀 300 Pro:
+荣耀 300 Pro (MinaP):
 AMP-AN00: 荣耀 300 Pro
-荣耀 300 Ultra:
+荣耀 300 Ultra (MinaP):
 AMP-AN10: 荣耀 300 Ultra
-荣耀 400:
+荣耀 400 (Danny):
 DNN-AN00: 荣耀 400
-荣耀 400 Pro:
+荣耀 400 Pro (DannyP):
 DNP-AN00: 荣耀 400 Pro
 荣耀 500 (Merry):
 MEY-AN00: 荣耀 500
 荣耀 500 Pro (MerryP):
 MEP-AN00: 荣耀 500 Pro
+荣耀 600 (Vicky):
+VKJ-AN00: 荣耀 600 超级版
+VKJ-AN90: 荣耀 600 元气版
+荣耀 600 Pro (Vicky):
+VKI-AN00: 荣耀 600 Pro
 荣耀 V 系列 (Vera 系列 / View 系列)
 荣耀 V8 (Knight):
 KNT-AL10: 荣耀 V8 全网通版
@@ -247,7 +255,7 @@ ALA-AN70: 荣耀 V40 轻奢版 5G
 荣耀 V Purse (Victoria):
 VCA-AN00: 荣耀 V Purse
 荣耀 GT 系列
-荣耀 GT:
+荣耀 GT (MinaGT):
 AMG-AN00: 荣耀 GT
 荣耀 GT Pro (PhilippeGT):
 PPG-AN00: 荣耀 GT Pro
@@ -256,6 +264,8 @@ PPG-AN00: 荣耀 GT Pro
 AAP-AN00: 荣耀 WIN
 荣耀 WIN RT:
 AAK-AN00: 荣耀 WIN RT
+荣耀 WIN Turbo (Saber):
+SER-AN00: 荣耀 WIN Turbo
 荣耀 X 系列
 荣耀 3X:
 G750-T00: 荣耀 3X 双 3G 版
@@ -335,13 +345,15 @@ BRP-AN00: 荣耀 X60 Pro
 BRP-AN80: 荣耀 X60 Pro 卫星版
 荣耀 X60i (LilyN):
 LYN-AN00: 荣耀 X60i
-荣耀 X60 GT:
+荣耀 X60 GT (MinaGTI):
 AGI-AN00: 荣耀 X60 GT
 荣耀 X70:
 MTN-AN00: 荣耀 X70
 MTN-AN80: 荣耀 X70 (12GB+512GB)
 荣耀 X70i (Amber):
 ABR-AN00: 荣耀 X70i
+荣耀 X80i (Luna):
+LNA-AN00: 荣耀 X80i
 荣耀 Play 系列
 荣耀 V9 Play (Jimmy):
 JMM-AL00: 荣耀 V9 Play 全网通标配版
@@ -396,12 +408,14 @@ ALT-AN00: 荣耀 Play9T 5G
 LYN-AN00: 荣耀 Play9T Pro 5G
 荣耀 Play9C (Judy):
 JDY-AN00: 荣耀 Play9C 5G
-荣耀 Play10T (Logan):
-LOG-AN10: 荣耀 Play10T 5G
+荣耀 Play10 / 荣耀 Play10T (Logan):
+LOG-AN10: 荣耀 Play10 5G / 荣耀 Play10T 5G
 荣耀 Play10C (Nick):
 NIC-AN00: 荣耀 Play10C 5G
-荣耀 Play10A:
-NLA-AN00: 荣耀 Play10A 5G
+荣耀 Play10A / 荣耀 Play11C (Nala):
+NLA-AN00: 荣耀 Play10A 5G / 荣耀 Play11C 5G
+荣耀 Play11 Plus (Luna):
+LNA-AN00: 荣耀 Play11 Plus 5G
 荣耀 Power 系列
 荣耀 Power (David):
 DVD-AN00: 荣耀 Power
@@ -509,12 +523,18 @@ JDY-AN00: 荣耀畅玩 50 5G / 荣耀畅玩 50m 5G
 CLK-AN00: 荣耀畅玩 50 Plus 5G
 荣耀畅玩 60 / 荣耀畅玩 60m (Nick):
 NIC-AN00: 荣耀畅玩 60 5G / 荣耀畅玩 60m 5G
-荣耀畅玩 60A:
-NLA-AN00: 荣耀畅玩 60A 5G
+荣耀畅玩 60A / 荣耀畅玩 80 (Nala):
+NLA-AN00: 荣耀畅玩 60A 5G / 荣耀畅玩 80
 荣耀畅玩 60 Plus (Alita):
 ALT-AN00: 荣耀畅玩 60 Plus 5G
 荣耀畅玩 70 Plus / 荣耀畅玩 70m Plus (Logan):
 LOG-AN00: 荣耀畅玩 70 Plus 5G / 荣耀畅玩 70m Plus 5G
+荣耀畅玩 70C (Nala):
+NLA-AL00: 荣耀畅玩 70C
+荣耀畅玩 80 Plus:
+LAB-AN00: 荣耀畅玩 80 Plus 5G
+荣耀畅玩 80 Pro (Logan):
+LOG-AN10: 荣耀畅玩 80 Pro 5G
 荣耀平板 数字系列
 荣耀平板:
 S8-701w: 荣耀平板 Wi-Fi 版
@@ -550,6 +570,9 @@ HEY3-W10: 荣耀平板 10 柔光版 12.1 英寸 Wi-Fi 版
 荣耀平板 10 Pro (Rowling):
 ROL-W00: 荣耀平板 10 Pro 11.5 英寸 Wi-Fi 版
 ROL-W10: 荣耀平板 10 Pro 柔光版 11.5 英寸 Wi-Fi 版
+荣耀平板 20 (Hendry4):
+HEY4-W09: 荣耀平板 20 12.1 英寸 Wi-Fi 版
+HEY4-W19: 荣耀平板 20 柔光版 12.1 英寸 Wi-Fi 版
 荣耀平板 V 系列
 荣耀平板 V6 (Karajan):
 KRJ-W09: 荣耀平板 V6 10.4 英寸 Wi-Fi 版 (华为终端)
@@ -580,6 +603,8 @@ CGA-W00: 荣耀平板 MagicPad 3 13.3 英寸 Wi-Fi 版
 CGL-W00: 荣耀 MagicPad 3 12.5 英寸 Wi-Fi 版
 荣耀 MagicPad 3 Pro 13.3:
 YLP-W00: 荣耀 MagicPad 3 Pro 13.3 英寸 Wi-Fi 版
+荣耀 MagicPad 3 Pro 12.3 (Yongle):
+YLE-W09: 荣耀 MagicPad 3 Pro 12.3 英寸 Wi-Fi 版
 荣耀平板 GT 系列
 荣耀平板 GT (Rowling):
 ROL-W60: 荣耀平板 GT 11.5 英寸 Wi-Fi 版
@@ -603,9 +628,14 @@ NDL-W09: 荣耀平板 X9 11 英寸 Wi-Fi 版
 NDL-AL00: 荣耀平板 X9 11 英寸 LTE 版
 荣耀平板 X9 Pro (Eileen2):
 ELN2-W09: 荣耀平板 X9 Pro 11.5 英寸 Wi-Fi 版
+荣耀平板 X10 (Nadal2):
+NDL2-W09: 荣耀平板 X10 11 英寸 Wi-Fi 版
 荣耀平板 X10 Pro (Eileen2):
 ELE2-W00: 荣耀平板 X10 Pro 11.5 英寸 Wi-Fi 版
 ELE2-W19: 荣耀平板 X10 Pro 柔光版 11.5 英寸 Wi-Fi 版
+荣耀平板学习机
+荣耀护眼学习机 火火兔版 (Eileen2):
+ELE2-W19: 荣耀护眼学习机 火火兔版 11.5 英寸 Wi-Fi 版
 荣耀平板 Z 系列 (商用)
 荣耀平板 Z3 (AgassiRM):
 AGM-W09HN: 荣耀平板 Z3 9.7 英寸 Wi-Fi 版
@@ -613,8 +643,12 @@ AGM-AL09HN: 荣耀平板 Z3 9.7 英寸 LTE 版
 荣耀平板 Z5 (Agassi3M):
 AGM3-W09HN: 荣耀平板 Z5 10.1 英寸 Wi-Fi 版
 AGM3-AL09HN: 荣耀平板 Z5 10.1 英寸 LTE 版
+荣耀平板 Z5a (Nadal):
+NDL-W00: 荣耀平板 Z5a 11 英寸 Wi-Fi 版
 荣耀平板 Z6 (Eileen):
 ELN-W09: 荣耀平板 Z6 11.5 英寸 Wi-Fi 版
+荣耀平板 Z6 第二代 (Eileen2):
+ELN2-W09: 荣耀平板 Z6 第二代 11.5 英寸 Wi-Fi 版
 荣耀平板 Z7 (Hendry2):
 HEY2-AN00: 荣耀平板 Z7 12.1 英寸 5G 版
 荣耀平板 其他系列
@@ -648,7 +682,7 @@ AGS-W09: 荣耀畅玩平板 2 9.6 英寸 Wi-Fi 版
 AGS-L09: 荣耀畅玩平板 2 9.6 英寸 LTE 版
 荣耀畅玩平板 2 (Baggio2):
 BG2-W09: 荣耀畅玩平板 2 7 英寸 Wi-Fi 版
-荣耀笔记本电脑
+荣耀 MagicBook 系列
 荣耀 MagicBook (Volta):
 VLT-W50: 荣耀 MagicBook i5
 VLT-W60: 荣耀 MagicBook i7
@@ -707,6 +741,8 @@ GLO-G561: 荣耀 MagicBook 14 2023 i5 (16GB+1TB)
 GLO-G52: 荣耀 MagicBook 14 2023 i5 (32GB+1TB)
 荣耀 MagicBook 14 Pro 2023 (GalileoG):
 GLO-G561: 荣耀 MagicBook 14 Pro 2023 i5 (16GB+1TB)
+荣耀 MagicBook 14 2026:
+BCC-N: 荣耀 MagicBook 14 2026
 荣耀 MagicBook 15 (BohrB):
 Boh-WAH9HN: 荣耀 MagicBook 15 i5
 Boh-WAH9HNP: 荣耀 MagicBook 15 i5 (16GB+512GB)
@@ -731,6 +767,19 @@ BDR-WFE9HN: 荣耀 MagicBook 15 2021 i7 (荣耀终端)
 BMH-WDQ9HN: 荣耀 MagicBook 15 2021 R5 (8GB+256GB)
 BMH-WFQ9HN: 荣耀 MagicBook 15 2021 R5 (16GB+512GB)
 BMH-WFP9HN: 荣耀 MagicBook 15 2021 R7
+荣耀 MagicBook 16 2021 (HalleyM):
+HYM-W56: 荣耀 MagicBook 16 2021 R5
+HYM-W76: 荣耀 MagicBook 16 2021 R7
+荣耀 MagicBook 16 Pro 2021 (HalleyM):
+HYM-W76: 荣耀 MagicBook 16 Pro 2021 R7
+荣耀 MagicBook 16 2026:
+JGC-N: 荣耀 MagicBook 16 2026
+荣耀 MagicBook Pro 系列
+荣耀 MagicBook Pro 14 2025:
+FMB-P: 荣耀 MagicBook Pro 14 2025
+FMB-PM: 荣耀 MagicBook Pro 14 2025 极客版
+荣耀 MagicBook Pro 14 2026:
+ZQC-P: 荣耀 MagicBook Pro 14 2026
 荣耀 MagicBook Pro:
 HBL-W19: 荣耀 MagicBook Pro i5
 HBL-W29: 荣耀 MagicBook Pro i7
@@ -752,20 +801,15 @@ HLYL-WFP9: 荣耀 MagicBook Pro 2020 R7 (华为终端)
 荣耀 MagicBook Pro 2020 (HalleyLR):
 HYLR-WDQ9: 荣耀 MagicBook Pro 2020 R5 (荣耀终端)
 HYLR-WFP9: 荣耀 MagicBook Pro 2020 R7 (荣耀终端)
-荣耀 MagicBook 16 (HalleyM):
-HYM-W56: 荣耀 MagicBook 16 2021 R5
-HYM-W76: 荣耀 MagicBook 16 2021 R7
-荣耀 MagicBook 16 Pro (HalleyM):
-HYM-W76: 荣耀 MagicBook 16 Pro 2021 R7
 荣耀 MagicBook Pro 16 (DarwinA):
 DRA-56: 荣耀 MagicBook Pro 16 Ultra 5 (16GB 内存)
 DRA-54: 荣耀 MagicBook Pro 16 Ultra 5 (24GB 内存)
 DRA-72: 荣耀 MagicBook Pro 16 Ultra 7 (32GB 内存)
 荣耀 MagicBook Pro 16 2025 (DarwinB):
 DRB-P: 荣耀 MagicBook Pro 16 2025
-荣耀 MagicBook Pro 14:
-FMB-P: 荣耀 MagicBook Pro 14
-FMB-PM: 荣耀 MagicBook Pro 14 极客版
+荣耀 MagicBook Pro 16 2026:
+XWC-P: 荣耀 MagicBook 16 2026
+荣耀 MagicBook V / Art 系列
 荣耀 MagicBook V 14 (HiggsE):
 HGE-W56: 荣耀 MagicBook V 14 i5
 HGE-W76: 荣耀 MagicBook V 14 i7
@@ -780,6 +824,7 @@ MRA-721: 荣耀 MagicBook Art 14 Ultra 7 (32GB+1TB)
 MRO-521: 荣耀 MagicBook Art 14 骁龙 X Elite (32GB+1TB)
 荣耀 MagicBook Art 14 2025 (MooreB):
 MRB-A: 荣耀 MagicBook Art 14 2025
+荣耀笔记本 X 系列
 荣耀 MagicBook X 14 (NobelBR):
 NBR-WAI9: 荣耀 MagicBook X 14 i3
 NBR-WAH9: 荣耀 MagicBook X 14 i5
@@ -807,6 +852,8 @@ FRG-X: 荣耀笔记本 X14 2025
 GDG-X: 荣耀笔记本 X14 2025 战斗版
 荣耀笔记本 X14 2026 (FermiG):
 FRG-X: 荣耀笔记本 X14 2026
+荣耀笔记本 X14 2026 战斗版:
+LVD-X: 荣耀笔记本 X14 2026 战斗版
 荣耀笔记本 X14 锐龙版 2026 (GodelH):
 GDH-X: 荣耀笔记本 X14 锐龙版 2026
 荣耀笔记本 X14 Plus 2024 (FermiI):
@@ -814,6 +861,8 @@ FMI-76: 荣耀笔记本 X14 Plus 2024 R7 (16GB+512GB)
 FMI-721: 荣耀笔记本 X14 Plus 2024 R7 (32GB+1TB)
 荣耀笔记本 X14 Plus 2025 (FermiB):
 FRB-X: 荣耀笔记本 X14 Plus 2025
+荣耀笔记本 X14 Plus 2026:
+LVC-X: 荣耀笔记本 X14 Plus 2026
 荣耀 MagicBook X 15 (BohrBR):
 BBR-WAI9: 荣耀 MagicBook X 15 i3
 BBR-WAH9: 荣耀 MagicBook X 15 i5
@@ -843,6 +892,8 @@ BRG-765: 荣耀笔记本 X16 2025 i7 (16GB+512GB)
 BRG-761: 荣耀笔记本 X16 2025 i7 (16GB+1TB)
 荣耀笔记本 X16 2026 (BornG):
 BRG-X: 荣耀笔记本 X16 2026
+荣耀笔记本 X16 2026 战斗版:
+GOG-X: 荣耀笔记本 X16 2026 战斗版
 荣耀笔记本 X16 锐龙版 2026:
 GOH-X: 荣耀笔记本 X16 锐龙版 2026
 荣耀笔记本 X16 Plus 2024 (BornI):
@@ -850,14 +901,21 @@ BRI-76: 荣耀笔记本 X16 Plus 2024 R7 (16GB+512GB)
 BRI-721: 荣耀笔记本 X16 Plus 2024 R7 (32GB+1TB)
 荣耀笔记本 X16 Plus 2025 (BornB):
 BRB-X: 荣耀笔记本 X16 Plus 2025
+荣耀笔记本 X16 Plus 2026:
+LHC-X: 荣耀笔记本 X16 Plus 2026
 荣耀 MagicBook Z3 14 2023 (FermiF):
 FRI-F56Z: 荣耀 MagicBook Z3 14 2023 i5
+荣耀游戏本系列
 荣耀猎人游戏本 V700:
 FRD-WDG9: 荣耀猎人游戏本 V700 i5 (8GB+512GB) (华为终端)
 FRD-WFG9: 荣耀猎人游戏本 V700 i5 (16GB+512GB) (华为终端)
 FRD-WFD9: 荣耀猎人游戏本 V700 i7 (16GB+512GB) (华为终端)
 FRR-WFG9: 荣耀猎人游戏本 V700 i5 (16GB+512GB) (荣耀终端)
 FRR-WFD9: 荣耀猎人游戏本 V700 i7 (16GB+512GB) (荣耀终端)
+荣耀 WIN 游戏本 H7:
+NWB-G: 荣耀 WIN 游戏本 H7
+荣耀 WIN 游戏本 H9:
+NWC2-G: 荣耀 WIN 游戏本 H9
 荣耀智慧屏
 荣耀智慧屏 (Oscar):
 OSCA-550A: 荣耀智慧屏 55 英寸 (2GB+16GB)
@@ -922,10 +980,14 @@ STL-L19: 荣耀手表 5
 HAL-L19: 荣耀手表 5 Pro
 荣耀手表 5 Ultra (Tumir):
 TUR-L19: 荣耀手表 5 Ultra
-荣耀手表 Fit:
-IVY-B39: 荣耀手表 Fit
+荣耀手表 GS 5 / 荣耀手表 Fit:
+IVY-B39: 荣耀手表 GS 5 / 荣耀手表 Fit
 荣耀手表 X5:
 LWS-WB10: 荣耀手表 X5
+荣耀手表 X5i:
+WTS-B19: 荣耀手表 X5i
+荣耀手表 6 Plus:
+ROM-B19: 荣耀手表 6 Plus
 荣耀手环 3:
 NYX-B10HN: 荣耀手环 3 标准版
 NYX-B20HN: 荣耀手环 3 NFC 版

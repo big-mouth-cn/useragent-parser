@@ -155,6 +155,16 @@ L65MB-S,,Xiaomi,,小米电视 S65 Mini LED 2025,,Phone,,5.5
 L75MB-S,,Xiaomi,,小米电视 S75 Mini LED 2025,,Phone,,5.5
 L85MB-S,,Xiaomi,,小米电视 S85 Mini LED 2025,,Phone,,5.5
 L98MB-S,,Xiaomi,,小米电视 S98 Mini LED 2025,,Phone,,5.5
+L55MC-S,,Xiaomi,,小米电视 S55 Mini LED 2026,,Phone,,5.5
+L55MC-SD,,Xiaomi,,小米电视 S55 Mini LED 2026,,Phone,,5.5
+L65MC-S,,Xiaomi,,小米电视 S65 Mini LED 2026,,Phone,,5.5
+L65MC-SD,,Xiaomi,,小米电视 S65 Mini LED 2026,,Phone,,5.5
+L75MC-S,,Xiaomi,,小米电视 S75 Mini LED 2026,,Phone,,5.5
+L75MC-SD,,Xiaomi,,小米电视 S75 Mini LED 2026,,Phone,,5.5
+L85MC-S,,Xiaomi,,小米电视 S85 Mini LED 2026,,Phone,,5.5
+L85MC-SD,,Xiaomi,,小米电视 S85 Mini LED 2026,,Phone,,5.5
+L100MC-S,,Xiaomi,,小米电视 S100 Mini LED 2026,,Phone,,5.5
+L100MC-SD,,Xiaomi,,小米电视 S100 Mini LED 2026,,Phone,,5.5
 L65MA-SM,,Xiaomi,,小米电视 S Pro 65 Mini LED,,Phone,,5.5
 L75MA-SM,,Xiaomi,,小米电视 S Pro 75 Mini LED,,Phone,,5.5
 L85MA-SM,,Xiaomi,,小米电视 S Pro 85 Mini LED,,Phone,,5.5
@@ -209,6 +219,7 @@ L75MA-RA,,Xiaomi,,Redmi 智能电视 A75 2025,,Phone,,5.5
 L32RA-RAE,,Xiaomi,,REDMI 电视 A32 2025 节能版,,Phone,,5.5
 L43RA-RAE,,Xiaomi,,REDMI 电视 A43 2025 节能版,,Phone,,5.5
 L50RB-RAE,,Xiaomi,,REDMI 电视 A50 2025 节能版,,Phone,,5.5
+L50RB-RAD,,Xiaomi,,REDMI 电视 A50 一级能效版,,Phone,,5.5
 L55RB-RAE,,Xiaomi,,REDMI 电视 A55 2025 节能版,,Phone,,5.5
 L65RB-RAE,,Xiaomi,,REDMI 电视 A65 2025 节能版,,Phone,,5.5
 L70RB-RAE,,Xiaomi,,REDMI 电视 A70 2025 节能版,,Phone,,5.5
@@ -224,6 +235,12 @@ L50RB-APE,,Xiaomi,,REDMI 智能电视 A Pro 50 2025 节能版,,Phone,,5.5
 L55RB-APE,,Xiaomi,,REDMI 智能电视 A Pro 55 2025 节能版,,Phone,,5.5
 L65RB-APE,,Xiaomi,,REDMI 智能电视 A Pro 65 2025 节能版,,Phone,,5.5
 L75RB-APE,,Xiaomi,,REDMI 智能电视 A Pro 75 2025 节能版,,Phone,,5.5
+L43RC-AP,,Xiaomi,,REDMI 电视 A Pro 43 2026,,Phone,,5.5
+L50RC-AP,,Xiaomi,,REDMI 电视 A Pro 50 2026,,Phone,,5.5
+L55RC-AP,,Xiaomi,,REDMI 电视 A Pro 55 2026,,Phone,,5.5
+L65RC-AP,,Xiaomi,,REDMI 电视 A Pro 65 2026,,Phone,,5.5
+L70RB-APD,,Xiaomi,,REDMI 电视 A Pro 70 2026,,Phone,,5.5
+L75RC-AP,,Xiaomi,,REDMI 电视 A Pro 75 2026,,Phone,,5.5
 L50M5-RK,,Xiaomi,,Redmi 智能电视 X50,,Phone,,5.5
 L55M5-RK,,Xiaomi,,Redmi 智能电视 X55,,Phone,,5.5
 L65M5-RK,,Xiaomi,,Redmi 智能电视 X65,,Phone,,5.5
@@ -269,6 +286,13 @@ L85RB-MAX,,Xiaomi,,Redmi 智能电视 MAX 85 2025,,Phone,,5.5
 L85RB-MAXE,,Xiaomi,,REDMI 电视 MAX 85 2025 节能版,,Phone,,5.5
 L100RA-MAX,,Xiaomi,,Redmi 智能电视 MAX 100 2025,,Phone,,5.5
 L100RA-MAXE,,Xiaomi,,REDMI 电视 MAX 100 2025 节能版,,Phone,,5.5
+L85RC-MAXE,,Xiaomi,,REDMI 电视 MAX 85 一级能效版,,Phone,,5.5
+L85RC-AP,,Xiaomi,,REDMI 电视 MAX 85 2026,,Phone,,5.5
+L100RC-MAXE,,Xiaomi,,REDMI 电视 MAX 100 一级能效版,,Phone,,5.5
+L100RC-AP,,Xiaomi,,REDMI 电视 MAX 100 2026,,Phone,,5.5
+P27UDA-RGP,,Xiaomi,,REDMI 显示器 G Pro 27U,,Phone,,5.5
+P27UEA-RGP,,Xiaomi,,REDMI 显示器 G Pro 27U 2026,,Phone,,5.5
+P32UEA-RGP,,Xiaomi,,REDMI 显示器 G Pro 32U 2026,,Phone,,5.5
 MDZ-18-DA,,Xiaomi,,小米电视主机,,Phone,,5.5
 MDZ-19-DA,,Xiaomi,,小米家庭影院,,Phone,,5.5
 MDZ-05-AA,,Xiaomi,,小米盒子,,Phone,,5.5
@@ -370,6 +394,9 @@ M2101K9C,,Xiaomi,,小米 11,,Phone,,5.5
 2509FPN0BC,,Xiaomi,,Xiaomi 17 Pro Max,,Phone,,5.5
 2512BPNDAC,,Xiaomi,,Xiaomi 17 Ultra,,Phone,,5.5
 25128PNA1C,,Xiaomi,,Xiaomi 17 Ultra by Leica,,Phone,,5.5
+2605EPN8EC,,Xiaomi,,Xiaomi 17 Max,,Phone,,5.5
+M531DA,,Xiaomi,,Xiaomi 17T,,Phone,,5.5
+M025EC,,Xiaomi,,Xiaomi 17T Pro,,Phone,,5.5
 2014616,,Xiaomi,,小米 Note,,Phone,,5.5
 2014619,,Xiaomi,,小米 Note,,Phone,,5.5
 2014618,,Xiaomi,,小米 Note,,Phone,,5.5
@@ -584,6 +611,8 @@ M2003J15SC,,Xiaomi,,Redmi 10X,,Phone,,5.5
 24069RA21C,,Xiaomi,,Redmi Turbo 3,,Phone,,5.5
 24129RT7CC,,Xiaomi,,REDMI Turbo 4,,Phone,,5.5
 25053RT47C,,Xiaomi,,REDMI Turbo 4 Pro,,Phone,,5.5
+2511FRT34C,,Xiaomi,,REDMI Turbo 5,,Phone,,5.5
+2602BRT18C,,Xiaomi,,REDMI Turbo 5 Max,,Phone,,5.5
 M1903F10A,,Xiaomi,,Redmi K20,,Phone,,5.5
 M1903F10C,,Xiaomi,,Redmi K20 运营商,,Phone,,5.5
 M1903F11A,,Xiaomi,,Redmi K20 Pro,,Phone,,5.5
@@ -622,11 +651,13 @@ M2012K10C,,Xiaomi,,Redmi K40 游戏,,Phone,,5.5
 2510DRK44C,,Xiaomi,,REDMI K90,,Phone,,5.5
 25102RKBEC,,Xiaomi,,REDMI K90 Pro Max,,Phone,,5.5
 25102RK69C,,Xiaomi,,REDMI K90 Pro Max 冠军版,,Phone,,5.5
+2604FRK1EC,,Xiaomi,,REDMI K90 Max,,Phone,,5.5
 2016020,,Xiaomi,,红米 Pro,,Phone,,5.5
 2016021,,Xiaomi,,红米 Pro,,Phone,,5.5
 M1803E6E,,Xiaomi,,红米 S2,,Phone,,5.5
 M1803E6T,,Xiaomi,,红米 S2,,Phone,,5.5
 M1803E6C,,Xiaomi,,红米 S2,,Phone,,5.5
+26020RN1AC,,Xiaomi,,REDMI R70,,Phone,,5.5
 22081283C,,Xiaomi,,Redmi Pad,,Phone,,5.5
 23073RPBFC,,Xiaomi,,Redmi Pad SE,,Phone,,5.5
 23073RPBFC,,Xiaomi,,Redmi Pad M7,,Phone,,5.5
@@ -635,10 +666,15 @@ M1803E6C,,Xiaomi,,红米 S2,,Phone,,5.5
 25040RP0AC,,Xiaomi,,REDMI Pad 2,,Phone,,5.5
 25099RP13C,,Xiaomi,,REDMI Pad 2 Pro,,Phone,,5.5
 2509BRP2DC,,Xiaomi,,REDMI Pad 2 Pro,,Phone,,5.5
+2603ARP14C,,Xiaomi,,REDMI Pad 2 SE,,Phone,,5.5
+2604ERP4DC,,Xiaomi,,REDMI Pad 2 SE,,Phone,,5.5
 25079RPDCC,,Xiaomi,,REDMI K Pad,,Phone,,5.5
+26048RP6AC,,Xiaomi,,REDMI K Pad 2,,Phone,,5.5
 FYJ01QP,,Xiaomi,,小米米家翻译机,,Phone,,5.5
 21051191C,,Xiaomi,,CyberDog 仿生四足机器人,,Phone,,5.5
-2503CVPC6C,,Xiaomi,,Xiaomi YU7 后排,,Phone,,5.5
+2405AVPB7C,,Xiaomi,,小米澎湃智能座舱,,Phone,,5.5
+25033VP3FC,,Xiaomi,,小米澎湃智能座舱,,Phone,,5.5
+2503CVPC6C,,Xiaomi,,小米汽车后排,,Phone,,5.5
 HUAWEI MT1-T00,,Huawei,,华为 Ascend Mate,,Phone,,5.5
 HUAWEI MT1-U06,,Huawei,,华为 Ascend Mate,,Phone,,5.5
 HUAWEI MT2-U071,,Huawei,,华为 Ascend Mate 2,,Phone,,5.5
@@ -796,8 +832,13 @@ HED-AL00,,Huawei,,HUAWEI Pura 80,,Phone,,5.5
 LMR-AL00,,Huawei,,HUAWEI Pura 80 Pro,,Phone,,5.5
 LMR-AL10,,Huawei,,HUAWEI Pura 80 Pro+,,Phone,,5.5
 LMR-AL10,,Huawei,,HUAWEI Pura 80 Ultra,,Phone,,5.5
+KEE-AL00,,Huawei,,HUAWEI Pura 90,,Phone,,5.5
+MLN-AL00,,Huawei,,HUAWEI Pura 90 Pro,,Phone,,5.5
+SCA-AL00,,Huawei,,HUAWEI Pura 90 Pro Max,,Phone,,5.5
 VDE-AL00,,Huawei,,HUAWEI Pura X,,Phone,,5.5
 VDE-AL10,,Huawei,,HUAWEI Pura X 典藏版,,Phone,,5.5
+HOP-AL00,,Huawei,,HUAWEI Pura X Max,,Phone,,5.5
+HOP-AL10,,Huawei,,HUAWEI Pura X Max 典藏版,,Phone,,5.5
 BAL-AL60,,Huawei,,HUAWEI Pocket S,,Phone,,5.5
 LEM-AL00,,Huawei,,HUAWEI Pocket 2,,Phone,,5.5
 LEM-AL50,,Huawei,,HUAWEI Pocket 2,,Phone,,5.5
@@ -984,6 +1025,9 @@ BRE-AL80a,,Huawei,,华为畅享 70X,,Phone,,5.5
 BRE-AL00a,,Huawei,,华为畅享 70X 活力版,,Phone,,5.5
 BRE-AL00b,,Huawei,,华为畅享 70X 活力版,,Phone,,5.5
 JUY-AL00,,Huawei,,华为畅享 80,,Phone,,5.5
+JUY-AL80,,Huawei,,华为畅享 90,,Phone,,5.5
+JUY-AL50,,Huawei,,华为畅享 90 Plus,,Phone,,5.5
+CHZ-AL00,,Huawei,,华为畅享 90 Pro Max,,Phone,,5.5
 S8-301W,,Huawei,,华为 MediaPad M1,,Phone,,5.5
 S8-301U,,Huawei,,华为 MediaPad M1,,Phone,,5.5
 S8-303L,,Huawei,,华为 MediaPad M1,,Phone,,5.5
@@ -1122,16 +1166,20 @@ KOB2KZ-AL00,,Huawei,,华为擎云 C5,,Phone,,5.5
 BTKZ-W00,,Huawei,,华为擎云 C5,,Phone,,5.5
 BTKZ-AL00,,Huawei,,华为擎云 C5,,Phone,,5.5
 BJS5-W00,,Huawei,,华为擎云 C5,,Phone,,5.5
+BYD5-W10 BYS5-W10 BJD5-W10,,Huawei,,华为擎云 C5,,Phone,,5.5
+BYD5-AL10 BYS-AL10 BJD-AL10,,Huawei,,华为擎云 C5,,Phone,,5.5
 BZI-W00 BZI-W20,,Huawei,,华为平板 C5e,,Phone,,5.5
 BZI-AL00 BZI-AL20,,Huawei,,华为平板 C5e,,Phone,,5.5
 AGS5Z-W09 AGS5Z-W19,,Huawei,,华为擎云 C5e,,Phone,,5.5
 AGS5Z-AL00,,Huawei,,华为擎云 C5e,,Phone,,5.5
-BZF5-W00 BLF5-W00 BZH5-W00,,Huawei,,华为擎云 C5e,,Phone,,5.5
-BZF5-W00,,Huawei,,华为擎云 C5s 11 英寸,,Phone,,5.5
+BZF5-W00 BZH5-W00,,Huawei,,华为擎云 C5e,,Phone,,5.5
+BZF5-W00 BZH5-W00,,Huawei,,华为擎云 C5s 11 英寸,,Phone,,5.5
+BLF5-W00,,Huawei,,华为擎云 C5x 11 英寸,,Phone,,5.5
 BVE-W10,,Huawei,,华为擎云 C5z,,Phone,,5.5
 DBY-W09,,Huawei,,华为平板 C7,,Phone,,5.5
 DBY2Z-AL00,,Huawei,,华为擎云 C7 11.5 英寸,,Phone,,5.5
 BBG7-W00,,Huawei,,华为擎云 C7,,Phone,,5.5
+BBH7-W00,,Huawei,,华为擎云 C7,,Phone,,5.5
 WEB-W00,,Huawei,,华为擎云 C9 13.2 英寸,,Phone,,5.5
 HZ-W09,,Huawei,,HUAWEI MateBook m3,,Phone,,5.5
 HZ-W19,,Huawei,,HUAWEI MateBook m5,,Phone,,5.5
@@ -1202,6 +1250,8 @@ KLVG-16,,Huawei,,HUAWEI MateBook 14 2023,,Phone,,5.5
 KLVG-32,,Huawei,,HUAWEI MateBook 14 2023,,Phone,,5.5
 FLMH-16,,Huawei,,HUAWEI MateBook 14 酷睿 Ultra,,Phone,,5.5
 FLMH-32,,Huawei,,HUAWEI MateBook 14 酷睿 Ultra,,Phone,,5.5
+MNTXM-24A,,Huawei,,HUAWEI MateBook 14 鸿蒙版,,Phone,,5.5
+MNTXM-32A,,Huawei,,HUAWEI MateBook 14 鸿蒙版,,Phone,,5.5
 HKD-W58,,Huawei,,HUAWEI MateBook 14s i5,,Phone,,5.5
 HKD-W56,,Huawei,,HUAWEI MateBook 14s i5,,Phone,,5.5
 HKD-W76,,Huawei,,HUAWEI MateBook 14s i7,,Phone,,5.5
@@ -1337,7 +1387,8 @@ KLVV-W5821,,Huawei,,华为擎云 L420,,Phone,,5.5
 KLVV-W5821B,,Huawei,,华为擎云 L420,,Phone,,5.5
 KLVV-W5821C,,Huawei,,华为擎云 L420,,Phone,,5.5
 KLVV-W5821D,,Huawei,,华为擎云 L420,,Phone,,5.5
-HAD-W72-001 HAD-W72-002 HAD-W72-003 HAD-W72-004 HAD-W72-005 HAD-W72-006 HAD-W72-007 HAD-W72-008 HAD-W72-009 HAD-W72-010,,Huawei,,华为擎云 HM940,,Phone,,5.5
+HAD-W72-001,,Huawei,,华为擎云 HM940,,Phone,,5.5
+HAD-W72-006,,Huawei,,华为擎云 HM940,,Phone,,5.5
 HEGE-550,,Huawei,,华为智慧屏 V55i-A,,Phone,,5.5
 HEGE-550B,,Huawei,,华为智慧屏 V55i-B,,Phone,,5.5
 HEGE-560,,Huawei,,华为智慧屏 V65,,Phone,,5.5
@@ -1411,6 +1462,15 @@ HD6XAJMS,,Huawei,,华为智慧屏 S6 Pro 65,,Phone,,5.5
 HD7XAJMS,,Huawei,,华为智慧屏 S6 Pro 75,,Phone,,5.5
 HD8XAJMS,,Huawei,,华为智慧屏 S6 Pro 85,,Phone,,5.5
 HD9XAJMS,,Huawei,,华为智慧屏 S6 Pro 98,,Phone,,5.5
+HD55KLY26B,,Huawei,,华为智慧屏 S7 55,,Phone,,5.5
+HD65KLY26B,,Huawei,,华为智慧屏 S7 65,,Phone,,5.5
+HD75KLY26B,,Huawei,,华为智慧屏 S7 75,,Phone,,5.5
+HD85KLY26B,,Huawei,,华为智慧屏 S7 85,,Phone,,5.5
+HD98QINA,,Huawei,,华为智慧屏 S7 98,,Phone,,5.5
+HD6XNEWN,,Huawei,,华为智慧屏 S7 Pro 65,,Phone,,5.5
+HD7XNEWN,,Huawei,,华为智慧屏 S7 Pro 75,,Phone,,5.5
+HD8XNEWN,,Huawei,,华为智慧屏 S7 Pro 85,,Phone,,5.5
+HD9XNEWN,,Huawei,,华为智慧屏 S7 Pro 98,,Phone,,5.5
 HD55DESA,,Huawei,,华为智慧屏 SE 55,,Phone,,5.5
 HD55DESZ,,Huawei,,华为智慧屏 SE 55 畅连通话版 1080P,,Phone,,5.5
 HD55DESY,,Huawei,,华为智慧屏 SE 55 畅连通话版 1080P 金属底座,,Phone,,5.5
@@ -1463,6 +1523,18 @@ HD85KULU,,Huawei,,华为 Vision 智慧屏 5 SE 85,,Phone,,5.5
 HD65NEWN,,Huawei,,华为 Vision 智慧屏 5 Pro 65,,Phone,,5.5
 HD75NEWN,,Huawei,,华为 Vision 智慧屏 5 Pro 75,,Phone,,5.5
 HD85NEWN,,Huawei,,华为 Vision 智慧屏 5 Pro 85,,Phone,,5.5
+HD6XWATN,,Huawei,,华为 Vision 智慧屏 6 65,,Phone,,5.5
+HD7XWATN,,Huawei,,华为 Vision 智慧屏 6 75,,Phone,,5.5
+HD8XWATN,,Huawei,,华为 Vision 智慧屏 6 85,,Phone,,5.5
+HD9XWATN,,Huawei,,华为 Vision 智慧屏 6 98,,Phone,,5.5
+HD55KLY26A,,Huawei,,华为 Vision 智慧屏 6 SE 55,,Phone,,5.5
+HD65KLY26A,,Huawei,,华为 Vision 智慧屏 6 SE 65,,Phone,,5.5
+HD75KLY26A,,Huawei,,华为 Vision 智慧屏 6 SE 75,,Phone,,5.5
+HD85KLY26A,,Huawei,,华为 Vision 智慧屏 6 SE 85,,Phone,,5.5
+HD1XAJMS,,Huawei,,华为 Vision 智慧屏 6 Pro 65,,Phone,,5.5
+HD77AJMS,,Huawei,,华为 Vision 智慧屏 6 Pro 75,,Phone,,5.5
+HD85AJMS,,Huawei,,华为 Vision 智慧屏 6 Pro 85,,Phone,,5.5
+HD98AJMS,,Huawei,,华为 Vision 智慧屏 6 Pro 98,,Phone,,5.5
 HD55DESB,,Huawei,,华为智慧屏 B3-500,,Phone,,5.5
 HD65DESB,,Huawei,,华为智慧屏 B3-600,,Phone,,5.5
 HDB325A7,,Huawei,,华为智慧屏 B3 55,,Phone,,5.5
@@ -1496,6 +1568,7 @@ MCH-AL00,,Huawei,,HUAWEI WATCH Ultimate 2 非凡探索,,Phone,,5.5
 CLB-B19,,Huawei,,HUAWEI WATCH ULTIMATE DESIGN 非凡大师 黄金款,,Phone,,5.5
 EDD-B39,,Huawei,,HUAWEI WATCH ULTIMATE DESIGN 非凡大师 蓝宝石黄金款,,Phone,,5.5
 LNG-AL00,,Huawei,,HUAWEI WATCH ULTIMATE DESIGN 非凡大师 紫金款,,Phone,,5.5
+CHC-AL00,,Huawei,,HUAWEI WATCH ULTIMATE DESIGN 非凡大师 星钻绽放,,Phone,,5.5
 ELA-B19,,Huawei,,HUAWEI WATCH GT 雅致款,,Phone,,5.5
 FTN-B19,,Huawei,,HUAWEI WATCH GT 时尚版,,Phone,,5.5
 DAN-B19,,Huawei,,HUAWEI WATCH GT 2 42mm,,Phone,,5.5
@@ -1520,6 +1593,7 @@ ATM-B19,,Huawei,,HUAWEI WATCH GT 6 46mm,,Phone,,5.5
 KSU-B29,,Huawei,,HUAWEI WATCH GT 6 Pro 42mm,,Phone,,5.5
 ATM-B29,,Huawei,,HUAWEI WATCH GT 6 Pro 46mm,,Phone,,5.5
 RUN-B19 RUN-B29,,Huawei,,HUAWEI WATCH GT Runner,,Phone,,5.5
+CHT-B19,,Huawei,,HUAWEI WATCH GT Runner 2,,Phone,,5.5
 OCF-B29,,Huawei,,HUAWEI WATCH GT 2022 典藏版,,Phone,,5.5
 AND-B19,,Huawei,,HUAWEI WATCH GT Cyber,,Phone,,5.5
 TIA-B19,,Huawei,,HUAWEI WATCH FIT,,Phone,,5.5
@@ -1530,12 +1604,15 @@ YDA-B19V,,Huawei,,HUAWEI WATCH FIT 2 雅致款,,Phone,,5.5
 SLO-B19,,Huawei,,HUAWEI WATCH FIT 3,,Phone,,5.5
 SYA-B19,,Huawei,,HUAWEI WATCH FIT 4,,Phone,,5.5
 SYA-B29,,Huawei,,HUAWEI WATCH FIT 4 Pro,,Phone,,5.5
+NKI-B19,,Huawei,,HUAWEI WATCH FIT 5,,Phone,,5.5
+NKI-B29,,Huawei,,HUAWEI WATCH FIT 5 Pro,,Phone,,5.5
 MLY-B10,,Huawei,,HUAWEI WATCH D,,Phone,,5.5
 MLY-B11,,Huawei,,HUAWEI WATCH D 米白色氟橡胶表带,,Phone,,5.5
 LCA-B10,,Huawei,,HUAWEI WATCH D2 幻夜黑,,Phone,,5.5
 LCA-B11,,Huawei,,HUAWEI WATCH D2 晨曦金,,Phone,,5.5
 LCA-B29,,Huawei,,HUAWEI WATCH D2 星云蓝,,Phone,,5.5
 SGA-B19,,Huawei,,HUAWEI WATCH Buds,,Phone,,5.5
+LBA-B19,,Huawei,,HUAWEI WATCH Buds 2,,Phone,,5.5
 MIL-B29B,,Huawei,,HUAWEI WATCH B5-532,,Phone,,5.5
 JPT-B29B,,Huawei,,HUAWEI WATCH B5-536,,Phone,,5.5
 ODN-B99,,Huawei,,HUAWEI WATCH B5-736,,Phone,,5.5
@@ -1543,10 +1620,13 @@ GLL-AL30B,,Huawei,,HUAWEI WATCH B7-536,,Phone,,5.5
 GLL-AL09B,,Huawei,,HUAWEI WATCH B7-738,,Phone,,5.5
 MLY-B10,,Huawei,,HUAWEI WATCH B9-D10,,Phone,,5.5
 SYA-B19B,,Huawei,,华为擎云 H3540,,Phone,,5.5
+SLO-B19,,Huawei,,华为擎云 H3Y10,,Phone,,5.5
 PNX-B19B,,Huawei,,华为擎云 H5546,,Phone,,5.5
 VLI-B19B,,Huawei,,华为擎云 H5556,,Phone,,5.5
+ATM-B19B,,Huawei,,华为擎云 H5566,,Phone,,5.5
 VLI-B29B,,Huawei,,华为擎云 H5756,,Phone,,5.5
 ARC-AL2B,,Huawei,,华为擎云 H7546,,Phone,,5.5
+RTS-AL2B,,Huawei,,华为擎云 H7556,,Phone,,5.5
 LCA-B12,,Huawei,,华为擎云 H9D20,,Phone,,5.5
 ERS-B29,,Huawei,,华为运动手环,,Phone,,5.5
 TER-B09,,Huawei,,华为手环 3,,Phone,,5.5
@@ -1569,6 +1649,10 @@ KIM-B29,,Huawei,,华为手环 9 NFC 版,,Phone,,5.5
 NOR-B19,,Huawei,,华为手环 10,,Phone,,5.5
 NOR-B29,,Huawei,,华为手环 10,,Phone,,5.5
 NOR-B39,,Huawei,,华为手环 10 NFC 版,,Phone,,5.5
+CDY-B19,,Huawei,,华为手环 11,,Phone,,5.5
+CDY-B29,,Huawei,,华为手环 11,,Phone,,5.5
+CDY-B39,,Huawei,,华为手环 11 NFC 版,,Phone,,5.5
+CDY-B59,,Huawei,,华为手环 11 Pro,,Phone,,5.5
 GMN-BX9,,Huawei,,华为手环 B3,,Phone,,5.5
 GRU-B09,,Huawei,,华为手环 B3,,Phone,,5.5
 JNS-BX9,,Huawei,,华为手环 B5,,Phone,,5.5
@@ -1587,11 +1671,14 @@ KTY-L10D,,Huawei,,华为儿童手表 5 新耀版,,Phone,,5.5
 TGR-L10,,Huawei,,华为儿童手表 5 Pro,,Phone,,5.5
 ALA-AL10,,Huawei,,华为儿童手表 5X,,Phone,,5.5
 AHP-AL10,,Huawei,,华为儿童手表 5X Pro,,Phone,,5.5
+DRA-L10,,Huawei,,华为超新星手表 X1,,Phone,,5.5
+DRP-L10,,Huawei,,华为超新星手表 X1 Pro,,Phone,,5.5
 CMG0-PER,,Huawei,,HUAWEI X GENTLE MONSTER Eyewear,,Phone,,5.5
 FIJ-CG020,,Huawei,,HUAWEI X GENTLE MONSTER Eyewear II,,Phone,,5.5
 EVI-CG010,,Huawei,,华为智能眼镜,,Phone,,5.5
 LFT-G00,,Huawei,,华为智能眼镜 2,,Phone,,5.5
 ALI-CG01,,Huawei,,HUAWEI Vision Glass,,Phone,,5.5
+AIL-G01,,Huawei,,华为 AI 眼镜,,Phone,,5.5
 HUAWEI U9500,,Huawei,,华为 Ascend D1,,Phone,,5.5
 HUAWEI U9500E,,Huawei,,华为 Ascend D1 XL,,Phone,,5.5
 HUAWEI U9510,,Huawei,,华为 Ascend D1,,Phone,,5.5
@@ -1610,6 +1697,8 @@ A024,,Nothing,,Nothing Phone,,Phone,,5.5
 A059,,Nothing,,Nothing Phone,,Phone,,5.5
 A059P,,Nothing,,Nothing Phone,,Phone,,5.5
 A001T,,Nothing,,Nothing Phone,,Phone,,5.5
+A069,,Nothing,,Nothing Phone,,Phone,,5.5
+A069P,,Nothing,,Nothing Phone,,Phone,,5.5
 A015,,Nothing,,CMF Phone 1,,Phone,,5.5
 A001,,Nothing,,CMF Phone 2 Pro,,Phone,,5.5
 ONE A0001,,OnePlus,,一加手机,,Phone,,5.5
@@ -1737,8 +1826,14 @@ PLR110,,OnePlus,,一加 Ace 6T 国行版,,Phone,,5.5
 CPH2767,,OnePlus,,一加 15R,,Phone,,5.5
 CPH2769,,OnePlus,,一加 15R,,Phone,,5.5
 CPH2771,,OnePlus,,一加 15R,,Phone,,5.5
+PLZ110,,OnePlus,,一加 15T 国行版,,Phone,,5.5
+PMB110,,OnePlus,,一加 Ace 6,,Phone,,5.5
 PLU110,,OnePlus,,一加 Turbo 6 国行版,,Phone,,5.5
+CPH2793,,OnePlus,,一加 Nord 6,,Phone,,5.5
+CPH2795,,OnePlus,,一加 Nord 6,,Phone,,5.5
 PLY110,,OnePlus,,一加 Turbo 6V 国行版,,Phone,,5.5
+CPH2805,,OnePlus,,一加 Nord CE 6,,Phone,,5.5
+CPH2807,,OnePlus,,一加 Nord CE 6,,Phone,,5.5
 AC2001,,OnePlus,,一加 Nord,,Phone,,5.5
 AC2003,,OnePlus,,一加 Nord,,Phone,,5.5
 DN2101,,OnePlus,,一加 Nord 2,,Phone,,5.5
@@ -1764,6 +1859,7 @@ CPH2619,,OnePlus,,一加 Nord CE 4,,Phone,,5.5
 CPH2621,,OnePlus,,一加 Nord CE 4,,Phone,,5.5
 CPH2717,,OnePlus,,一加 Nord CE 5,,Phone,,5.5
 CPH2719,,OnePlus,,一加 Nord CE 5,,Phone,,5.5
+CPH2943,,OnePlus,,一加 Nord CE 6,,Phone,,5.5
 BE2025,,OnePlus,,一加 Nord N10 Metro 版,,Phone,,5.5
 BE2026,,OnePlus,,一加 Nord N10,,Phone,,5.5
 BE2029,,OnePlus,,一加 Nord N10,,Phone,,5.5
@@ -1793,6 +1889,8 @@ OPD2481,,OnePlus,,一加平板,,Phone,,5.5
 OPD2504,,OnePlus,,一加平板 Go 2,,Phone,,5.5
 OPD2505,,OnePlus,,一加平板 Go 2,,Phone,,5.5
 OPD2508,,OnePlus,,一加平板 2,,Phone,,5.5
+OPD2513,,OnePlus,,一加平板 3 Pro 国行版,,Phone,,5.5
+OPD2514,,OnePlus,,一加平板 4,,Phone,,5.5
 W101IN,,OnePlus,,一加 Band,,Phone,,5.5
 OPBBE221,,OnePlus,,一加 Nord Watch,,Phone,,5.5
 W301CN,,OnePlus,,一加手表 国行版,,Phone,,5.5
@@ -1804,6 +1902,7 @@ OPWWE231,,OnePlus,,一加手表 2,,Phone,,5.5
 ~OPWW251,,OnePlus,,一加手表 3 国行版~,,Phone,,5.5
 OPWWE251,,OnePlus,,一加手表 3,,Phone,,5.5
 OPWE242,,OnePlus,,一加手表 3 43mm,,Phone,,5.5
+OPWWE261,,OnePlus,,一加手表 4,,Phone,,5.5
 ONE A0001,,OnePlus,,OnePlus One China,,Phone,,5.5
 ONE A1001,,OnePlus,,OnePlus One China Unicom,,Phone,,5.5
 ONE A2001,,OnePlus,,OnePlus 2 China,,Phone,,5.5
@@ -1929,8 +2028,14 @@ PLR110,,OnePlus,,OnePlus Ace 6T China,,Phone,,5.5
 CPH2767,,OnePlus,,OnePlus 15R India,,Phone,,5.5
 CPH2769,,OnePlus,,OnePlus 15R Europe,,Phone,,5.5
 CPH2771,,OnePlus,,OnePlus 15R North America,,Phone,,5.5
+PLZ110,,OnePlus,,OnePlus 15T China,,Phone,,5.5
+PMB110,,OnePlus,,OnePlus Ace 6 Ultra China,,Phone,,5.5
 PLU110,,OnePlus,,OnePlus Turbo 6 China,,Phone,,5.5
+CPH2793,,OnePlus,,OnePlus Nord 6 India,,Phone,,5.5
+CPH2795,,OnePlus,,OnePlus Nord 6 Global,,Phone,,5.5
 PLY110,,OnePlus,,OnePlus Turbo 6V China,,Phone,,5.5
+CPH2805,,OnePlus,,OnePlus Nord CE 6 India,,Phone,,5.5
+CPH2807,,OnePlus,,OnePlus Nord CE 6 Global,,Phone,,5.5
 AC2001,,OnePlus,,OnePlus Nord India,,Phone,,5.5
 AC2003,,OnePlus,,OnePlus Nord Europe,,Phone,,5.5
 DN2101,,OnePlus,,OnePlus Nord 2 India,,Phone,,5.5
@@ -1956,6 +2061,7 @@ CPH2619,,OnePlus,,OnePlus Nord CE 4,,Phone,,5.5
 CPH2621,,OnePlus,,OnePlus Nord CE 4,,Phone,,5.5
 CPH2717,,OnePlus,,OnePlus Nord CE 5 India,,Phone,,5.5
 CPH2719,,OnePlus,,OnePlus Nord CE 5 Global,,Phone,,5.5
+CPH2943,,OnePlus,,OnePlus Nord CE 6,,Phone,,5.5
 BE2025,,OnePlus,,OnePlus Nord N10 Metro,,Phone,,5.5
 BE2026,,OnePlus,,OnePlus Nord N10 North America,,Phone,,5.5
 BE2029,,OnePlus,,OnePlus Nord N10 Europe,,Phone,,5.5
@@ -1976,15 +2082,17 @@ OPD2203,,OnePlus,,OnePlus Pad,,Phone,,5.5
 OPD2304,,OnePlus,,OnePlus Pad Go,,Phone,,5.5
 OPD2305,,OnePlus,,OnePlus Pad Go,,Phone,,5.5
 OPD2407,,OnePlus,,OnePlus Pad,,Phone,,5.5
-OPD2404,,OnePlus,,OnePlus Pad Pro,,Phone,,5.5
+OPD2404,,OnePlus,,OnePlus Pad Pro China,,Phone,,5.5
 OPD2403,,OnePlus,,OnePlus Pad 2,,Phone,,5.5
-OPD2413,,OnePlus,,OnePlus Pad 2 Pro,,Phone,,5.5
-OPD2415,,OnePlus,,OnePlus Pad 3,,Phone,,5.5
+OPD2413,,OnePlus,,OnePlus Pad 2 Pro China,,Phone,,5.5
+OPD2415,,OnePlus,,OnePlus Pad 3 Global,,Phone,,5.5
 OPD2480,,OnePlus,,OnePlus Pad,,Phone,,5.5
 OPD2481,,OnePlus,,OnePlus Pad,,Phone,,5.5
 OPD2504,,OnePlus,,OnePlus Pad Go 2,,Phone,,5.5
 OPD2505,,OnePlus,,OnePlus Pad Go 2,,Phone,,5.5
 OPD2508,,OnePlus,,OnePlus Pad 2,,Phone,,5.5
+OPD2513,,OnePlus,,OnePlus Pad 3 Pro China,,Phone,,5.5
+OPD2514,,OnePlus,,OnePlus Pad 4 Global,,Phone,,5.5
 W101IN,,OnePlus,,OnePlus Band India,,Phone,,5.5
 OPBBE221,,OnePlus,,OnePlus Nord Watch,,Phone,,5.5
 W301CN,,OnePlus,,OnePlus Watch China,,Phone,,5.5
@@ -1996,6 +2104,7 @@ OPWWE231,,OnePlus,,OnePlus Watch 2,,Phone,,5.5
 ~OPWW251,,OnePlus,,OnePlus Watch 3,,Phone,,5.5
 OPWWE251,,OnePlus,,OnePlus Watch 3,,Phone,,5.5
 OPWE242,,OnePlus,,OnePlus Watch 3 43mm,,Phone,,5.5
+OPWWE261,,OnePlus,,OnePlus Watch 4,,Phone,,5.5
 8297,,Coolpad,,酷派大神 F1,,Phone,,5.5
 8297W,,Coolpad,,酷派大神 F1,,Phone,,5.5
 8297D,,Coolpad,,酷派大神 F1,,Phone,,5.5
@@ -2285,6 +2394,39 @@ SM-S731U,,Samsung,,Galaxy S25 FE US Carrier,,Phone,,5.5
 SM-S731U1,,Samsung,,Galaxy S25 FE US Unlocked,,Phone,,5.5
 SM-S731W,,Samsung,,Galaxy S25 FE Canada,,Phone,,5.5
 SM-S731N,,Samsung,,Galaxy S25 FE South Korea,,Phone,,5.5
+SM-S942B,,Samsung,,Galaxy S26 Global,,Phone,,5.5
+SM-S942N,,Samsung,,Galaxy S26 South Korea,,Phone,,5.5
+SM-S942U,,Samsung,,Galaxy S26 US Carrier,,Phone,,5.5
+SM-S942U1,,Samsung,,Galaxy S26 US Unlocked,,Phone,,5.5
+SM-S942W,,Samsung,,Galaxy S26 Canada,,Phone,,5.5
+SM-S9420,,Samsung,,Galaxy S26 China,,Phone,,5.5
+SM-S942Q,,Samsung,,Galaxy S26 Japan,,Phone,,5.5
+SM-S942Z,,Samsung,,Galaxy S26 Japan,,Phone,,5.5
+SM-S942C,,Samsung,,Galaxy S26 Japan,,Phone,,5.5
+SCG36,,Samsung,,Galaxy S26 Japan,,Phone,,5.5
+SC-51G,,Samsung,,Galaxy S26 Japan,,Phone,,5.5
+SM-S947B,,Samsung,,Galaxy S26+ Global,,Phone,,5.5
+SM-S947N,,Samsung,,Galaxy S26+ South Korea,,Phone,,5.5
+SM-S947U,,Samsung,,Galaxy S26+ US Carrier,,Phone,,5.5
+SM-S947U1,,Samsung,,Galaxy S26+ US Unlocked,,Phone,,5.5
+SM-S947W,,Samsung,,Galaxy S26+ Canada,,Phone,,5.5
+SM-S9470,,Samsung,,Galaxy S26+ China,,Phone,,5.5
+SM-S947Q,,Samsung,,Galaxy S26+ Japan,,Phone,,5.5
+SM-S947Z,,Samsung,,Galaxy S26+ Japan,,Phone,,5.5
+SM-S947C,,Samsung,,Galaxy S26+ Japan,,Phone,,5.5
+SCG38,,Samsung,,Galaxy S26+ Japan,,Phone,,5.5
+SC-52G,,Samsung,,Galaxy S26+ Japan,,Phone,,5.5
+SM-S948B,,Samsung,,Galaxy S26 Ultra Global,,Phone,,5.5
+SM-S948U,,Samsung,,Galaxy S26 Ultra US Carrier,,Phone,,5.5
+SM-S948U1,,Samsung,,Galaxy S26 Ultra US Unlocked,,Phone,,5.5
+SM-S948W,,Samsung,,Galaxy S26 Ultra Canada,,Phone,,5.5
+SM-S9480,,Samsung,,Galaxy S26 Ultra China,,Phone,,5.5
+SM-S948N,,Samsung,,Galaxy S26 Ultra South Korea,,Phone,,5.5
+SM-S948Q,,Samsung,,Galaxy S26 Ultra Japan,,Phone,,5.5
+SM-S948Z,,Samsung,,Galaxy S26 Ultra Japan,,Phone,,5.5
+SM-S948C,,Samsung,,Galaxy S26 Ultra Japan,,Phone,,5.5
+SCG37,,Samsung,,Galaxy S26 Ultra Japan,,Phone,,5.5
+SC-53G,,Samsung,,Galaxy S26 Ultra Japan,,Phone,,5.5
 SM-N960F,,Samsung,,Galaxy Note9 Global,,Phone,,5.5
 SM-N960U,,Samsung,,Galaxy Note9 US Carrier,,Phone,,5.5
 SM-N960U1,,Samsung,,Galaxy Note9 US Unlocked,,Phone,,5.5
@@ -2392,6 +2534,7 @@ SM-F966Z,,Samsung,,Galaxy Z Fold7 Japan,,Phone,,5.5
 SCG34,,Samsung,,Galaxy Z Fold7 Japan,,Phone,,5.5
 SC-56F,,Samsung,,Galaxy Z Fold7 Japan,,Phone,,5.5
 SM-F968B,,Samsung,,Galaxy Z TriFold Global,,Phone,,5.5
+SM-F968U1,,Samsung,,Galaxy Z TriFold US Unlocked,,Phone,,5.5
 SM-F9680,,Samsung,,Galaxy Z TriFold China,,Phone,,5.5
 SM-F968N,,Samsung,,Galaxy Z TriFold South Korea,,Phone,,5.5
 SM-F700F,,Samsung,,Galaxy Z Flip Global,,Phone,,5.5
@@ -2510,6 +2653,8 @@ SM-A066E SM-A066B,,Samsung,,Galaxy A06,,Phone,,5.5
 SM-A066M,,Samsung,,Galaxy A06,,Phone,,5.5
 SM-A075F,,Samsung,,Galaxy A07 Global,,Phone,,5.5
 SM-A075M,,Samsung,,Galaxy A07 Latin America,,Phone,,5.5
+SM-A076E SM-A076B,,Samsung,,Galaxy A07,,Phone,,5.5
+SM-A076M,,Samsung,,Galaxy A07,,Phone,,5.5
 SM-A105F SM-A015FN SM-A015G,,Samsung,,Galaxy A10 Global,,Phone,,5.5
 SM-A105M,,Samsung,,Galaxy A10 Latin America,,Phone,,5.5
 SM-A105N,,Samsung,,Galaxy A10 South Korea,,Phone,,5.5
@@ -2586,6 +2731,10 @@ SM-A166P,,Samsung,,Galaxy A16,,Phone,,5.5
 SM-A175F,,Samsung,,Galaxy A17 Global,,Phone,,5.5
 SM-A175N,,Samsung,,Galaxy A17 South Korea,,Phone,,5.5
 SM-A176B,,Samsung,,Galaxy A17,,Phone,,5.5
+SM-A176U,,Samsung,,Galaxy A17,,Phone,,5.5
+SM-A176U1,,Samsung,,Galaxy A17,,Phone,,5.5
+SM-S176V,,Samsung,,Galaxy A17,,Phone,,5.5
+SM-A176W,,Samsung,,Galaxy A17,,Phone,,5.5
 SM-A1760,,Samsung,,Galaxy A17,,Phone,,5.5
 SM-A260F,,Samsung,,Galaxy A2 Core Global,,Phone,,5.5
 SM-A260G,,Samsung,,Galaxy A2 Core India,,Phone,,5.5
@@ -2700,6 +2849,13 @@ SM-S366V,,Samsung,,Galaxy A36,,Phone,,5.5
 SM-A366W,,Samsung,,Galaxy A36,,Phone,,5.5
 SM-A3660,,Samsung,,Galaxy A36,,Phone,,5.5
 SM-A366N,,Samsung,,Galaxy A36,,Phone,,5.5
+SM-A376E,,Samsung,,Galaxy A37,,Phone,,5.5
+SM-A376B,,Samsung,,Galaxy A37,,Phone,,5.5
+SM-A376U,,Samsung,,Galaxy A37,,Phone,,5.5
+SM-A376U1,,Samsung,,Galaxy A37,,Phone,,5.5
+SM-S376V,,Samsung,,Galaxy A37,,Phone,,5.5
+SM-A376W,,Samsung,,Galaxy A37,,Phone,,5.5
+SM-A3760,,Samsung,,Galaxy A37,,Phone,,5.5
 SM-A405FN,,Samsung,,Galaxy A40 Global,,Phone,,5.5
 SM-A405FM,,Samsung,,Galaxy A40 Russia,,Phone,,5.5
 SM-A405S,,Samsung,,Galaxy A40 South Korea,,Phone,,5.5
@@ -2772,15 +2928,24 @@ SM-A546W,,Samsung,,Galaxy A54,,Phone,,5.5
 SM-A5460,,Samsung,,Galaxy A54,,Phone,,5.5
 SCG21,,Samsung,,Galaxy A54,,Phone,,5.5
 SC-53D,,Samsung,,Galaxy A54,,Phone,,5.5
+SM-A546S,,Samsung,,Galaxy Quantum4 South Korea,,Phone,,5.5
 SM-A556E,,Samsung,,Galaxy A55,,Phone,,5.5
 SM-A556B,,Samsung,,Galaxy A55,,Phone,,5.5
 SM-A5560,,Samsung,,Galaxy A55,,Phone,,5.5
 SCG27,,Samsung,,Galaxy A55,,Phone,,5.5
 SC-53E,,Samsung,,Galaxy A55,,Phone,,5.5
+SM-A556S,,Samsung,,Galaxy Quantum5 South Korea,,Phone,,5.5
 SM-A566E,,Samsung,,Galaxy A56,,Phone,,5.5
 SM-A566B,,Samsung,,Galaxy A56,,Phone,,5.5
+SM-A566U1,,Samsung,,Galaxy A56,,Phone,,5.5
 SM-A5660,,Samsung,,Galaxy A56,,Phone,,5.5
-SM-A566S,,Samsung,,Galaxy A56,,Phone,,5.5
+SM-A566S,,Samsung,,Galaxy Quantum6 South Korea,,Phone,,5.5
+SM-A576B,,Samsung,,Galaxy A57,,Phone,,5.5
+SM-A576U1,,Samsung,,Galaxy A57,,Phone,,5.5
+SM-A576W,,Samsung,,Galaxy A57,,Phone,,5.5
+SM-A5760,,Samsung,,Galaxy A57,,Phone,,5.5
+SM-A576Q,,Samsung,,Galaxy A57,,Phone,,5.5
+SM-A576Z,,Samsung,,Galaxy A57,,Phone,,5.5
 SM-A606F,,Samsung,,Galaxy A60 Global,,Phone,,5.5
 SM-A6060,,Samsung,,Galaxy A60 China mainland,,Phone,,5.5
 SM-A606Y,,Samsung,,Galaxy A60 TW,,Phone,,5.5
@@ -2810,6 +2975,7 @@ SM-A805N,,Samsung,,Galaxy A80 South Korea,,Phone,,5.5
 SM-A908B,,Samsung,,Galaxy A90,,Phone,,5.5
 SM-A9080,,Samsung,,Galaxy A90,,Phone,,5.5
 SM-A908N,,Samsung,,Galaxy A90,,Phone,,5.5
+SM-A826S,,Samsung,,Galaxy Quantom2 South Korea,,Phone,,5.5
 SM-M015F SM-M015G,,Samsung,,Galaxy M01,,Phone,,5.5
 SM-M013F,,Samsung,,Galaxy M01 Core,,Phone,,5.5
 SM-M013F,,Samsung,,Galaxy M01s,,Phone,,5.5
@@ -2840,6 +3006,7 @@ SM-M146B,,Samsung,,Galaxy M14,,Phone,,5.5
 SM-M156B,,Samsung,,Galaxy M15,,Phone,,5.5
 SM-M166P,,Samsung,,Galaxy M16,,Phone,,5.5
 SM-M176B,,Samsung,,Galaxy M17,,Phone,,5.5
+SM-M076B,,Samsung,,Galaxy M17e,,Phone,,5.5
 SM-M205N,,Samsung,,Galaxy M20 South Korea,,Phone,,5.5
 SM-M205F,,Samsung,,Galaxy M20 Global,,Phone,,5.5
 SM-M205FN,,Samsung,,Galaxy M20 EU,,Phone,,5.5
@@ -2872,6 +3039,7 @@ SM-M426B,,Samsung,,Galaxy M42,,Phone,,5.5
 SM-M515F,,Samsung,,Galaxy M51,,Phone,,5.5
 SM-M526B SM-M526BR,,Samsung,,Galaxy M52,,Phone,,5.5
 SM-M536B,,Samsung,,Galaxy M53,,Phone,,5.5
+SM-M536S,,Samsung,,Galaxy Quantum3 South Korea,,Phone,,5.5
 SM-M546B,,Samsung,,Galaxy M54,,Phone,,5.5
 SM-M556B,,Samsung,,Galaxy M55,,Phone,,5.5
 SM-M556E,,Samsung,,Galaxy M55,,Phone,,5.5
@@ -2902,6 +3070,7 @@ SM-E546B,,Samsung,,Galaxy F54,,Phone,,5.5
 SM-E556B,,Samsung,,Galaxy F55,,Phone,,5.5
 SM-E566B,,Samsung,,Galaxy F56,,Phone,,5.5
 SM-E625F,,Samsung,,Galaxy F62,,Phone,,5.5
+SM-E076B,,Samsung,,Galaxy F70e,,Phone,,5.5
 A1203,,Apple,,iPhone,,Phone,,5.5
 A1241,,Apple,,iPhone,,Phone,,5.5
 A1324,,Apple,,iPhone,,Phone,,5.5
@@ -3106,6 +3275,9 @@ A3257,,Apple,,iPhone 17 Pro Max,,Phone,,5.5
 A3525,,Apple,,iPhone 17 Pro Max,,Phone,,5.5
 A3527,,Apple,,iPhone 17 Pro Max,,Phone,,5.5
 A3526,,Apple,,iPhone 17 Pro Max,,Phone,,5.5
+A3575,,Apple,,iPhone 17e,,Phone,,5.5
+A3635,,Apple,,iPhone 17e,,Phone,,5.5
+A3634,,Apple,,iPhone 17e,,Phone,,5.5
 A1219,,Apple,,iPad,,Phone,,5.5
 A1337,,Apple,,iPad,,Phone,,5.5
 A1395,,Apple,,iPad 2,,Phone,,5.5
@@ -3164,6 +3336,12 @@ A3270,,Apple,,iPad Air,,Phone,,5.5
 A3268,,Apple,,iPad Air,,Phone,,5.5
 A3269,,Apple,,iPad Air,,Phone,,5.5
 A3271,,Apple,,iPad Air,,Phone,,5.5
+A3459,,Apple,,iPad Air,,Phone,,5.5
+A3460,,Apple,,iPad Air,,Phone,,5.5
+A3463,,Apple,,iPad Air,,Phone,,5.5
+A3461,,Apple,,iPad Air,,Phone,,5.5
+A3462,,Apple,,iPad Air,,Phone,,5.5
+A3464,,Apple,,iPad Air,,Phone,,5.5
 A1584,,Apple,,iPad Pro,,Phone,,5.5
 A1652,,Apple,,iPad Pro,,Phone,,5.5
 A1673,,Apple,,iPad Pro,,Phone,,5.5
@@ -3408,6 +3586,7 @@ CET-LX9,,Huawei,,HUAWEI Mate 50,,Phone,,5.5
 DCO-LX9,,Huawei,,HUAWEI Mate 50 Pro,,Phone,,5.5
 ALN-LX9,,Huawei,,HUAWEI Mate 60 Pro,,Phone,,5.5
 PLR-L29,,Huawei,,HUAWEI Mate 70 Pro,,Phone,,5.5
+SGT-LX9,,Huawei,,HUAWEI Mate 80 Pro,,Phone,,5.5
 TAH-N29m,,Huawei,,HUAWEI Mate Xs Dual SIM,,Phone,,5.5
 PAL-LX9 PAL-L29,,Huawei,,HUAWEI Mate Xs 2,,Phone,,5.5
 ALT-L29,,Huawei,,HUAWEI Mate X3,,Phone,,5.5
@@ -3504,6 +3683,9 @@ CTR-L91,,Huawei,,HUAWEI nova 13i,,Phone,,5.5
 TLR-LX9,,Huawei,,HUAWEI nova 14,,Phone,,5.5
 MIA-LX9,,Huawei,,HUAWEI nova 14 Pro,,Phone,,5.5
 STG-LX2,,Huawei,,HUAWEI nova 14i,,Phone,,5.5
+PSN-LX9,,Huawei,,HUAWEI nova 15 Pro,,Phone,,5.5
+KLE-LX9,,Huawei,,HUAWEI nova 15 Pro,,Phone,,5.5
+CHZ-LX1,,Huawei,,HUAWEI nova 15 Max,,Phone,,5.5
 WKG-LX9,,Huawei,,HUAWEI nova Y60,,Phone,,5.5
 EVE-LX9 EVE-LX9N EVE-LX3,,Huawei,,HUAWEI nova Y61,,Phone,,5.5
 MGA-LX9 MGA-LX9N MGA-LX3,,Huawei,,HUAWEI nova Y70,,Phone,,5.5
@@ -3581,7 +3763,7 @@ DBR-W19,,Huawei,,HUAWEI MatePad 11 2023 PaperMatte Edition,,Phone,,5.5
 BTKR-W09,,Huawei,,HUAWEI MatePad 11.5 2024,,Phone,,5.5
 TGR-W09,,Huawei,,HUAWEI MatePad 11.5 S,,Phone,,5.5
 TXZ-W09,,Huawei,,HUAWEI MatePad 11.5 2025,,Phone,,5.5
-SLG-W09,,Huawei,,HUAWEI MatePad 11.5 S 2025,,Phone,,5.5
+SLG-W09,,Huawei,,HUAWEI MatePad 11.5 S 2026,,Phone,,5.5
 DBY2-W09,,Huawei,,HUAWEI MatePad Air,,Phone,,5.5
 DBY2-L09,,Huawei,,HUAWEI MatePad Air,,Phone,,5.5
 BKY-W09,,Huawei,,HUAWEI MatePad 12 X,,Phone,,5.5
@@ -3597,6 +3779,8 @@ PCE-W29,,Huawei,,HUAWEI MatePad Pro 13.2,,Phone,,5.5
 WEB-W09,,Huawei,,HUAWEI MatePad Pro 13.2 2025,,Phone,,5.5
 MRO-W09,,Huawei,,HUAWEI MatePad Pro 12.2,,Phone,,5.5
 MRDI-W09,,Huawei,,HUAWEI MatePad Pro 12.2 2025,,Phone,,5.5
+GEM-W09,,Huawei,,HUAWEI MatePad Pro Max 13.2,,Phone,,5.5
+MLR-W09,,Huawei,,HUAWEI MatePad Mini,,Phone,,5.5
 HMW-W09,,Huawei,,HUAWEI MatePad Paper,,Phone,,5.5
 BGO-L03 BGO-DL09,,Huawei,,HUAWEI MediaPad T2,,Phone,,5.5
 FDR-A01L,,Huawei,,HUAWEI MediaPad T2,,Phone,,5.5
@@ -3732,15 +3916,18 @@ Z2352N,,Nubia,,nubia Neo 2,,Phone,,5.5
 Z2461,,Nubia,,nubia Neo 3,,Phone,,5.5
 Z2464N,,Nubia,,nubia Neo 3,,Phone,,5.5
 Z2465N,,Nubia,,nubia Neo 3 GT,,Phone,,5.5
+Z2570N,,Nubia,,nubia Neo 5 GT,,Phone,,5.5
 Z2353,,Nubia,,nubia Music,,Phone,,5.5
 Z2460,,Nubia,,nubia Music 2,,Phone,,5.5
 Z2455,,Nubia,,nubia Focus,,Phone,,5.5
 Z2462N,,Nubia,,nubia Focus 2,,Phone,,5.5
 Z2463N,,Nubia,,nubia Focus 2 Ultra,,Phone,,5.5
+A502ZT,,Nubia,,nubia Fold SoftBank,,Phone,,5.5
 Z2468N,,Nubia,,nubia Air,,Phone,,5.5
 Z2473,,Nubia,,nubia A56,,Phone,,5.5
 Z6255CA,,Nubia,,nubia A75,,Phone,,5.5
 Z2474 Z6657CA,,Nubia,,nubia A76,,Phone,,5.5
+Z2469N,,Nubia,,nubia A76,,Phone,,5.5
 nubia 8550,,Nubia,,nubia V50 Vita,,Phone,,5.5
 Z2356,,Nubia,,nubia V60,,Phone,,5.5
 Z2350,,Nubia,,nubia V60 Design,,Phone,,5.5
@@ -3748,6 +3935,8 @@ Z2459,,Nubia,,nubia V70,,Phone,,5.5
 Z2458,,Nubia,,nubia V70 Design,,Phone,,5.5
 Z2467,,Nubia,,nubia V70 Max,,Phone,,5.5
 A403ZT,,Nubia,,nubia S,,Phone,,5.5
+A507ZT,,Nubia,,nubia S2e SoftBank,,Phone,,5.5
+Z6305R,,Nubia,,nubia S2R,,Phone,,5.5
 LPD-20W,,Nubia,,nubia Pad 3D,,Phone,,5.5
 NP02J,,Nubia,,nubia Pad 3D II,,Phone,,5.5
 K99J,,Nubia,,nubia Pad SE,,Phone,,5.5
@@ -3775,6 +3964,7 @@ NX779J,,Nubia,,红魔 10 Air,,Phone,,5.5
 NX789J,,Nubia,,红魔 10S Pro,,Phone,,5.5
 NX809J,,Nubia,,红魔 11 Pro,,Phone,,5.5
 NX799J,,Nubia,,红魔 11 Air,,Phone,,5.5
+NX809J,,Nubia,,红魔 11S Pro,,Phone,,5.5
 NP01J,,Nubia,,红魔,,Phone,,5.5
 NP03J,,Nubia,,红魔,,Phone,,5.5
 NP02J,,Nubia,,红魔平板 · 3D 探索版,,Phone,,5.5
@@ -3839,6 +4029,8 @@ XT2533-4,,Motorola,,moto g100,,Phone,,5.5
 XT2537-4,,Motorola,,moto g100s,,Phone,,5.5
 XT2601-1,,Motorola,,moto X70 Air,,Phone,,5.5
 XT2603-1,,Motorola,,moto X70 Air Pro,,Phone,,5.5
+XT2651-4,,Motorola,,moto razr fold,,Phone,,5.5
+XT2655-4,,Motorola,,moto razr 70 Ultra,,Phone,,5.5
 V1821A,,Vivo,,vivo NEX,,Phone,,5.5
 V1821T,,Vivo,,vivo NEX,,Phone,,5.5
 V1923A,,Vivo,,vivo NEX 3,,Phone,,5.5
@@ -3907,6 +4099,9 @@ V2436A,,Vivo,,vivo X Fold5,,Phone,,5.5
 V2509A,,Vivo,,vivo X300,,Phone,,5.5
 V2502A,,Vivo,,vivo X300 Pro,,Phone,,5.5
 V2502DA,,Vivo,,vivo X300 Pro 卫星通信版,,Phone,,5.5
+V2548A,,Vivo,,vivo X300s,,Phone,,5.5
+V2547A,,Vivo,,vivo X300 Ultra,,Phone,,5.5
+V2547DA,,Vivo,,vivo X300 Ultra 卫星通信版,,Phone,,5.5
 V1831A,,Vivo,,vivo S1,,Phone,,5.5
 V1831T,,Vivo,,vivo S1,,Phone,,5.5
 V1832A,,Vivo,,vivo S1 Pro,,Phone,,5.5
@@ -3946,6 +4141,8 @@ V2464A,,Vivo,,vivo S30,,Phone,,5.5
 V2465A,,Vivo,,vivo S30 Pro mini,,Phone,,5.5
 V2528A,,Vivo,,vivo S50,,Phone,,5.5
 V2527A,,Vivo,,vivo S50 Pro mini,,Phone,,5.5
+V2571A,,Vivo,,vivo S60,,Phone,,5.5
+V2572A,,Vivo,,vivo S60 元气版,,Phone,,5.5
 V1901A,,Vivo,,vivo Y3,,Phone,,5.5
 V1901T,,Vivo,,vivo Y3,,Phone,,5.5
 V1930A,,Vivo,,vivo Y3,,Phone,,5.5
@@ -4002,6 +4199,9 @@ V2230A,,Vivo,,vivo Y53t,,Phone,,5.5
 V2045A,,Vivo,,vivo Y54s,,Phone,,5.5
 V2164A,,Vivo,,vivo Y55s,,Phone,,5.5
 V2279A,,Vivo,,vivo Y55t,,Phone,,5.5
+V2559A,,Vivo,,vivo Y60,,Phone,,5.5
+V2559BA,,Vivo,,vivo Y60m,,Phone,,5.5
+V2532BA,,Vivo,,vivo Y6m,,Phone,,5.5
 V2002A,,Vivo,,vivo Y70s,,Phone,,5.5
 V2002A,,Vivo,,vivo Y70t,,Phone,,5.5
 V1731CA,,Vivo,,vivo Y71s,,Phone,,5.5
@@ -4052,6 +4252,8 @@ V2452GA,,Vivo,,vivo Y300 GT,,Phone,,5.5
 V2506A,,Vivo,,vivo Y500,,Phone,,5.5
 V2516A,,Vivo,,vivo Y500 Pro,,Phone,,5.5
 V2531A,,Vivo,,vivo Y500i,,Phone,,5.5
+V2561A,,Vivo,,vivo Y600 Pro,,Phone,,5.5
+V2553A,,Vivo,,vivo Y600 Turbo,,Phone,,5.5
 V2115A,,Vivo,,vivo T1,,Phone,,5.5
 V2123A,,Vivo,,vivo T1x,,Phone,,5.5
 V2199GA,,Vivo,,vivo T2,,Phone,,5.5
@@ -4106,6 +4308,8 @@ V2307A,,Vivo,,iQOO 12,,Phone,,5.5
 V2329A,,Vivo,,iQOO 12 Pro,,Phone,,5.5
 V2408A,,Vivo,,iQOO 13,,Phone,,5.5
 V2505A,,Vivo,,iQOO 15,,Phone,,5.5
+V2546A,,Vivo,,iQOO 15 Ultra,,Phone,,5.5
+V2564A,,Vivo,,iQOO 15T,,Phone,,5.5
 V1914A,,Vivo,,iQOO Neo,,Phone,,5.5
 V1914T,,Vivo,,iQOO Neo,,Phone,,5.5
 V1936A,,Vivo,,iQOO Neo 855 版,,Phone,,5.5
@@ -4154,6 +4358,8 @@ V2453A,,Vivo,,iQOO Z10 Turbo Pro,,Phone,,5.5
 V2507A,,Vivo,,iQOO Z10 Turbo+,,Phone,,5.5
 V2445A,,Vivo,,iQOO Z10x,,Phone,,5.5
 V2536A,,Vivo,,iQOO Z11 Turbo,,Phone,,5.5
+V2551A,,Vivo,,iQOO Z11,,Phone,,5.5
+V2532A,,Vivo,,iQOO Z11x,,Phone,,5.5
 V2023A,,Vivo,,iQOO U1,,Phone,,5.5
 V2065A,,Vivo,,iQOO U1x,,Phone,,5.5
 V2061A,,Vivo,,iQOO U3,,Phone,,5.5
@@ -4171,6 +4377,7 @@ PA2553,,Vivo,,vivo Pad5,,Phone,,5.5
 PA2573,,Vivo,,vivo Pad5 Pro,,Phone,,5.5
 PA2535,,Vivo,,vivo Pad5e,,Phone,,5.5
 PA2511,,Vivo,,vivo Pad SE,,Phone,,5.5
+PA2671,,Vivo,,vivo Pad6 Pro,,Phone,,5.5
 iPA2375,,Vivo,,iQOO Pad,,Phone,,5.5
 iPA2451,,Vivo,,iQOO Pad Air,,Phone,,5.5
 iPA2453,,Vivo,,iQOO Pad2,,Phone,,5.5
@@ -4178,6 +4385,7 @@ iPA2475,,Vivo,,iQOO Pad2 Pro,,Phone,,5.5
 iPA2556,,Vivo,,iQOO Pad5,,Phone,,5.5
 iPA2575,,Vivo,,iQOO Pad5 Pro,,Phone,,5.5
 iPA2537,,Vivo,,iQOO Pad5e,,Phone,,5.5
+iPA2673,,Vivo,,iQOO Pad6 Pro,,Phone,,5.5
 WA2052,,Vivo,,vivo WATCH 42mm,,Phone,,5.5
 WA2056,,Vivo,,vivo WATCH 46mm,,Phone,,5.5
 WA2156A,,Vivo,,vivo WATCH 2 eSIM 版,,Phone,,5.5
@@ -4419,9 +4627,12 @@ V2330,,Vivo,,vivo X Fold3 Pro,,Phone,,5.5
 V2415,,Vivo,,vivo X200,,Phone,,5.5
 V2413,,Vivo,,vivo X200 Pro,,Phone,,5.5
 V2503 V2505,,Vivo,,vivo X200 FE,,Phone,,5.5
+V2561,,Vivo,,vivo X200T,,Phone,,5.5
 V2429,,Vivo,,vivo X Fold5,,Phone,,5.5
 V2515,,Vivo,,vivo X300,,Phone,,5.5
 V2514,,Vivo,,vivo X300 Pro,,Phone,,5.5
+V2537 V2542,,Vivo,,vivo X300 FE,,Phone,,5.5
+V2562,,Vivo,,vivo X300 Ultra,,Phone,,5.5
 vivo 1819,,Vivo,,vivo V15,,Phone,,5.5
 vivo 1920,,Vivo,,vivo V17,,Phone,,5.5
 vivo 1907,,Vivo,,vivo V17 Neo,,Phone,,5.5
@@ -4464,15 +4675,17 @@ V2342,,Vivo,,vivo V40 SE,,Phone,,5.5
 V2337,,Vivo,,vivo V40 SE,,Phone,,5.5
 V2418,,Vivo,,vivo V40 SE 80W,,Phone,,5.5
 V2427 V2448 V2451,,Vivo,,vivo V50,,Phone,,5.5
-V2504,,Vivo,,vivo V50 Pro,,Phone,,5.5
 V2428,,Vivo,,vivo V50e,,Phone,,5.5
 V2441,,Vivo,,vivo V50,,Phone,,5.5
 V2440 V2450 V2453,,Vivo,,vivo V50,,Phone,,5.5
-V2440,,Vivo,,Jovi V50,,Phone,,5.5
 V2511 V2512,,Vivo,,vivo V60,,Phone,,5.5
-V2530,,Vivo,,vivo V60,,Phone,,5.5
+V2530 V2549,,Vivo,,vivo V60,,Phone,,5.5
 V2529,,Vivo,,vivo V60,,Phone,,5.5
 V2513,,Vivo,,vivo V60e,,Phone,,5.5
+V2538 V2539 V2540,,Vivo,,vivo V70,,Phone,,5.5
+V2548,,Vivo,,vivo V70 Elite,,Phone,,5.5
+V2550 V2551 V2552 V2558,,Vivo,,vivo V70 FE,,Phone,,5.5
+V2615 V2637,,Vivo,,vivo V70,,Phone,,5.5
 vivo 1907,,Vivo,,vivo S1,,Phone,,5.5
 V1937,,Vivo,,vivo S1,,Phone,,5.5
 vivo 1920 vivo 1920_20,,Vivo,,vivo S1 Pro,,Phone,,5.5
@@ -4495,6 +4708,10 @@ V2509,,Vivo,,vivo T4,,Phone,,5.5
 V2518,,Vivo,,vivo T4R,,Phone,,5.5
 V2510,,Vivo,,vivo T4 Pro,,Phone,,5.5
 V2504,,Vivo,,vivo T4 Ultra,,Phone,,5.5
+V2568,,Vivo,,vivo T5 Pro,,Phone,,5.5
+V2545,,Vivo,,vivo T5x,,Phone,,5.5
+V2603,,Vivo,,vivo T5,,Phone,,5.5
+V2557,,Vivo,,vivo T5,,Phone,,5.5
 vivo 1929 vivo 2015 vivo 2015_21,,Vivo,,vivo Y1s,,Phone,,5.5
 V2044,,Vivo,,vivo Y3s,,Phone,,5.5
 vivo 1902,,Vivo,,vivo Y5,,Phone,,5.5
@@ -4506,10 +4723,14 @@ V2203 V2221 V2229,,Vivo,,vivo Y02s,,Phone,,5.5
 V2252 V2254 V2325,,Vivo,,vivo Y02t,,Phone,,5.5
 V2332 V2406,,Vivo,,vivo Y03,,Phone,,5.5
 V2344 V2409,,Vivo,,vivo Y03t,,Phone,,5.5
-V2430 V2438 V2531,,Vivo,,vivo Y04,,Phone,,5.5
+V2430 V2438 V2531 V2547,,Vivo,,vivo Y04,,Phone,,5.5
 V2532,,Vivo,,vivo Y04e,,Phone,,5.5
 V2531,,Vivo,,vivo Y04s,,Phone,,5.5
+V2556 V2565,,Vivo,,vivo Y05,,Phone,,5.5
+V2575,,Vivo,,vivo Y11,,Phone,,5.5
 V2028,,Vivo,,vivo Y11s,,Phone,,5.5
+V2555 V2578 V2580,,Vivo,,vivo Y11d,,Phone,,5.5
+V2577,,Vivo,,vivo Y11e,,Phone,,5.5
 vivo 1904,,Vivo,,vivo Y12,,Phone,,5.5
 V2026,,Vivo,,vivo Y12A,,Phone,,5.5
 V2048,,Vivo,,vivo Y12D,,Phone,,5.5
@@ -4529,8 +4750,8 @@ V2408,,Vivo,,vivo Y18t,,Phone,,5.5
 V2350,,Vivo,,vivo Y18e,,Phone,,5.5
 V2414,,Vivo,,vivo Y18i,,Phone,,5.5
 vivo 1915,,Vivo,,vivo Y19,,Phone,,5.5
+V2432,,Vivo,,vivo Y19,,Phone,,5.5
 V2419 V2423,,Vivo,,vivo Y19s,,Phone,,5.5
-V2425 V2454,,Vivo,,Jovi Y19s,,Phone,,5.5
 V2541,,Vivo,,vivo Y19s,,Phone,,5.5
 V2419 V2458 V2507 V2508 V2519,,Vivo,,vivo Y19s Pro,,Phone,,5.5
 V2526,,Vivo,,vivo Y19s GT,,Phone,,5.5
@@ -4551,6 +4772,8 @@ V2152,,Vivo,,vivo Y21G,,Phone,,5.5
 V2110 V2136,,Vivo,,vivo Y21s,,Phone,,5.5
 V2131 V2135,,Vivo,,vivo Y21T,,Phone,,5.5
 V2520 V2524 V2525 V2535 V2560,,Vivo,,vivo Y21d,,Phone,,5.5
+V2525,,Vivo,,vivo Y21e,,Phone,,5.5
+V2553 V2554,,Vivo,,vivo Y21,,Phone,,5.5
 V2207 V2238,,Vivo,,vivo Y22,,Phone,,5.5
 V2206,,Vivo,,vivo Y22s,,Phone,,5.5
 V2313,,Vivo,,vivo Y22t,,Phone,,5.5
@@ -4562,7 +4785,6 @@ V2315,,Vivo,,vivo Y28,,Phone,,5.5
 V2346 V2351,,Vivo,,vivo Y28s,,Phone,,5.5
 V2407,,Vivo,,vivo Y28e,,Phone,,5.5
 V2434 V2435,,Vivo,,vivo Y29,,Phone,,5.5
-V2445,,Vivo,,Jovi Y29,,Phone,,5.5
 V2420,,Vivo,,vivo Y29,,Phone,,5.5
 V2446,,Vivo,,vivo Y29s,,Phone,,5.5
 V2527,,Vivo,,vivo Y29t,,Phone,,5.5
@@ -4570,6 +4792,9 @@ V2160,,Vivo,,vivo Y30,,Phone,,5.5
 V2036 V2036_21,,Vivo,,vivo Y31,,Phone,,5.5
 V2521,,Vivo,,vivo Y31,,Phone,,5.5
 V2534,,Vivo,,vivo Y31 Pro,,Phone,,5.5
+V2543 V2546 V2582 V2611 V2636,,Vivo,,vivo Y31d,,Phone,,5.5
+V2543,,Vivo,,vivo Y31d Pro,,Phone,,5.5
+V2533,,Vivo,,vivo Y31e,,Phone,,5.5
 V2057,,Vivo,,vivo Y33,,Phone,,5.5
 V2109-EG,,Vivo,,vivo Y33A,,Phone,,5.5
 V2109,,Vivo,,vivo Y33s,,Phone,,5.5
@@ -4579,9 +4804,9 @@ V2247 V2324,,Vivo,,vivo Y36,,Phone,,5.5
 V2248,,Vivo,,vivo Y36,,Phone,,5.5
 V2343,,Vivo,,vivo Y38,,Phone,,5.5
 V2436 V2443 V2447,,Vivo,,vivo Y39,,Phone,,5.5
-V2444,,Vivo,,Jovi Y39,,Phone,,5.5
 V2024 V2030 V2035,,Vivo,,vivo Y51,,Phone,,5.5
 V2031 V2031_21,,Vivo,,vivo Y51s,,Phone,,5.5
+V2544 V2613,,Vivo,,vivo Y51 Pro,,Phone,,5.5
 V2053,,Vivo,,vivo Y52,,Phone,,5.5
 V2058,,Vivo,,vivo Y53s,,Phone,,5.5
 V2154,,Vivo,,vivo Y55,,Phone,,5.5
@@ -4651,6 +4876,22 @@ I2409,,Vivo,,iQOO Z10,,Phone,,5.5
 I2502,,Vivo,,iQOO Z10,,Phone,,5.5
 I2410,,Vivo,,iQOO Z10R,,Phone,,5.5
 I2505,,Vivo,,iQOO Z10R,,Phone,,5.5
+I2512,,Vivo,,iQOO Z11,,Phone,,5.5
+I2507,,Vivo,,iQOO Z11x,,Phone,,5.5
+I2510,,Vivo,,iQOO Z11,,Phone,,5.5
+I2515,,Vivo,,iQOO Z11,,Phone,,5.5
+J2505,,Vivo,,JOVI X300 FE,,Phone,,5.5
+J2510,,Vivo,,JOVI X300 Ultra,,Phone,,5.5
+V2427,,Vivo,,JOVI V50,,Phone,,5.5
+V2440,,Vivo,,JOVI V50,,Phone,,5.5
+J2507,,Vivo,,JOVI V70,,Phone,,5.5
+V2425 V2454,,Vivo,,JOVI Y19s,,Phone,,5.5
+J2503,,Vivo,,JOVI Y21,,Phone,,5.5
+J2508,,Vivo,,JOVI Y21,,Phone,,5.5
+V2445,,Vivo,,JOVI Y29,,Phone,,5.5
+V2459,,Vivo,,JOVI Y29s,,Phone,,5.5
+J2506,,Vivo,,JOVI Y31,,Phone,,5.5
+V2444,,Vivo,,JOVI Y39,,Phone,,5.5
 A1203,,Apple,,iPhone,,Phone,,5.5
 A1241,,Apple,,iPhone,,Phone,,5.5
 A1324,,Apple,,iPhone,,Phone,,5.5
@@ -4846,6 +5087,9 @@ A3257,,Apple,,iPhone 17 Pro Max,,Phone,,5.5
 A3525,,Apple,,iPhone 17 Pro Max,,Phone,,5.5
 A3527,,Apple,,iPhone 17 Pro Max,,Phone,,5.5
 A3526,,Apple,,iPhone 17 Pro Max,,Phone,,5.5
+A3575,,Apple,,iPhone 17e,,Phone,,5.5
+A3635,,Apple,,iPhone 17e,,Phone,,5.5
+A3634,,Apple,,iPhone 17e,,Phone,,5.5
 A1219,,Apple,,iPad,,Phone,,5.5
 A1337,,Apple,,iPad,,Phone,,5.5
 A1395,,Apple,,iPad 2,,Phone,,5.5
@@ -4904,6 +5148,12 @@ A3270,,Apple,,iPad Air,,Phone,,5.5
 A3268,,Apple,,iPad Air,,Phone,,5.5
 A3269,,Apple,,iPad Air,,Phone,,5.5
 A3271,,Apple,,iPad Air,,Phone,,5.5
+A3459,,Apple,,iPad Air,,Phone,,5.5
+A3460,,Apple,,iPad Air,,Phone,,5.5
+A3463,,Apple,,iPad Air,,Phone,,5.5
+A3461,,Apple,,iPad Air,,Phone,,5.5
+A3462,,Apple,,iPad Air,,Phone,,5.5
+A3464,,Apple,,iPad Air,,Phone,,5.5
 A1584,,Apple,,iPad Pro,,Phone,,5.5
 A1652,,Apple,,iPad Pro,,Phone,,5.5
 A1673,,Apple,,iPad Pro,,Phone,,5.5
@@ -5202,6 +5452,9 @@ G45RY,,Google,,Pixel 10 Pro XL,,Phone,,5.5
 GYPW4,,Google,,Pixel 10 Pro XL,,Phone,,5.5
 GU0NP,,Google,,Pixel 10 Pro Fold,,Phone,,5.5
 GM66V,,Google,,Pixel 10 Pro Fold,,Phone,,5.5
+GE1GQ,,Google,,Pixel 10a,,Phone,,5.5
+G4H7L,,Google,,Pixel 10a,,Phone,,5.5
+GV0BP,,Google,,Pixel 10a,,Phone,,5.5
 C1502W,,Google,,Pixel C,,Phone,,5.5
 GTU8P,,Google,,Pixel Tablet,,Phone,,5.5
 GQF4C,,Google,,Pixel Watch Bluetooth &,,Phone,,5.5
@@ -5282,6 +5535,8 @@ BKQ-AN10,,Honor,,荣耀 Magic8 Pro,,Phone,,5.5
 BKQ-AN90,,Honor,,荣耀 Magic8 Pro,,Phone,,5.5
 LDY-AN00,,Honor,,荣耀 Magic8 Pro Air,,Phone,,5.5
 BKQ-AN20,,Honor,,荣耀 Magic8 RSR,,Phone,,5.5
+PNM-AN10,,Honor,,荣耀 Magic V6,,Phone,,5.5
+PNM-AN20,,Honor,,荣耀 Magic V6,,Phone,,5.5
 H60-L01,,Honor,,荣耀 6,,Phone,,5.5
 H60-L02,,Honor,,荣耀 6,,Phone,,5.5
 H60-L03,,Honor,,荣耀 6,,Phone,,5.5
@@ -5375,6 +5630,9 @@ DNN-AN00,,Honor,,荣耀 400,,Phone,,5.5
 DNP-AN00,,Honor,,荣耀 400 Pro,,Phone,,5.5
 MEY-AN00,,Honor,,荣耀 500,,Phone,,5.5
 MEP-AN00,,Honor,,荣耀 500 Pro,,Phone,,5.5
+VKJ-AN00,,Honor,,荣耀 600,,Phone,,5.5
+VKJ-AN90,,Honor,,荣耀 600 元气版,,Phone,,5.5
+VKI-AN00,,Honor,,荣耀 600 Pro,,Phone,,5.5
 KNT-AL10,,Honor,,荣耀 V8,,Phone,,5.5
 KNT-AL20,,Honor,,荣耀 V8,,Phone,,5.5
 KNT-TL10,,Honor,,荣耀 V8,,Phone,,5.5
@@ -5396,6 +5654,7 @@ AMG-AN00,,Honor,,荣耀 GT,,Phone,,5.5
 PPG-AN00,,Honor,,荣耀 GT Pro,,Phone,,5.5
 AAP-AN00,,Honor,,荣耀 WIN,,Phone,,5.5
 AAK-AN00,,Honor,,荣耀 WIN RT,,Phone,,5.5
+SER-AN00,,Honor,,荣耀 WIN Turbo,,Phone,,5.5
 G750-T00,,Honor,,荣耀 3X,,Phone,,5.5
 G750-U00,,Honor,,荣耀 3X,,Phone,,5.5
 G750-T20,,Honor,,荣耀 3X Pro,,Phone,,5.5
@@ -5450,6 +5709,7 @@ AGI-AN00,,Honor,,荣耀 X60 GT,,Phone,,5.5
 MTN-AN00,,Honor,,荣耀 X70,,Phone,,5.5
 MTN-AN80,,Honor,,荣耀 X70,,Phone,,5.5
 ABR-AN00,,Honor,,荣耀 X70i,,Phone,,5.5
+LNA-AN00,,Honor,,荣耀 X80i,,Phone,,5.5
 JMM-AL00,,Honor,,荣耀 V9 Play,,Phone,,5.5
 JMM-AL10,,Honor,,荣耀 V9 Play,,Phone,,5.5
 JMM-TL00,,Honor,,荣耀 V9 Play,,Phone,,5.5
@@ -5480,9 +5740,10 @@ LLY-AN00,,Honor,,荣耀 Play8T Pro,,Phone,,5.5
 ALT-AN00,,Honor,,荣耀 Play9T,,Phone,,5.5
 LYN-AN00,,Honor,,荣耀 Play9T Pro,,Phone,,5.5
 JDY-AN00,,Honor,,荣耀 Play9C,,Phone,,5.5
-LOG-AN10,,Honor,,荣耀 Play10T,,Phone,,5.5
+LOG-AN10,,Honor,,荣耀 Play10,,Phone,,5.5
 NIC-AN00,,Honor,,荣耀 Play10C,,Phone,,5.5
 NLA-AN00,,Honor,,荣耀 Play10A,,Phone,,5.5
+LNA-AN00,,Honor,,荣耀 Play11 Plus,,Phone,,5.5
 DVD-AN00,,Honor,,荣耀 Power,,Phone,,5.5
 DVD-AN80,,Honor,,荣耀 Power 卫星版,,Phone,,5.5
 SER-AN00,,Honor,,荣耀 Power2,,Phone,,5.5
@@ -5558,6 +5819,9 @@ NIC-AN00,,Honor,,荣耀畅玩 60,,Phone,,5.5
 NLA-AN00,,Honor,,荣耀畅玩 60A,,Phone,,5.5
 ALT-AN00,,Honor,,荣耀畅玩 60 Plus,,Phone,,5.5
 LOG-AN00,,Honor,,荣耀畅玩 70 Plus,,Phone,,5.5
+NLA-AL00,,Honor,,荣耀畅玩 70C,,Phone,,5.5
+LAB-AN00,,Honor,,荣耀畅玩 80 Plus,,Phone,,5.5
+LOG-AN10,,Honor,,荣耀畅玩 80 Pro,,Phone,,5.5
 S8-701w,,Honor,,荣耀平板,,Phone,,5.5
 S8-701u,,Honor,,荣耀平板,,Phone,,5.5
 T1-821w,,Honor,,荣耀平板,,Phone,,5.5
@@ -5581,6 +5845,8 @@ HEY3-W00,,Honor,,荣耀平板 10 12.1 英寸,,Phone,,5.5
 HEY3-W10,,Honor,,荣耀平板 10 柔光版 12.1 英寸,,Phone,,5.5
 ROL-W00,,Honor,,荣耀平板 10 Pro 11.5 英寸,,Phone,,5.5
 ROL-W10,,Honor,,荣耀平板 10 Pro 柔光版 11.5 英寸,,Phone,,5.5
+HEY4-W09,,Honor,,荣耀平板 20 12.1 英寸,,Phone,,5.5
+HEY4-W19,,Honor,,荣耀平板 20 柔光版 12.1 英寸,,Phone,,5.5
 KRJ-W09,,Honor,,荣耀平板 V6,,Phone,,5.5
 KRJ-AN00,,Honor,,荣耀平板 V6,,Phone,,5.5
 KJR-W09,,Honor,,荣耀平板 V6,,Phone,,5.5
@@ -5597,6 +5863,7 @@ ROD2-W09,,Honor,,荣耀平板 MagicPad 2 12.3 英寸,,Phone,,5.5
 CGA-W00,,Honor,,荣耀平板 MagicPad 3 13.3 英寸,,Phone,,5.5
 CGL-W00,,Honor,,荣耀 MagicPad 3 12.5 英寸,,Phone,,5.5
 YLP-W00,,Honor,,荣耀 MagicPad 3 Pro 13.3 英寸,,Phone,,5.5
+YLE-W09,,Honor,,荣耀 MagicPad 3 Pro 12.3 英寸,,Phone,,5.5
 ROL-W60,,Honor,,荣耀平板 GT 11.5 英寸,,Phone,,5.5
 ROD2-W69,,Honor,,荣耀平板 GT Pro 12.3 英寸,,Phone,,5.5
 CHG-W60,,Honor,,荣耀平板 GT2 Pro 12.5 英寸,,Phone,,5.5
@@ -5609,13 +5876,17 @@ ELN-W09,,Honor,,荣耀平板 X8 Pro 11.5 英寸,,Phone,,5.5
 NDL-W09,,Honor,,荣耀平板 X9 11 英寸,,Phone,,5.5
 NDL-AL00,,Honor,,荣耀平板 X9 11 英寸,,Phone,,5.5
 ELN2-W09,,Honor,,荣耀平板 X9 Pro 11.5 英寸,,Phone,,5.5
+NDL2-W09,,Honor,,荣耀平板 X10 11 英寸,,Phone,,5.5
 ELE2-W00,,Honor,,荣耀平板 X10 Pro 11.5 英寸,,Phone,,5.5
 ELE2-W19,,Honor,,荣耀平板 X10 Pro 柔光版 11.5 英寸,,Phone,,5.5
+ELE2-W19,,Honor,,荣耀护眼学习机 火火兔版 11.5 英寸,,Phone,,5.5
 AGM-W09HN,,Honor,,荣耀平板 Z3,,Phone,,5.5
 AGM-AL09HN,,Honor,,荣耀平板 Z3,,Phone,,5.5
 AGM3-W09HN,,Honor,,荣耀平板 Z5,,Phone,,5.5
 AGM3-AL09HN,,Honor,,荣耀平板 Z5,,Phone,,5.5
+NDL-W00,,Honor,,荣耀平板 Z5a 11 英寸,,Phone,,5.5
 ELN-W09,,Honor,,荣耀平板 Z6 11.5 英寸,,Phone,,5.5
+ELN2-W09,,Honor,,荣耀平板 Z6 第二代 11.5 英寸,,Phone,,5.5
 HEY2-AN00,,Honor,,荣耀平板 Z7 12.1 英寸,,Phone,,5.5
 HDN-W09,,Honor,,荣耀 Waterplay,,Phone,,5.5
 HDN-L09,,Honor,,荣耀 Waterplay,,Phone,,5.5
@@ -5679,6 +5950,7 @@ GLO-G56,,Honor,,荣耀 MagicBook 14 2023 i5,,Phone,,5.5
 GLO-G561,,Honor,,荣耀 MagicBook 14 2023 i5,,Phone,,5.5
 GLO-G52,,Honor,,荣耀 MagicBook 14 2023 i5,,Phone,,5.5
 GLO-G561,,Honor,,荣耀 MagicBook 14 Pro 2023 i5,,Phone,,5.5
+BCC-N,,Honor,,荣耀 MagicBook 14 2026,,Phone,,5.5
 Boh-WAH9HN,,Honor,,荣耀 MagicBook 15 i5,,Phone,,5.5
 Boh-WAH9HNP,,Honor,,荣耀 MagicBook 15 i5,,Phone,,5.5
 Boh-WAE9HN,,Honor,,荣耀 MagicBook 15 i7,,Phone,,5.5
@@ -5697,6 +5969,13 @@ BDR-WFE9HN,,Honor,,荣耀 MagicBook 15 2021 i7,,Phone,,5.5
 BMH-WDQ9HN,,Honor,,荣耀 MagicBook 15 2021 R5,,Phone,,5.5
 BMH-WFQ9HN,,Honor,,荣耀 MagicBook 15 2021 R5,,Phone,,5.5
 BMH-WFP9HN,,Honor,,荣耀 MagicBook 15 2021 R7,,Phone,,5.5
+HYM-W56,,Honor,,荣耀 MagicBook 16 2021 R5,,Phone,,5.5
+HYM-W76,,Honor,,荣耀 MagicBook 16 2021 R7,,Phone,,5.5
+HYM-W76,,Honor,,荣耀 MagicBook 16 Pro 2021 R7,,Phone,,5.5
+JGC-N,,Honor,,荣耀 MagicBook 16 2026,,Phone,,5.5
+FMB-P,,Honor,,荣耀 MagicBook Pro 14 2025,,Phone,,5.5
+FMB-PM,,Honor,,荣耀 MagicBook Pro 14 2025 极客版,,Phone,,5.5
+ZQC-P,,Honor,,荣耀 MagicBook Pro 14 2026,,Phone,,5.5
 HBL-W19,,Honor,,荣耀 MagicBook Pro i5,,Phone,,5.5
 HBL-W29,,Honor,,荣耀 MagicBook Pro i7,,Phone,,5.5
 HBL-W19L,,Honor,,荣耀 MagicBook Pro 科技尝鲜版 i5,,Phone,,5.5
@@ -5713,15 +5992,11 @@ HLYL-WFQ9,,Honor,,荣耀 MagicBook Pro 2020 R5,,Phone,,5.5
 HLYL-WFP9,,Honor,,荣耀 MagicBook Pro 2020 R7,,Phone,,5.5
 HYLR-WDQ9,,Honor,,荣耀 MagicBook Pro 2020 R5,,Phone,,5.5
 HYLR-WFP9,,Honor,,荣耀 MagicBook Pro 2020 R7,,Phone,,5.5
-HYM-W56,,Honor,,荣耀 MagicBook 16 2021 R5,,Phone,,5.5
-HYM-W76,,Honor,,荣耀 MagicBook 16 2021 R7,,Phone,,5.5
-HYM-W76,,Honor,,荣耀 MagicBook 16 Pro 2021 R7,,Phone,,5.5
 DRA-56,,Honor,,荣耀 MagicBook Pro 16 Ultra 5,,Phone,,5.5
 DRA-54,,Honor,,荣耀 MagicBook Pro 16 Ultra 5,,Phone,,5.5
 DRA-72,,Honor,,荣耀 MagicBook Pro 16 Ultra 7,,Phone,,5.5
 DRB-P,,Honor,,荣耀 MagicBook Pro 16 2025,,Phone,,5.5
-FMB-P,,Honor,,荣耀 MagicBook Pro 14,,Phone,,5.5
-FMB-PM,,Honor,,荣耀 MagicBook Pro 14 极客版,,Phone,,5.5
+XWC-P,,Honor,,荣耀 MagicBook 16 2026,,Phone,,5.5
 HGE-W56,,Honor,,荣耀 MagicBook V 14 i5,,Phone,,5.5
 HGE-W76,,Honor,,荣耀 MagicBook V 14 i7,,Phone,,5.5
 HGF-W56,,Honor,,荣耀 MagicBook V 14 2022 i5,,Phone,,5.5
@@ -5747,10 +6022,12 @@ FRI-H56,,Honor,,荣耀笔记本 X14 2024 R5,,Phone,,5.5
 FRG-X,,Honor,,荣耀笔记本 X14 2025,,Phone,,5.5
 GDG-X,,Honor,,荣耀笔记本 X14 2025 战斗版,,Phone,,5.5
 FRG-X,,Honor,,荣耀笔记本 X14 2026,,Phone,,5.5
+LVD-X,,Honor,,荣耀笔记本 X14 2026 战斗版,,Phone,,5.5
 GDH-X,,Honor,,荣耀笔记本 X14 锐龙版 2026,,Phone,,5.5
 FMI-76,,Honor,,荣耀笔记本 X14 Plus 2024 R7,,Phone,,5.5
 FMI-721,,Honor,,荣耀笔记本 X14 Plus 2024 R7,,Phone,,5.5
 FRB-X,,Honor,,荣耀笔记本 X14 Plus 2025,,Phone,,5.5
+LVC-X,,Honor,,荣耀笔记本 X14 Plus 2026,,Phone,,5.5
 BBR-WAI9,,Honor,,荣耀 MagicBook X 15 i3,,Phone,,5.5
 BBR-WAH9,,Honor,,荣耀 MagicBook X 15 i5,,Phone,,5.5
 BDR-WDH,,Honor,,荣耀 MagicBook X 15 2022 i5,,Phone,,5.5
@@ -5770,16 +6047,20 @@ BRG-561,,Honor,,荣耀笔记本 X16 2025 i5,,Phone,,5.5
 BRG-765,,Honor,,荣耀笔记本 X16 2025 i7,,Phone,,5.5
 BRG-761,,Honor,,荣耀笔记本 X16 2025 i7,,Phone,,5.5
 BRG-X,,Honor,,荣耀笔记本 X16 2026,,Phone,,5.5
+GOG-X,,Honor,,荣耀笔记本 X16 2026 战斗版,,Phone,,5.5
 GOH-X,,Honor,,荣耀笔记本 X16 锐龙版 2026,,Phone,,5.5
 BRI-76,,Honor,,荣耀笔记本 X16 Plus 2024 R7,,Phone,,5.5
 BRI-721,,Honor,,荣耀笔记本 X16 Plus 2024 R7,,Phone,,5.5
 BRB-X,,Honor,,荣耀笔记本 X16 Plus 2025,,Phone,,5.5
+LHC-X,,Honor,,荣耀笔记本 X16 Plus 2026,,Phone,,5.5
 FRI-F56Z,,Honor,,荣耀 MagicBook Z3 14 2023 i5,,Phone,,5.5
 FRD-WDG9,,Honor,,荣耀猎人游戏本 V700 i5,,Phone,,5.5
 FRD-WFG9,,Honor,,荣耀猎人游戏本 V700 i5,,Phone,,5.5
 FRD-WFD9,,Honor,,荣耀猎人游戏本 V700 i7,,Phone,,5.5
 FRR-WFG9,,Honor,,荣耀猎人游戏本 V700 i5,,Phone,,5.5
 FRR-WFD9,,Honor,,荣耀猎人游戏本 V700 i7,,Phone,,5.5
+NWB-G,,Honor,,荣耀 WIN 游戏本 H7,,Phone,,5.5
+NWC2-G,,Honor,,荣耀 WIN 游戏本 H9,,Phone,,5.5
 OSCA-550A,,Honor,,荣耀智慧屏 55 英寸,,Phone,,5.5
 OSCA-550AX,,Honor,,荣耀智慧屏 55 英寸,,Phone,,5.5
 OSCA-550,,Honor,,荣耀智慧屏 PRO 55 英寸,,Phone,,5.5
@@ -5821,8 +6102,10 @@ MUS-B19,,Honor,,荣耀手表 GS 4,,Phone,,5.5
 STL-L19,,Honor,,荣耀手表 5,,Phone,,5.5
 HAL-L19,,Honor,,荣耀手表 5 Pro,,Phone,,5.5
 TUR-L19,,Honor,,荣耀手表 5 Ultra,,Phone,,5.5
-IVY-B39,,Honor,,荣耀手表 Fit,,Phone,,5.5
+IVY-B39,,Honor,,荣耀手表 GS 5,,Phone,,5.5
 LWS-WB10,,Honor,,荣耀手表 X5,,Phone,,5.5
+WTS-B19,,Honor,,荣耀手表 X5i,,Phone,,5.5
+ROM-B19,,Honor,,荣耀手表 6 Plus,,Phone,,5.5
 NYX-B10HN,,Honor,,荣耀手环 3,,Phone,,5.5
 NYX-B20HN,,Honor,,荣耀手环 3 NFC 版,,Phone,,5.5
 CRS-B19,,Honor,,荣耀手环 4,,Phone,,5.5
@@ -5877,6 +6160,7 @@ Lenovo L79031,,Lenovo,,拯救者,,Phone,,5.5
 Lenovo L70081,,Lenovo,,拯救者,,Phone,,5.5
 Lenovo L71091,,Lenovo,,联想拯救者 Y70,,Phone,,5.5
 Lenovo L71061,,Lenovo,,联想拯救者 Y90,,Phone,,5.5
+XT2611-1,,Lenovo,,联想拯救者 Y70 新一代,,Phone,,5.5
 XT2081-4,,Lenovo,,联想乐檬 K12,,Phone,,5.5
 XT2091-7,,Lenovo,,联想乐檬 K12 Pro,,Phone,,5.5
 Z1221,,Lenovo,,ZUK Z1,,Phone,,5.5
@@ -5904,6 +6188,8 @@ TB371FC,,Lenovo,,小新 Pad Pro 12.7 骁龙版,,Phone,,5.5
 TB370FU,,Lenovo,,小新 Pad Pro 12.7 天玑版,,Phone,,5.5
 TB375FC,,Lenovo,,小新 Pad Pro 12.7 2025,,Phone,,5.5
 TB710FU,,Lenovo,,小新平板 Pro GT,,Phone,,5.5
+TB376FC,,Lenovo,,联想 AI 平板 小新 Pro 13,,Phone,,5.5
+TB378FC,,Lenovo,,联想 AI 平板 小新 Pro GT 13,,Phone,,5.5
 TB351FU,,Lenovo,,小新 Pad Studio,,Phone,,5.5
 TB372FC,,Lenovo,,小新学习平板 12.7,,Phone,,5.5
 Lenovo YT3-850F,,Lenovo,,YOGA Tab 3 8”,,Phone,,5.5
@@ -5922,7 +6208,10 @@ Lenovo TB-9707F,,Lenovo,,拯救者平板 Y700,,Phone,,5.5
 TB320FC,,Lenovo,,拯救者平板 Y700 2023,,Phone,,5.5
 TB321FU,,Lenovo,,拯救者平板 Y700 2025,,Phone,,5.5
 TB322FC,,Lenovo,,拯救者平板 Y700 四代,,Phone,,5.5
+TB323FU,,Lenovo,,联想 AI 平板 拯救者 Y700 五代,,Phone,,5.5
 TB570FU TB570ZU,,Lenovo,,拯救者平板 Y900,,Phone,,5.5
+TB711FU,,Lenovo,,联想 AI 平板 拯救者 Y900 11,,Phone,,5.5
+TB522FU,,Lenovo,,联想 AI 平板 拯救者 Y900 13,,Phone,,5.5
 Lenovo TB-J616F Lenovo TB-J616N,,Lenovo,,联想天骄平板电脑,,Phone,,5.5
 Lenovo TB-8504F,,Lenovo,,联想 TAB4,,Phone,,5.5
 Lenovo TB-8504N,,Lenovo,,联想 TAB4,,Phone,,5.5
@@ -5985,6 +6274,7 @@ TB373FU,,Lenovo,,联想昭阳 K12,,Phone,,5.5
 TB373ZC,,Lenovo,,联想昭阳 K12,,Phone,,5.5
 TB361FU,,Lenovo,,联想昭阳 K12c 12.1 英寸,,Phone,,5.5
 TB361ZU,,Lenovo,,联想昭阳 K12c 12.1 英寸,,Phone,,5.5
+TB391FC,,Lenovo,,联想昭阳 K13 13 英寸,,Phone,,5.5
 TB-X802F,,Lenovo,,联想昭阳 G11,,Phone,,5.5
 TB-X903F,,Lenovo,,联想昭阳 G12 11.5 英寸,,Phone,,5.5
 TBY11,,Lenovo,,联想昭阳 Y11,,Phone,,5.5
@@ -6056,26 +6346,29 @@ L32M7-5AIN,,Xiaomi,,Xiaomi Smart TV 5A 32,,Phone,,5.5
 L40M7-EAIN,,Xiaomi,,Xiaomi Smart TV 5A 40,,Phone,,5.5
 L43M7-EAIN,,Xiaomi,,Xiaomi Smart TV 5A 43,,Phone,,5.5
 L32M8-5AIN,,Xiaomi,,Xiaomi Smart TV A 32,,Phone,,5.5
-L32MA-AIN,,Xiaomi,,Xiaomi Smart TV A 32 2024 Edition,,Phone,,5.5
 L40M8-5AIN,,Xiaomi,,Xiaomi Smart TV A 40,,Phone,,5.5
 L43M8-5AIN,,Xiaomi,,Xiaomi Smart TV A 43,,Phone,,5.5
-L43MA-AFIN,,Xiaomi,,Xiaomi Smart TV A 43 2024 Edition,,Phone,,5.5
-L43MB-AFIN,,Xiaomi,,Xiaomi Smart TV A 43 2025,,Phone,,5.5
-L32MB-APIN,,Xiaomi,,Xiaomi QLED TV A Pro 32,,Phone,,5.5
+L32MA-AIN,,Xiaomi,,Xiaomi Smart TV A 32 2024,,Phone,,5.5
+L43MA-AFIN,,Xiaomi,,Xiaomi Smart TV A 43 2024,,Phone,,5.5
 L43MA-AUIN,,Xiaomi,,Xiaomi Smart TV A Pro 4K 43,,Phone,,5.5
+L32MB-AIN,,Xiaomi,,Xiaomi Smart TV A 32,,Phone,,5.5
+L43MB-AFIN,,Xiaomi,,Xiaomi Smart TV A 43 2025,,Phone,,5.5
 L43M7-A2IN,,Xiaomi,,Xiaomi Smart TV X 43,,Phone,,5.5
-L43M8-A2IN,,Xiaomi,,Xiaomi Smart TV X 43 2023 Edition,,Phone,,5.5
-L43MA-AUIN,,Xiaomi,,Xiaomi Smart TV X 43 2023 Edition,,Phone,,5.5
+L43M8-A2IN,,Xiaomi,,Xiaomi Smart TV X 43 2023,,Phone,,5.5
 L50M7-A2IN,,Xiaomi,,Xiaomi Smart TV X 50,,Phone,,5.5
-L50M8-A2IN,,Xiaomi,,Xiaomi Smart TV X 50 2023 Edition,,Phone,,5.5
-L50MA-AUIN,,Xiaomi,,Xiaomi Smart TV X 50 2024 Edition,,Phone,,5.5
+L50M8-A2IN,,Xiaomi,,Xiaomi Smart TV X 50 2023,,Phone,,5.5
 L55M7-A2IN,,Xiaomi,,Xiaomi Smart TV X 55,,Phone,,5.5
-L55M8-A2IN,,Xiaomi,,Xiaomi Smart TV X 55 2023 Edition,,Phone,,5.5
-L55MA-AIN,,Xiaomi,,Xiaomi Smart TV X 55 2024 Edition,,Phone,,5.5
-L65M8-A2IN,,Xiaomi,,Xiaomi Smart TV X 65 2023 Edition,,Phone,,5.5
+L55M8-A2IN,,Xiaomi,,Xiaomi Smart TV X 55 2023,,Phone,,5.5
+L65M8-A2IN,,Xiaomi,,Xiaomi Smart TV X 65 2023,,Phone,,5.5
+L43MA-AUIN,,Xiaomi,,Xiaomi Smart TV X 43 2024,,Phone,,5.5
+L50MA-AUIN,,Xiaomi,,Xiaomi Smart TV X 50 2024,,Phone,,5.5
+L55MA-AIN,,Xiaomi,,Xiaomi Smart TV X 55 2024,,Phone,,5.5
 L43MB-AIN,,Xiaomi,,Xiaomi 4K TV X 43,,Phone,,5.5
 L50MB-AIN,,Xiaomi,,Xiaomi 4K TV X 50,,Phone,,5.5
 L55MB-AIN,,Xiaomi,,Xiaomi 4K TV X 55,,Phone,,5.5
+L32MB-FIN,,Xiaomi,,Xiaomi Smart TV F 32,,Phone,,5.5
+L43MB-FIN,,Xiaomi,,Xiaomi 4K TV FX 43,,Phone,,5.5
+L55MB-FIN,,Xiaomi,,Xiaomi 4K TV FX 55,,Phone,,5.5
 L55M6-EQG,,Xiaomi,,Mi QLED TV Q1 4K 55,,Phone,,5.5
 L75M6-ESG,,Xiaomi,,Mi QLED TV Q1 75,,Phone,,5.5
 L43M8-5XIN,,Xiaomi,,Xiaomi Smart TV X Pro 43,,Phone,,5.5
@@ -6084,14 +6377,17 @@ L50M8-5XIN,,Xiaomi,,Xiaomi Smart TV X Pro 50,,Phone,,5.5
 L55M8-5XIN,,Xiaomi,,Xiaomi Smart TV X Pro 55,,Phone,,5.5
 L55MA-SIN,,Xiaomi,,Xiaomi Smart TV X Pro QLED Series 55,,Phone,,5.5
 L65MA-SIN,,Xiaomi,,Xiaomi Smart TV X Pro QLED Series 65,,Phone,,5.5
-L43MB-APIN,,Xiaomi,,Xiaomi QLED TV X Pro 43 2025 Edition,,Phone,,5.5
-L55MB-APIN,,Xiaomi,,Xiaomi QLED TV X Pro 55 2025 Edition,,Phone,,5.5
-L65MB-APIN,,Xiaomi,,Xiaomi QLED TV X Pro 65 2025 Edition,,Phone,,5.5
-L43MB-FIN,,Xiaomi,,Xiaomi 4K TV FX 43,,Phone,,5.5
-L55MB-FIN,,Xiaomi,,Xiaomi 4K TV FX 55,,Phone,,5.5
+L32MB-APIN,,Xiaomi,,Xiaomi QLED TV A Pro 32,,Phone,,5.5
+L43MB-APIN,,Xiaomi,,Xiaomi QLED TV X Pro 43 2025,,Phone,,5.5
+L55MB-APIN,,Xiaomi,,Xiaomi QLED TV X Pro 55 2025,,Phone,,5.5
+L65MB-APIN,,Xiaomi,,Xiaomi QLED TV X Pro 65 2025,,Phone,,5.5
+L75MB-APIN,,Xiaomi,,Xiaomi QLED TV X Pro 75 2026,,Phone,,5.5
 L43MB-FPIN,,Xiaomi,,Xiaomi QLED TV FX Pro 43,,Phone,,5.5
-L55MB-FPIN,,Xiaomi,,Xiaomi QLED TV FX Pro 55,,Phone,,5.5
+L55MB-FPIN,,Xiaomi,,Xiaomi QLED TV F Pro 55,,Phone,,5.5
 O55M7-Z2IN,,Xiaomi,,Xiaomi OLED Vision TV 55,,Phone,,5.5
+L55MC-IN,,Xiaomi,,Xiaomi TV S Mini LED 55,,Phone,,5.5
+L65MC-IN,,Xiaomi,,Xiaomi TV S Mini LED 65,,Phone,,5.5
+L75MC-IN,,Xiaomi,,Xiaomi TV S Mini LED 75,,Phone,,5.5
 L32M6-RA L32M7-RA,,Xiaomi,,Redmi Smart TV 32,,Phone,,5.5
 L43M6-RA L43M7-RA,,Xiaomi,,Redmi Smart TV 43,,Phone,,5.5
 L43R7-7AIN,,Xiaomi,,Redmi Smart TV X43,,Phone,,5.5
@@ -6099,10 +6395,10 @@ L50M6-RA,,Xiaomi,,Redmi Smart TV X50,,Phone,,5.5
 L55M6-RA,,Xiaomi,,Redmi Smart TV X55,,Phone,,5.5
 L65M6-RA,,Xiaomi,,Redmi Smart TV X65,,Phone,,5.5
 L32R8-FVIN,,Xiaomi,,Redmi Smart Fire TV 32,,Phone,,5.5
-L32MA-FVIN,,Xiaomi,,Redmi Smart Fire TV 32 2024 Edition,,Phone,,5.5
+L32MA-FVIN,,Xiaomi,,Redmi Smart Fire TV 32 2024,,Phone,,5.5
 L43R8-FVIN,,Xiaomi,,Redmi Smart Fire TV 43,,Phone,,5.5
-L43MA-FVIN,,Xiaomi,,Redmi Smart Fire TV 4K 43 2024 Edition,,Phone,,5.5
-L55MA-FVIN,,Xiaomi,,Redmi Smart Fire TV 4K 55 2024 Edition,,Phone,,5.5
+L43MA-FVIN,,Xiaomi,,Redmi Smart Fire TV 4K 43 2024,,Phone,,5.5
+L55MA-FVIN,,Xiaomi,,Redmi Smart Fire TV 4K 55 2024,,Phone,,5.5
 MDZ-22-AB,,Xiaomi,,Mi Box 4K,,Phone,,5.5
 L32M5-AN,,Xiaomi,,Mi TV 4 32,,Phone,,5.5
 L43M5-AN,,Xiaomi,,Mi TV 4 43,,Phone,,5.5
@@ -6145,101 +6441,143 @@ L50M7-EAEU,,Xiaomi,,Xiaomi TV A2 50,,Phone,,5.5
 L55M7-EAEU,,Xiaomi,,Xiaomi TV A2 55,,Phone,,5.5
 L58M7-EAEU,,Xiaomi,,Xiaomi TV A2 58,,Phone,,5.5
 L32M7-EARU,,Xiaomi,,Xiaomi TV A2 32,,Phone,,5.5
-L43M8-AFRU,,Xiaomi,,Xiaomi TV A2 FHD 43,,Phone,,5.5
-L43M7-EARU,,Xiaomi,,Xiaomi TV A2 UHD 43,,Phone,,5.5
+L43M8-AFRU,,Xiaomi,,Xiaomi TV A2 43 FHD,,Phone,,5.5
+L43M7-EARU,,Xiaomi,,Xiaomi TV A2 43 UHD,,Phone,,5.5
 L50M7-EARU,,Xiaomi,,Xiaomi TV A2 50,,Phone,,5.5
 L55M7-EARU,,Xiaomi,,Xiaomi TV A2 55,,Phone,,5.5
 L65M8-A2RU,,Xiaomi,,Xiaomi TV A2 65,,Phone,,5.5
-L43M7-ESEA,,Xiaomi,,Xiaomi TV A2 FHD 43,,Phone,,5.5
+L43M7-ESEA,,Xiaomi,,Xiaomi TV A2 43 FHD,,Phone,,5.5
 L58M7-EASEA,,Xiaomi,,Xiaomi TV A2 58,,Phone,,5.5
 L32M7-EAID,,Xiaomi,,Xiaomi TV A2 32,,Phone,,5.5
-L43M7-EAID,,Xiaomi,,Xiaomi TV A2 UHD 43,,Phone,,5.5
+L43M7-EAID,,Xiaomi,,Xiaomi TV A2 43 UHD,,Phone,,5.5
 L55M7-EAID,,Xiaomi,,Xiaomi TV A2 55,,Phone,,5.5
-L43M7-ETI,,Xiaomi,,Xiaomi TV A2 FHD 43,,Phone,,5.5
+L43M7-ETI,,Xiaomi,,Xiaomi TV A2 43 FHD,,Phone,,5.5
 L32M7-EAVN,,Xiaomi,,Xiaomi TV A2 32,,Phone,,5.5
-L43M7-ETH,,Xiaomi,,Xiaomi TV A2 FHD 43,,Phone,,5.5
+L43M7-ETH,,Xiaomi,,Xiaomi TV A2 43 FHD,,Phone,,5.5
 L43M7-EATWN,,Xiaomi,,Xiaomi 智慧顯示器 A2 43 型,,Phone,,5.5
 L55M7-EATWN,,Xiaomi,,Xiaomi 智慧顯示器 A2 55 型,,Phone,,5.5
 L32M7-EAUKR,,Xiaomi,,Xiaomi TV A2 32,,Phone,,5.5
-L43M7-EAUKR,,Xiaomi,,Xiaomi TV A2 UHD 43,,Phone,,5.5
+L43M7-EAUKR,,Xiaomi,,Xiaomi TV A2 43 UHD,,Phone,,5.5
 L55M7-EAUKR,,Xiaomi,,Xiaomi TV A2 55,,Phone,,5.5
 L32M7-FVEU,,Xiaomi,,Xiaomi Fire TV F2 32,,Phone,,5.5
 L43M7-FVEU,,Xiaomi,,Xiaomi Fire TV F2 43,,Phone,,5.5
 L50M7-FVEU,,Xiaomi,,Xiaomi Fire TV F2 50,,Phone,,5.5
 L55M7-FVEU,,Xiaomi,,Xiaomi Fire TV F2 55,,Phone,,5.5
 L32M8-P2EU,,Xiaomi,,Xiaomi TV A 32,,Phone,,5.5
-L43M8-P2EU,,Xiaomi,,Xiaomi TV A FHD 43,,Phone,,5.5
+L43M8-P2EU,,Xiaomi,,Xiaomi TV A 43 FHD,,Phone,,5.5
 L50M8-P2EU,,Xiaomi,,Xiaomi TV A 50,,Phone,,5.5
 L55M8-P2EU,,Xiaomi,,Xiaomi TV A 55,,Phone,,5.5
 L32M8-A2RU,,Xiaomi,,Xiaomi TV A 32,,Phone,,5.5
 L32M8-P2SEA,,Xiaomi,,Xiaomi TV A 32,,Phone,,5.5
-L43M8-P2SEA,,Xiaomi,,Xiaomi TV A FHD 43,,Phone,,5.5
+L43M8-P2SEA,,Xiaomi,,Xiaomi TV A 43 FHD,,Phone,,5.5
 L55M8-P2SEA,,Xiaomi,,Xiaomi TV A 55,,Phone,,5.5
 L32M8-P2ID,,Xiaomi,,Xiaomi TV A 32,,Phone,,5.5
-L43M8-P2ID,,Xiaomi,,Xiaomi TV A FHD 43,,Phone,,5.5
+L43M8-P2ID,,Xiaomi,,Xiaomi TV A 43 FHD,,Phone,,5.5
 L55M8-P2ID,,Xiaomi,,Xiaomi TV A 55,,Phone,,5.5
 L43MA-AUEU,,Xiaomi,,Xiaomi TV A 43 2025,,Phone,,5.5
 L50MA-AEU,,Xiaomi,,Xiaomi TV A 50 2025,,Phone,,5.5
 L55MA-AEU,,Xiaomi,,Xiaomi TV A 55 2025,,Phone,,5.5
 L65MA-AEU,,Xiaomi,,Xiaomi TV A 65 2025,,Phone,,5.5
-L43MA-AFRU,,Xiaomi,,Xiaomi TV A FHD 43 2025,,Phone,,5.5
+L43MA-AFRU,,Xiaomi,,Xiaomi TV A 43 FHD 2025,,Phone,,5.5
 L43MA-AURU,,Xiaomi,,Xiaomi TV A 43 2025,,Phone,,5.5
 L50MA-ARU,,Xiaomi,,Xiaomi TV A 50 2025,,Phone,,5.5
 L55MA-ARU,,Xiaomi,,Xiaomi TV A 55 2025,,Phone,,5.5
 L65MA-ARU,,Xiaomi,,Xiaomi TV A 65 2025,,Phone,,5.5
-L43MA-AFTWN,,Xiaomi,,Xiaomi TV A FHD 43 2025,,Phone,,5.5
+L43MA-AFTWN,,Xiaomi,,Xiaomi TV A 43 FHD 2025,,Phone,,5.5
 L55MA-ATWN,,Xiaomi,,Xiaomi TV A 55 2025,,Phone,,5.5
 L65MA-ATWN,,Xiaomi,,Xiaomi TV A 65 2025,,Phone,,5.5
 L50MA-AKR,,Xiaomi,,Xiaomi TV A 50 2025,,Phone,,5.5
-L43MA-AFSEA,,Xiaomi,,Xiaomi TV A FHD 43 2025,,Phone,,5.5
-L43MA-ASEA,,Xiaomi,,Xiaomi TV A UHD 43 2025,,Phone,,5.5
+L43MA-AFSEA,,Xiaomi,,Xiaomi TV A 43 FHD 2025,,Phone,,5.5
+L43MA-ASEA,,Xiaomi,,Xiaomi TV A 43 UHD 2025,,Phone,,5.5
 L55MA-ASEA,,Xiaomi,,Xiaomi TV A 55 2025,,Phone,,5.5
-L43MA-AFID,,Xiaomi,,Xiaomi TV A FHD 43 2025,,Phone,,5.5
+L43MA-AFID,,Xiaomi,,Xiaomi TV A 43 FHD 2025,,Phone,,5.5
 L55MA-AID,,Xiaomi,,Xiaomi TV A 55 2025,,Phone,,5.5
-L43MA-AFME,,Xiaomi,,Xiaomi TV A FHD 43 2025,,Phone,,5.5
-L43MA-AME,,Xiaomi,,Xiaomi TV A UHD 43 2025,,Phone,,5.5
+L43MA-AFME,,Xiaomi,,Xiaomi TV A 43 FHD 2025,,Phone,,5.5
+L43MA-AME,,Xiaomi,,Xiaomi TV A 43 UHD 2025,,Phone,,5.5
 L55MA-AME,,Xiaomi,,Xiaomi TV A 55 2025,,Phone,,5.5
 L65MA-AME,,Xiaomi,,Xiaomi TV A 65 2025,,Phone,,5.5
-L43MA-APH,,Xiaomi,,Xiaomi TV A UHD 43 2025,,Phone,,5.5
+L43MA-APH,,Xiaomi,,Xiaomi TV A 43 UHD 2025,,Phone,,5.5
 L50MA-APH,,Xiaomi,,Xiaomi TV A 50 2025,,Phone,,5.5
 L55MA-APH,,Xiaomi,,Xiaomi TV A 55 2025,,Phone,,5.5
 L65MA-APH,,Xiaomi,,Xiaomi TV A 65 2025,,Phone,,5.5
+L32MB-ARU,,Xiaomi,,Xiaomi TV A 32 2026,,Phone,,5.5
+L43MB-AFRU,,Xiaomi,,Xiaomi TV A 43 FHD 2026,,Phone,,5.5
+L43MB-AURU,,Xiaomi,,Xiaomi TV A 43 UHD 2026,,Phone,,5.5
+L50MB-ARU L50MB-AORU,,Xiaomi,,Xiaomi TV A 50 2026,,Phone,,5.5
+L55MB-ARU,,Xiaomi,,Xiaomi TV A 55 2026,,Phone,,5.5
+L65MB-ARU L65MB-AORU,,Xiaomi,,Xiaomi TV A 65 2026,,Phone,,5.5
 L32MB-AEA,,Xiaomi,,Xiaomi TV A 32 2026,,Phone,,5.5
-L43MB-AFEA,,Xiaomi,,Xiaomi TV A FHD 43 2026,,Phone,,5.5
-L43MB-AFSEA,,Xiaomi,,Xiaomi TV A FHD 43 2026,,Phone,,5.5
-L43MB-AUSEA,,Xiaomi,,Xiaomi TV A UHD 43 2026,,Phone,,5.5
+L43MB-AFEA,,Xiaomi,,Xiaomi TV A 43 FHD 2026,,Phone,,5.5
+L50MB-AEA,,Xiaomi,,Xiaomi TV A 50 2026,,Phone,,5.5
+L55MB-AEA,,Xiaomi,,Xiaomi TV A 55 2026,,Phone,,5.5
+L65MB-AEA,,Xiaomi,,Xiaomi TV A 65 2026,,Phone,,5.5
+L32MB-ASEA,,Xiaomi,,Xiaomi TV A 32 2026,,Phone,,5.5
+L43MB-AFSEA,,Xiaomi,,Xiaomi TV A 43 FHD 2026,,Phone,,5.5
+L43MB-AUSEA,,Xiaomi,,Xiaomi TV A 43 UHD 2026,,Phone,,5.5
 L55MB-ASEA,,Xiaomi,,Xiaomi TV A 55 2026,,Phone,,5.5
 L65MB-ASEA,,Xiaomi,,Xiaomi TV A 65 2026,,Phone,,5.5
+L32MB-AID,,Xiaomi,,Xiaomi TV A 32 2026,,Phone,,5.5
+L43MB-AFID,,Xiaomi,,Xiaomi TV A 43 FHD 2026,,Phone,,5.5
+L32MB-AME,,Xiaomi,,Xiaomi TV A 32 2026,,Phone,,5.5
+L43MB-AFME,,Xiaomi,,Xiaomi TV A 43 FHD 2026,,Phone,,5.5
+L43MB-AUME,,Xiaomi,,Xiaomi TV A 43 UHD 2026,,Phone,,5.5
+L50MB-AME,,Xiaomi,,Xiaomi TV A 50 2026,,Phone,,5.5
+L55MB-AME,,Xiaomi,,Xiaomi TV A 55 2026,,Phone,,5.5
+L65MB-AME,,Xiaomi,,Xiaomi TV A 65 2026,,Phone,,5.5
+L55MB-ATR,,Xiaomi,,Xiaomi TV A 55 2026,,Phone,,5.5
+L65MB-ATR,,Xiaomi,,Xiaomi TV A 65 2026,,Phone,,5.5
+L50MB-AEA,,Xiaomi,,Xiaomi TV A 50 2026,,Phone,,5.5
+L32MB-APH,,Xiaomi,,Xiaomi TV A 32 2026,,Phone,,5.5
+L43MB-AFPH,,Xiaomi,,Xiaomi TV A 43 FHD 2026,,Phone,,5.5
+L55MB-APH,,Xiaomi,,Xiaomi TV A 55 2026,,Phone,,5.5
+L65MB-APH,,Xiaomi,,Xiaomi TV A 65 2026,,Phone,,5.5
+L32MB-AMX,,Xiaomi,,Xiaomi TV A 32 2026,,Phone,,5.5
+L43MB-AFMX,,Xiaomi,,Xiaomi TV A 43 FHD 2026,,Phone,,5.5
+L55MB-AMX,,Xiaomi,,Xiaomi TV A 55 2026,,Phone,,5.5
+L65MB-AMX,,Xiaomi,,Xiaomi TV A 65 2026,,Phone,,5.5
+L32MB-FAEU,,Xiaomi,,Xiaomi TV F 32 2026,,Phone,,5.5
+L43MB-FAEU,,Xiaomi,,Xiaomi TV F 43 2026,,Phone,,5.5
+L50MB-FAEU,,Xiaomi,,Xiaomi TV F 50 2026,,Phone,,5.5
+L55MB-FAEU,,Xiaomi,,Xiaomi TV F 55 2026,,Phone,,5.5
+L65MB-FAEU,,Xiaomi,,Xiaomi TV F 65 2026,,Phone,,5.5
 L32M8-A2EU,,Xiaomi,,Xiaomi TV A Pro 32,,Phone,,5.5
-L32MB-APEU,,Xiaomi,,Xiaomi TV A Pro 32 2026,,Phone,,5.5
 L43M8-A2EU,,Xiaomi,,Xiaomi TV A Pro 43,,Phone,,5.5
-L43MA-SEU,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
-L43MB-APEU,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
 L50M8-A2EU,,Xiaomi,,Xiaomi TV A Pro 50,,Phone,,5.5
-L50MB-APEU,,Xiaomi,,Xiaomi TV A Pro 50 2026,,Phone,,5.5
 L55M8-A2EU,,Xiaomi,,Xiaomi TV A Pro 55,,Phone,,5.5
-L55MA-SEU,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
-L55MB-APEU,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
 L65M8-A2EU,,Xiaomi,,Xiaomi TV A Pro 65,,Phone,,5.5
+L43MA-SEU,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
+L55MA-SEU,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
 L65MA-SEU,,Xiaomi,,Xiaomi TV A Pro 65 2025,,Phone,,5.5
-L65MB-APEU,,Xiaomi,,Xiaomi TV A Pro 65 2026,,Phone,,5.5
 L75MA-SEU,,Xiaomi,,Xiaomi TV A Pro 75 2025,,Phone,,5.5
+L32MB-APEU,,Xiaomi,,Xiaomi TV A Pro 32 2026,,Phone,,5.5
+L43MB-APEU,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
+L50MB-APEU,,Xiaomi,,Xiaomi TV A Pro 50 2026,,Phone,,5.5
+L55MB-APEU,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
+L65MB-APEU,,Xiaomi,,Xiaomi TV A Pro 65 2026,,Phone,,5.5
 L75MB-APEU,,Xiaomi,,Xiaomi TV A Pro 75 2026,,Phone,,5.5
 L43MA-SRU,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
 L55MA-SRU,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
 L65MA-SRU,,Xiaomi,,Xiaomi TV A Pro 65 2025,,Phone,,5.5
 L75MA-SRU,,Xiaomi,,Xiaomi TV A Pro 75 2025,,Phone,,5.5
+L32MB-APRU,,Xiaomi,,Xiaomi TV A Pro 32 2026,,Phone,,5.5
+L43MB-APRU,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
+L50MB-APRU,,Xiaomi,,Xiaomi TV A Pro 50 2026,,Phone,,5.5
+L55MB-APRU,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
+L65MB-APRU,,Xiaomi,,Xiaomi TV A Pro 65 2026,,Phone,,5.5
+L75MB-APRU,,Xiaomi,,Xiaomi TV A Pro 75 2026,,Phone,,5.5
 L32M8-A2TWN,,Xiaomi,,Xiaomi TV A Pro 32,,Phone,,5.5
 L43M8-A2TWN,,Xiaomi,,Xiaomi TV A Pro 43,,Phone,,5.5
-L43MA-STWN,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
-L43MB-APTWN,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
 L55M8-A2TWN,,Xiaomi,,Xiaomi TV A Pro 55,,Phone,,5.5
-L55MA-STWN,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
-L55MB-APTWN,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
 L65M8-A2TWN,,Xiaomi,,Xiaomi TV A Pro 65,,Phone,,5.5
+L43MA-STWN,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
+L55MA-STWN,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
 L65MA-STWN,,Xiaomi,,Xiaomi TV A Pro 65 2025,,Phone,,5.5
-L65MB-APTWN,,Xiaomi,,Xiaomi TV A Pro 65 2026,,Phone,,5.5
 L75MA-STWN,,Xiaomi,,Xiaomi TV A Pro 75 2025,,Phone,,5.5
+L32MB-APEA,,Xiaomi,,Xiaomi TV A Pro 32 2026,,Phone,,5.5
+L43MB-APTWN,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
+L50MB-APTWN,,Xiaomi,,Xiaomi TV A Pro 50 2026,,Phone,,5.5
+L55MB-APTWN,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
+L65MB-APTWN,,Xiaomi,,Xiaomi TV A Pro 65 2026,,Phone,,5.5
 L75MB-APTWN,,Xiaomi,,Xiaomi TV A Pro 75 2026,,Phone,,5.5
 L32M8A2T,,Xiaomi,,Xiaomi TV A Pro 32,,Phone,,5.5
 L43M8A2T,,Xiaomi,,Xiaomi TV A Pro 43,,Phone,,5.5
@@ -6248,64 +6586,156 @@ L65M8A2T,,Xiaomi,,Xiaomi TV A Pro 65,,Phone,,5.5
 L50M8-A2KR,,Xiaomi,,Xiaomi TV A Pro 50,,Phone,,5.5
 L55M8-A2KR,,Xiaomi,,Xiaomi TV A Pro 55,,Phone,,5.5
 L65M8-A2KR,,Xiaomi,,Xiaomi TV A Pro 65,,Phone,,5.5
-L32MB-APSEA,,Xiaomi,,Xiaomi TV A Pro 32 2026,,Phone,,5.5
 L43M8-A2SEA,,Xiaomi,,Xiaomi TV A Pro 43,,Phone,,5.5
-L43MA-SSEA,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
-L43MB-APSEA,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
 L55M8-A2SEA,,Xiaomi,,Xiaomi TV A Pro 55,,Phone,,5.5
-L55MA-SSEA,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
-L55MB-APSEA,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
 L65M8-A2SEA,,Xiaomi,,Xiaomi TV A Pro 65,,Phone,,5.5
+L43MA-SSEA,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
+L55MA-SSEA,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
 L65MA-SSEA,,Xiaomi,,Xiaomi TV A Pro 65 2025,,Phone,,5.5
+L32MB-APSEA,,Xiaomi,,Xiaomi TV A Pro 32 2026,,Phone,,5.5
+L43MB-APSEA,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
+L50MB-APSEA,,Xiaomi,,Xiaomi TV A Pro 50 2026,,Phone,,5.5
+L55MB-APSEA,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
 L65MB-APSEA,,Xiaomi,,Xiaomi TV A Pro 65 2026,,Phone,,5.5
 L75MB-APSEA,,Xiaomi,,Xiaomi TV A Pro 75 2026,,Phone,,5.5
 L43M8-A2ID,,Xiaomi,,Xiaomi TV A Pro 43,,Phone,,5.5
-L43MA-SID,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
-L43MB-APID,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
 L55M8-A2ID,,Xiaomi,,Xiaomi TV A Pro 55,,Phone,,5.5
-L55MA-SID,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
-L55MB-APID,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
 L65M8-A2ID,,Xiaomi,,Xiaomi TV A Pro 65,,Phone,,5.5
+L43MA-SID,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
+L55MA-SID,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
 L65MA-SID,,Xiaomi,,Xiaomi TV A Pro 65 2025,,Phone,,5.5
+L32MB-APID,,Xiaomi,,Xiaomi TV A Pro 32 2026,,Phone,,5.5
+L43MB-APID,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
+L50MB-APID,,Xiaomi,,Xiaomi TV A Pro 50 2026,,Phone,,5.5
+L55MB-APID,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
 L65MB-APID,,Xiaomi,,Xiaomi TV A Pro 65 2026,,Phone,,5.5
+L75MB-APID,,Xiaomi,,Xiaomi TV A Pro 75 2026,,Phone,,5.5
 L32M8-A2ME,,Xiaomi,,Xiaomi TV A Pro 32,,Phone,,5.5
 L43M8-A2ME,,Xiaomi,,Xiaomi TV A Pro 43,,Phone,,5.5
-L43MA-SME,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
 L50M8-A2ME,,Xiaomi,,Xiaomi TV A Pro 50,,Phone,,5.5
 L55M8-A2ME,,Xiaomi,,Xiaomi TV A Pro 55,,Phone,,5.5
-L55MA-SME,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
 L65M8-A2ME,,Xiaomi,,Xiaomi TV A Pro 65,,Phone,,5.5
+L43MA-SME,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
+L55MA-SME,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
 L65MA-SME,,Xiaomi,,Xiaomi TV A Pro 65 2025,,Phone,,5.5
+L32MB-APME,,Xiaomi,,Xiaomi TV A Pro 32 2026,,Phone,,5.5
+L43MB-APME,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
+L50MB-APME,,Xiaomi,,Xiaomi TV A Pro 50 2026,,Phone,,5.5
+L55MB-APME,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
+L65MB-APME,,Xiaomi,,Xiaomi TV A Pro 65 2026,,Phone,,5.5
+L75MB-APME,,Xiaomi,,Xiaomi TV A Pro 75 2026,,Phone,,5.5
+L43MB-APTR,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
+L50MB-APTR,,Xiaomi,,Xiaomi TV A Pro 50 2026,,Phone,,5.5
+L55MB-APTR,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
+L65MB-APTR,,Xiaomi,,Xiaomi TV A Pro 65 2026,,Phone,,5.5
+L75MB-APTR,,Xiaomi,,Xiaomi TV A Pro 75 2026,,Phone,,5.5
 L32M8-A2LA,,Xiaomi,,Xiaomi TV A Pro 32,,Phone,,5.5
 L43M8-A2LA,,Xiaomi,,Xiaomi TV A Pro 43,,Phone,,5.5
-L43MA-SPH,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
 L50M8-A2LA,,Xiaomi,,Xiaomi TV A Pro 50,,Phone,,5.5
 L55M8-A2LA,,Xiaomi,,Xiaomi TV A Pro 55,,Phone,,5.5
-L55MA-SPH,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
 L65M8-A2LA,,Xiaomi,,Xiaomi TV A Pro 65,,Phone,,5.5
+L43MA-SPH,,Xiaomi,,Xiaomi TV A Pro 43 2025,,Phone,,5.5
+L55MA-SPH,,Xiaomi,,Xiaomi TV A Pro 55 2025,,Phone,,5.5
 L65MA-SPH,,Xiaomi,,Xiaomi TV A Pro 65 2025,,Phone,,5.5
 L75MA-SPH,,Xiaomi,,Xiaomi TV A Pro 75 2025,,Phone,,5.5
-L43MB-FEU,,Xiaomi,,Xiaomi TV F 43 2026,,Phone,,5.5
-L50MB-FEU,,Xiaomi,,Xiaomi TV F 50 2026,,Phone,,5.5
-L55MB-FEU,,Xiaomi,,Xiaomi TV F 55 2026,,Phone,,5.5
-L65MB-FEU,,Xiaomi,,Xiaomi TV F 65 2026,,Phone,,5.5
+L32MB-APPH,,Xiaomi,,Xiaomi TV A Pro 32 2026,,Phone,,5.5
+L43MB-APPH,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
+L50MB-APPH,,Xiaomi,,Xiaomi TV A Pro 50 2026,,Phone,,5.5
+L55MB-APPH,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
+L65MB-APPH,,Xiaomi,,Xiaomi TV A Pro 65 2026,,Phone,,5.5
+L75MB-APPH,,Xiaomi,,Xiaomi TV A Pro 75 2026,,Phone,,5.5
+L43MB-APMX,,Xiaomi,,Xiaomi TV A Pro 43 2026,,Phone,,5.5
+L50MB-APMX,,Xiaomi,,Xiaomi TV A Pro 50 2026,,Phone,,5.5
+L55MB-APMX,,Xiaomi,,Xiaomi TV A Pro 55 2026,,Phone,,5.5
+L65MB-APMX,,Xiaomi,,Xiaomi TV A Pro 65 2026,,Phone,,5.5
+L75MB-APMX,,Xiaomi,,Xiaomi TV A Pro 75 2026,,Phone,,5.5
+L32MB-FPEU,,Xiaomi,,Xiaomi TV F Pro 32 2026,,Phone,,5.5
 L43MB-FPEU,,Xiaomi,,Xiaomi TV F Pro 43 2026,,Phone,,5.5
 L50MB-FPEU,,Xiaomi,,Xiaomi TV F Pro 50 2026,,Phone,,5.5
 L55MB-FPEU,,Xiaomi,,Xiaomi TV F Pro 55 2026,,Phone,,5.5
 L65MB-FPEU,,Xiaomi,,Xiaomi TV F Pro 65 2026,,Phone,,5.5
 L75MB-FPEU,,Xiaomi,,Xiaomi TV F Pro 75 2026,,Phone,,5.5
-L55MA-SPLEU,,Xiaomi,,Xiaomi TV S Mini LED 55,,Phone,,5.5
-L65MA-SPLEU,,Xiaomi,,Xiaomi TV S Mini LED 65,,Phone,,5.5
-L75MA-SPLEU,,Xiaomi,,Xiaomi TV S Mini LED 75,,Phone,,5.5
-L55MA-SPLRU,,Xiaomi,,Xiaomi TV S Mini LED 55,,Phone,,5.5
-L65MA-SPLRU,,Xiaomi,,Xiaomi TV S Mini LED 65,,Phone,,5.5
-L75MA-SPLRU,,Xiaomi,,Xiaomi TV S Mini LED 75,,Phone,,5.5
-L55MA-SPLEA,,Xiaomi,,Xiaomi TV S Mini LED 55,,Phone,,5.5
-L65MA-SPLEA,,Xiaomi,,Xiaomi TV S Mini LED 65,,Phone,,5.5
-L75MA-SPLEA,,Xiaomi,,Xiaomi TV S Mini LED 75,,Phone,,5.5
-L55MA-SPLME,,Xiaomi,,Xiaomi TV S Mini LED 55,,Phone,,5.5
-L65MA-SPLME,,Xiaomi,,Xiaomi TV S Mini LED 65,,Phone,,5.5
-L75MA-SPLME,,Xiaomi,,Xiaomi TV S Mini LED 75,,Phone,,5.5
+L55MA-SPLEU,,Xiaomi,,Xiaomi TV S Mini LED 55 2025,,Phone,,5.5
+L65MA-SPLEU,,Xiaomi,,Xiaomi TV S Mini LED 65 2025,,Phone,,5.5
+L75MA-SPLEU,,Xiaomi,,Xiaomi TV S Mini LED 75 2025,,Phone,,5.5
+L55MA-SPLRU,,Xiaomi,,Xiaomi TV S Mini LED 55 2025,,Phone,,5.5
+L65MA-SPLRU,,Xiaomi,,Xiaomi TV S Mini LED 65 2025,,Phone,,5.5
+L75MA-SPLRU,,Xiaomi,,Xiaomi TV S Mini LED 75 2025,,Phone,,5.5
+L55MA-SPLEA,,Xiaomi,,Xiaomi TV S Mini LED 55 2025,,Phone,,5.5
+L65MA-SPLEA,,Xiaomi,,Xiaomi TV S Mini LED 65 2025,,Phone,,5.5
+L75MA-SPLEA,,Xiaomi,,Xiaomi TV S Mini LED 75 2025,,Phone,,5.5
+L55MA-SPLME,,Xiaomi,,Xiaomi TV S Mini LED 55 2025,,Phone,,5.5
+L65MA-SPLME,,Xiaomi,,Xiaomi TV S Mini LED 65 2025,,Phone,,5.5
+L75MA-SPLME,,Xiaomi,,Xiaomi TV S Mini LED 75 2025,,Phone,,5.5
+L55MB-SEU,,Xiaomi,,Xiaomi TV S Pro Mini LED 55 2026,,Phone,,5.5
+L65MB-SEU,,Xiaomi,,Xiaomi TV S Pro Mini LED 65 2026,,Phone,,5.5
+L75MB-SEU,,Xiaomi,,Xiaomi TV S Pro Mini LED 75 2026,,Phone,,5.5
+L55MB-SRU,,Xiaomi,,Xiaomi TV S Pro Mini LED 55 2026,,Phone,,5.5
+L65MB-SRU,,Xiaomi,,Xiaomi TV S Pro Mini LED 65 2026,,Phone,,5.5
+L75MB-SRU,,Xiaomi,,Xiaomi TV S Pro Mini LED 75 2026,,Phone,,5.5
+L55MB-STWN,,Xiaomi,,Xiaomi TV S Pro Mini LED 55 2026,,Phone,,5.5
+L65MB-STWN,,Xiaomi,,Xiaomi TV S Pro Mini LED 65 2026,,Phone,,5.5
+L75MB-STWN,,Xiaomi,,Xiaomi TV S Pro Mini LED 75 2026,,Phone,,5.5
+L55MB-SSEA,,Xiaomi,,Xiaomi TV S Pro Mini LED 55 2026,,Phone,,5.5
+L65MB-SSEA,,Xiaomi,,Xiaomi TV S Pro Mini LED 65 2026,,Phone,,5.5
+L75MB-SSEA,,Xiaomi,,Xiaomi TV S Pro Mini LED 75 2026,,Phone,,5.5
+L55MB-SME,,Xiaomi,,Xiaomi TV S Pro Mini LED 55 2026,,Phone,,5.5
+L65MB-SME,,Xiaomi,,Xiaomi TV S Pro Mini LED 65 2026,,Phone,,5.5
+L75MB-SME,,Xiaomi,,Xiaomi TV S Pro Mini LED 75 2026,,Phone,,5.5
+L55MB-SPH,,Xiaomi,,Xiaomi TV S Pro Mini LED 55 2026,,Phone,,5.5
+L65MB-SPH,,Xiaomi,,Xiaomi TV S Pro Mini LED 65 2026,,Phone,,5.5
+L75MB-SPH,,Xiaomi,,Xiaomi TV S Pro Mini LED 75 2026,,Phone,,5.5
+L55MB-SMX,,Xiaomi,,Xiaomi TV S Pro Mini LED 55 2026,,Phone,,5.5
+L65MB-SMX,,Xiaomi,,Xiaomi TV S Pro Mini LED 65 2026,,Phone,,5.5
+L75MB-SMX,,Xiaomi,,Xiaomi TV S Pro Mini LED 75 2026,,Phone,,5.5
+L55MC-SEU,,Xiaomi,,Xiaomi TV S Mini LED 55 2026,,Phone,,5.5
+L65MC-SEU,,Xiaomi,,Xiaomi TV S Mini LED 65 2026,,Phone,,5.5
+L75MC-SEU,,Xiaomi,,Xiaomi TV S Mini LED 75 2026,,Phone,,5.5
+L85MC-SEU,,Xiaomi,,Xiaomi TV S Mini LED 85 2026,,Phone,,5.5
+L98MC-SEU,,Xiaomi,,Xiaomi TV S Mini LED 98 2026,,Phone,,5.5
+L55MC-SRU,,Xiaomi,,Xiaomi TV S Mini LED 55 2026,,Phone,,5.5
+L65MC-SRU,,Xiaomi,,Xiaomi TV S Mini LED 65 2026,,Phone,,5.5
+L75MC-SRU,,Xiaomi,,Xiaomi TV S Mini LED 75 2026,,Phone,,5.5
+L85MC-SRU,,Xiaomi,,Xiaomi TV S Mini LED 85 2026,,Phone,,5.5
+L98MC-SRU,,Xiaomi,,Xiaomi TV S Mini LED 98 2026,,Phone,,5.5
+L55MC-STWN,,Xiaomi,,Xiaomi TV S Mini LED 55 2026,,Phone,,5.5
+L65MC-STWN,,Xiaomi,,Xiaomi TV S Mini LED 65 2026,,Phone,,5.5
+L75MC-STWN,,Xiaomi,,Xiaomi TV S Mini LED 75 2026,,Phone,,5.5
+L85MC-STWN,,Xiaomi,,Xiaomi TV S Mini LED 85 2026,,Phone,,5.5
+L98MC-STWN,,Xiaomi,,Xiaomi TV S Mini LED 98 2026,,Phone,,5.5
+L55MC-SHK,,Xiaomi,,Xiaomi TV S Mini LED 55 2026,,Phone,,5.5
+L65MC-SHK,,Xiaomi,,Xiaomi TV S Mini LED 65 2026,,Phone,,5.5
+L75MC-SHK,,Xiaomi,,Xiaomi TV S Mini LED 75 2026,,Phone,,5.5
+L55MC-SJP,,Xiaomi,,Xiaomi TV S Mini LED 55 2026,,Phone,,5.5
+L65MC-SJP,,Xiaomi,,Xiaomi TV S Mini LED 65 2026,,Phone,,5.5
+L75MC-SJP,,Xiaomi,,Xiaomi TV S Mini LED 75 2026,,Phone,,5.5
+L85MC-SJP,,Xiaomi,,Xiaomi TV S Mini LED 85 2026,,Phone,,5.5
+L98MC-SJP,,Xiaomi,,Xiaomi TV S Mini LED 98 2026,,Phone,,5.5
+L55MC-SSEA,,Xiaomi,,Xiaomi TV S Mini LED 55 2026,,Phone,,5.5
+L65MC-SSEA,,Xiaomi,,Xiaomi TV S Mini LED 65 2026,,Phone,,5.5
+L75MC-SSEA,,Xiaomi,,Xiaomi TV S Mini LED 75 2026,,Phone,,5.5
+L85MC-SSEA,,Xiaomi,,Xiaomi TV S Mini LED 85 2026,,Phone,,5.5
+L98MC-SSEA,,Xiaomi,,Xiaomi TV S Mini LED 98 2026,,Phone,,5.5
+L55MC-SAU,,Xiaomi,,Xiaomi TV S Mini LED 55 2026,,Phone,,5.5
+L65MC-SAU,,Xiaomi,,Xiaomi TV S Mini LED 65 2026,,Phone,,5.5
+L75MC-SAU,,Xiaomi,,Xiaomi TV S Mini LED 75 2026,,Phone,,5.5
+L85MC-SAU,,Xiaomi,,Xiaomi TV S Mini LED 85 2026,,Phone,,5.5
+L98MC-SAU,,Xiaomi,,Xiaomi TV S Mini LED 98 2026,,Phone,,5.5
+L55MC-SME,,Xiaomi,,Xiaomi TV S Mini LED 55 2026,,Phone,,5.5
+L65MC-SME,,Xiaomi,,Xiaomi TV S Mini LED 65 2026,,Phone,,5.5
+L75MC-SME,,Xiaomi,,Xiaomi TV S Mini LED 75 2026,,Phone,,5.5
+L85MC-SME,,Xiaomi,,Xiaomi TV S Mini LED 85 2026,,Phone,,5.5
+L98MC-SME,,Xiaomi,,Xiaomi TV S Mini LED 98 2026,,Phone,,5.5
+L55MC-SPH,,Xiaomi,,Xiaomi TV S Mini LED 55 2026,,Phone,,5.5
+L65MC-SPH,,Xiaomi,,Xiaomi TV S Mini LED 65 2026,,Phone,,5.5
+L75MC-SPH,,Xiaomi,,Xiaomi TV S Mini LED 75 2026,,Phone,,5.5
+L85MC-SPH,,Xiaomi,,Xiaomi TV S Mini LED 85 2026,,Phone,,5.5
+L98MC-SPH,,Xiaomi,,Xiaomi TV S Mini LED 98 2026,,Phone,,5.5
+L55MC-SMX,,Xiaomi,,Xiaomi TV S Mini LED 55 2026,,Phone,,5.5
+L65MC-SMX,,Xiaomi,,Xiaomi TV S Mini LED 65 2026,,Phone,,5.5
+L75MC-SMX,,Xiaomi,,Xiaomi TV S Mini LED 75 2026,,Phone,,5.5
+L85MC-SMX,,Xiaomi,,Xiaomi TV S Mini LED 85 2026,,Phone,,5.5
+L98MC-SMX,,Xiaomi,,Xiaomi TV S Mini LED 98 2026,,Phone,,5.5
 L86M7-ESRU,,Xiaomi,,Xiaomi TV Max 86,,Phone,,5.5
 L86M7-ESTWN,,Xiaomi,,Xiaomi TV Max 86,,Phone,,5.5
 L86M7-ESME,,Xiaomi,,Xiaomi TV Max 86,,Phone,,5.5
@@ -6320,8 +6750,11 @@ L100MA-MAXME,,Xiaomi,,Xiaomi TV Max 100,,Phone,,5.5
 MDZ-16-AA MDZ-16-AB,,Xiaomi,,Mi Box,,Phone,,5.5
 MDZ-22-AB,,Xiaomi,,Mi Box S,,Phone,,5.5
 MDZ-28-AA,,Xiaomi,,Xiaomi TV Box,,Phone,,5.5
+MDZ-32-AA,,Xiaomi,,Xiaomi TV Box S,,Phone,,5.5
 MDZ-24-AA MDZ-24-AB,,Xiaomi,,Mi TV Stick,,Phone,,5.5
 MDZ-27-AA,,Xiaomi,,Xiaomi TV Stick 4K,,Phone,,5.5
+MDZ-34-AA,,Xiaomi,,Xiaomi TV Stick 4K,,Phone,,5.5
+MDZ-33-AA,,Xiaomi,,Xiaomi TV Stick 4K,,Phone,,5.5
 M8,,Meizu,,MEIZU M8,,Phone,,5.5
 M8SE,,Meizu,,MEIZU M8 SE,,Phone,,5.5
 M9,,Meizu,,MEIZU M9,,Phone,,5.5
@@ -6550,12 +6983,15 @@ M2402B1,,Xiaomi,,小米手环 9 Pro,,Phone,,5.5
 M2435B1,,Xiaomi,,小米手环 9 Active,,Phone,,5.5
 M2457B1,,Xiaomi,,小米手环 10,,Phone,,5.5
 M2456B1,,Xiaomi,,小米手环 10 NFC 版,,Phone,,5.5
+M2551B1,,Xiaomi,,小米手环 10 Pro 金属版,,Phone,,5.5
+M2553B1,,Xiaomi,,小米手环 10 Pro 陶瓷版,,Phone,,5.5
 XMWT01,,Xiaomi,,小米手表,,Phone,,5.5
 M2320W1,,Xiaomi,,Xiaomi Watch 2,,Phone,,5.5
 M2234W1,,Xiaomi,,Xiaomi Watch 2 Pro 蓝牙版,,Phone,,5.5
 M2233W1,,Xiaomi,,Xiaomi Watch 2 Pro,,Phone,,5.5
 M2501W1,,Xiaomi,,Xiaomi Watch 5 蓝牙版,,Phone,,5.5
 M2505W1,,Xiaomi,,Xiaomi Watch 5,,Phone,,5.5
+M2501W1,,Xiaomi,,Xiaomi Watch 5,,Phone,,5.5
 REDMIWT02,,Xiaomi,,Mi Watch,,Phone,,5.5
 XMWT06,,Xiaomi,,小米手表 Color,,Phone,,5.5
 XMWTCL01,,Xiaomi,,小米手表 Color 运动版 国行版,,Phone,,5.5
@@ -6578,6 +7014,8 @@ M2312W1,,Xiaomi,,Xiaomi Watch S4 Sport eSIM 版,,Phone,,5.5
 M2502W1,,Xiaomi,,Xiaomi Watch S4 41mm,,Phone,,5.5
 M2230W1,,Xiaomi,,小米腕部心电血压记录仪,,Phone,,5.5
 M2412W1,,Xiaomi,,小米腕部血压记录仪,,Phone,,5.5
+M2530W1,,Xiaomi,,Xiaomi Watch S5 蓝牙版,,Phone,,5.5
+M2517W1,,Xiaomi,,Xiaomi Watch S5 eSIM 版,,Phone,,5.5
 M2442G1,,Xiaomi,,Xiaomi AI Glasses,,Phone,,5.5
 HMSH01GE,,Xiaomi,,Redmi 手环,,Phone,,5.5
 M2101B1,,Xiaomi,,Redmi Smart Band Pro,,Phone,,5.5
@@ -6614,6 +7052,7 @@ M2540E1,,Xiaomi,,Xiaomi Buds 6,,Phone,,5.5
 M2503E1,,Xiaomi,,Xiaomi 开放式耳机 Pro,,Phone,,5.5
 GCDEJ01LS,,Xiaomi,,Xiaomi 骨传导耳机,,Phone,,5.5
 M2447E1,,Xiaomi,,Xiaomi 骨传导耳机 2,,Phone,,5.5
+M2529E1,,Xiaomi,,Xiaomi 耳夹式耳机,,Phone,,5.5
 TWSEJ01ZM,,Xiaomi,,Redmi AirDots 3 Pro,,Phone,,5.5
 M2104E1,,Xiaomi,,Redmi Buds 3,,Phone,,5.5
 M2110E1,,Xiaomi,,Redmi Buds 3,,Phone,,5.5
@@ -6637,10 +7076,15 @@ M2349E1,,Xiaomi,,Redmi Buds 6,,Phone,,5.5
 M2420E1,,Xiaomi,,Redmi Buds 6 Play,,Phone,,5.5
 M2411E1,,Xiaomi,,REDMI Buds SE,,Phone,,5.5
 M2455E1,,Xiaomi,,REDMI Buds 7S,,Phone,,5.5
+M2544E1,,Xiaomi,,REDMI Buds 8,,Phone,,5.5
 M2535E1,,Xiaomi,,REDMI Buds 8 Pro,,Phone,,5.5
+M2537E1,,Xiaomi,,REDMI Buds 8 活力版,,Phone,,5.5
+M2539E1,,Xiaomi,,REDMI Buds 8,,Phone,,5.5
 TWSEJ01ZM,,Xiaomi,,POCO Buds Pro Genshin Impact Edition,,Phone,,5.5
 M2237E1,,Xiaomi,,POCO Pods,,Phone,,5.5
 M2350E1,,Xiaomi,,POCO Buds X1,,Phone,,5.5
+M2543T1,,Xiaomi,,Xiaomi Tag 蓝牙版,,Phone,,5.5
+M2542T1,,Xiaomi,,Xiaomi Tag UWB,,Phone,,5.5
 ASUS_T00I,,Asus,,Asus ZenFone 4,,Phone,,5.5
 ASUS_T00Q,,Asus,,Asus ZenFone 4,,Phone,,5.5
 ASUS_T00F,,Asus,,Asus ZenFone 5,,Phone,,5.5
@@ -6891,7 +7335,14 @@ A402XM,,Xiaomi,,Xiaomi 14T Pro 日本版,,Phone,,5.5
 2512BPNDAG,,Xiaomi,,Xiaomi 17 Ultra,,Phone,,5.5
 2512BPNDAI,,Xiaomi,,Xiaomi 17 Ultra,,Phone,,5.5
 25128PNA1C,,Xiaomi,,Xiaomi 17 Ultra by Leica 国行版,,Phone,,5.5
-25128PNA1G,,Xiaomi,,Leitzphone powered by Xiaomi,,Phone,,5.5
+25128PNA1G,,Xiaomi,,Leica Leitzphone powered by Xiaomi,,Phone,,5.5
+2605EPN8EC,,Xiaomi,,Xiaomi 17 Max,,Phone,,5.5
+M531DA,,Xiaomi,,Xiaomi 17T 国行版,,Phone,,5.5
+2602DPT53G,,Xiaomi,,Xiaomi 17T,,Phone,,5.5
+2602DPT53I,,Xiaomi,,Xiaomi 17T,,Phone,,5.5
+M025EC,,Xiaomi,,Xiaomi 17T Pro 国行版,,Phone,,5.5
+2602EPTC0G,,Xiaomi,,Xiaomi 17T Pro,,Phone,,5.5
+2602EPTC0R,,Xiaomi,,Xiaomi 17T Pro 日本版,,Phone,,5.5
 2014616,,Xiaomi,,小米 Note,,Phone,,5.5
 2014619,,Xiaomi,,小米 Note,,Phone,,5.5
 2014618,,Xiaomi,,小米 Note,,Phone,,5.5
@@ -7161,6 +7612,7 @@ A501XM,,Xiaomi,,REDMI 15,,Phone,,5.5
 2508CRN2BI,,Xiaomi,,REDMI 15C,,Phone,,5.5
 2508CRN2BR,,Xiaomi,,REDMI 15C,,Phone,,5.5
 25082RNC1C,,Xiaomi,,REDMI 15R,,Phone,,5.5
+2602BRNA4I,,Xiaomi,,REDMI 15A,,Phone,,5.5
 2014018,,Xiaomi,,红米 Note,,Phone,,5.5
 2013121,,Xiaomi,,红米 Note,,Phone,,5.5
 2014017,,Xiaomi,,红米 Note,,Phone,,5.5
@@ -7345,14 +7797,18 @@ XIG05,,Xiaomi,,Redmi Note 13 Pro,,Phone,,5.5
 25098RA98G,,Xiaomi,,REDMI Note 15,,Phone,,5.5
 25098RA98E,,Xiaomi,,REDMI Note 15,,Phone,,5.5
 25098RA98I,,Xiaomi,,REDMI Note 15,,Phone,,5.5
+25098RA98T,,Xiaomi,,REDMI Note 15,,Phone,,5.5
+26022PCACI,,Xiaomi,,REDMI Note 15 SE,,Phone,,5.5
 25100RA69G,,Xiaomi,,REDMI Note 15 Pro,,Phone,,5.5
 25080RABDC,,Xiaomi,,REDMI Note 15 Pro 国行版,,Phone,,5.5
 25080RABDG,,Xiaomi,,REDMI Note 15 Pro,,Phone,,5.5
 25080RABDI,,Xiaomi,,REDMI Note 15 Pro,,Phone,,5.5
 25080RABDR,,Xiaomi,,REDMI Note 15 Pro,,Phone,,5.5
+25080RABDT,,Xiaomi,,REDMI Note 15 Pro,,Phone,,5.5
 2510ERA8BC,,Xiaomi,,REDMI Note 15 Pro+ 国行版,,Phone,,5.5
 2510ERA8BG,,Xiaomi,,REDMI Note 15 Pro+,,Phone,,5.5
 2510ERA8BI,,Xiaomi,,REDMI Note 15 Pro+,,Phone,,5.5
+2510ERA8BT,,Xiaomi,,REDMI Note 15 Pro+,,Phone,,5.5
 25104RADAC,,Xiaomi,,REDMI Note 15 Pro+ 卫星消息版,,Phone,,5.5
 25057RA09C,,Xiaomi,,REDMI Note 15R,,Phone,,5.5
 M2004J7AC,,Xiaomi,,Redmi 10X,,Phone,,5.5
@@ -7361,6 +7817,9 @@ M2003J15SC,,Xiaomi,,Redmi 10X,,Phone,,5.5
 24069RA21C,,Xiaomi,,Redmi Turbo 3,,Phone,,5.5
 24129RT7CC,,Xiaomi,,REDMI Turbo 4,,Phone,,5.5
 25053RT47C,,Xiaomi,,REDMI Turbo 4 Pro,,Phone,,5.5
+2511FRT34C,,Xiaomi,,REDMI Turbo 5 国行版,,Phone,,5.5
+2606FRT34I,,Xiaomi,,REDMI Turbo 5,,Phone,,5.5
+2602BRT18C,,Xiaomi,,REDMI Turbo 5 Max,,Phone,,5.5
 M1903F10A,,Xiaomi,,Redmi K20,,Phone,,5.5
 M1903F10C,,Xiaomi,,Redmi K20 运营商,,Phone,,5.5
 M1903F10I,,Xiaomi,,Redmi K20,,Phone,,5.5
@@ -7402,6 +7861,7 @@ M2012K10C,,Xiaomi,,Redmi K40 游戏,,Phone,,5.5
 2510DRK44C,,Xiaomi,,REDMI K90,,Phone,,5.5
 25102RKBEC,,Xiaomi,,REDMI K90 Pro Max,,Phone,,5.5
 25102RK69C,,Xiaomi,,REDMI K90 Pro Max 冠军版,,Phone,,5.5
+2604FRK1EC,,Xiaomi,,REDMI K90 Max,,Phone,,5.5
 2016020,,Xiaomi,,红米 Pro,,Phone,,5.5
 2016021,,Xiaomi,,红米 Pro,,Phone,,5.5
 M1803E6E,,Xiaomi,,红米 S2,,Phone,,5.5
@@ -7434,6 +7894,14 @@ M1903C3GI,,Xiaomi,,Redmi Go,,Phone,,5.5
 25028RN03G 25028RN03A 25028RN03Y,,Xiaomi,,REDMI A5,,Phone,,5.5
 25028RN03I,,Xiaomi,,REDMI A5,,Phone,,5.5
 25028RN03L,,Xiaomi,,REDMI A5 拉美版,,Phone,,5.5
+26020RNB4A,,Xiaomi,,REDMI A7,,Phone,,5.5
+26020RNB4I,,Xiaomi,,REDMI A7,,Phone,,5.5
+26020RNB4L,,Xiaomi,,REDMI A7 拉美版,,Phone,,5.5
+25128RN17A 25128RN17Y,,Xiaomi,,REDMI A7 Pro,,Phone,,5.5
+25128RN17I,,Xiaomi,,REDMI A7 Pro,,Phone,,5.5
+25128RN17L,,Xiaomi,,REDMI A7 Pro 拉美版,,Phone,,5.5
+26020RN1AC,,Xiaomi,,REDMI R70,,Phone,,5.5
+26020RN1AI,,Xiaomi,,REDMI A7 Pro,,Phone,,5.5
 22081283C,,Xiaomi,,Redmi Pad 国行版,,Phone,,5.5
 22081283G,,Xiaomi,,Redmi Pad,,Phone,,5.5
 23073RPBFC,,Xiaomi,,Redmi Pad SE 国行版,,Phone,,5.5
@@ -7464,7 +7932,13 @@ M1903C3GI,,Xiaomi,,Redmi Go,,Phone,,5.5
 2509BRP2DC,,Xiaomi,,REDMI Pad 2 Pro,,Phone,,5.5
 2509BRP2DG,,Xiaomi,,REDMI Pad 2 Pro,,Phone,,5.5
 2509BRP2DI,,Xiaomi,,REDMI Pad 2 Pro,,Phone,,5.5
+2603ARP14C,,Xiaomi,,REDMI Pad 2 SE 国行版,,Phone,,5.5
+2603ARP14G,,Xiaomi,,REDMI Pad 2,,Phone,,5.5
+2604ERP4DC,,Xiaomi,,REDMI Pad 2 SE,,Phone,,5.5
+2604ERP4DG,,Xiaomi,,REDMI Pad 2,,Phone,,5.5
+2604ERP4DI,,Xiaomi,,REDMI Pad 2,,Phone,,5.5
 25079RPDCC,,Xiaomi,,REDMI K Pad,,Phone,,5.5
+26048RP6AC,,Xiaomi,,REDMI K Pad 2,,Phone,,5.5
 M1805E10A,,Xiaomi,,POCO F1,,Phone,,5.5
 M2004J11G,,Xiaomi,,POCO F2 Pro,,Phone,,5.5
 M2012K11AG,,Xiaomi,,POCO F3,,Phone,,5.5
@@ -7507,6 +7981,10 @@ M2102J20SI,,Xiaomi,,POCO X3 Pro,,Phone,,5.5
 24095PCADI,,Xiaomi,,POCO X7,,Phone,,5.5
 2412DPC0AG,,Xiaomi,,POCO X7 Pro,,Phone,,5.5
 2412DPC0AI,,Xiaomi,,POCO X7 Pro,,Phone,,5.5
+2511FPC34G,,Xiaomi,,POCO X8 Pro,,Phone,,5.5
+2511FPC34I,,Xiaomi,,POCO X8 Pro,,Phone,,5.5
+2602BPC18G,,Xiaomi,,POCO X8 Pro Max,,Phone,,5.5
+2602BPC18I,,Xiaomi,,POCO X8 Pro Max,,Phone,,5.5
 M2004J19PI,,Xiaomi,,POCO M2,,Phone,,5.5
 M2003J6CI,,Xiaomi,,POCO M2 Pro,,Phone,,5.5
 M2010J19CG,,Xiaomi,,POCO M3,,Phone,,5.5
@@ -7532,6 +8010,8 @@ M2103K19PI,,Xiaomi,,POCO M3 Pro,,Phone,,5.5
 25062PC34E,,Xiaomi,,POCO M7,,Phone,,5.5
 24108PCE2I,,Xiaomi,,POCO M7,,Phone,,5.5
 25057PC09I,,Xiaomi,,POCO M7 Plus,,Phone,,5.5
+26067PC09G,,Xiaomi,,POCO M8s,,Phone,,5.5
+26067PC09E,,Xiaomi,,POCO M8s,,Phone,,5.5
 2409FPCC4G,,Xiaomi,,POCO M7 Pro,,Phone,,5.5
 25118PC98G,,Xiaomi,,POCO M8,,Phone,,5.5
 25118PC98I,,Xiaomi,,POCO M8,,Phone,,5.5
@@ -7555,16 +8035,24 @@ M2006C3MI,,Xiaomi,,POCO C3,,Phone,,5.5
 2410FPCC5G,,Xiaomi,,POCO C75,,Phone,,5.5
 2410FPCC5I,,Xiaomi,,POCO C75,,Phone,,5.5
 24116PCC1I,,Xiaomi,,POCO C75,,Phone,,5.5
+25128PC17G 25128PC17Y,,Xiaomi,,POCO C81 Pro,,Phone,,5.5
+25128PC17L,,Xiaomi,,POCO C81 Pro 拉美版,,Phone,,5.5
+25128PC17I,,Xiaomi,,POCO C81,,Phone,,5.5
+26020PCB4I,,Xiaomi,,POCO C81x,,Phone,,5.5
 25078PC3EG,,Xiaomi,,POCO C85,,Phone,,5.5
 25078PC3EE,,Xiaomi,,POCO C85,,Phone,,5.5
 2508CPC2BI,,Xiaomi,,POCO C85,,Phone,,5.5
+26020PC1AI,,Xiaomi,,POCO C85x,,Phone,,5.5
 2405CPCFBG,,Xiaomi,,POCO Pad,,Phone,,5.5
 24074PCD2I,,Xiaomi,,POCO Pad,,Phone,,5.5
 25099RP08G,,Xiaomi,,POCO Pad X1,,Phone,,5.5
 2509ARPBDG,,Xiaomi,,POCO Pad M1,,Phone,,5.5
+2603APC14G,,Xiaomi,,POCO Pad C1,,Phone,,5.5
 FYJ01QP,,Xiaomi,,小米米家翻译机,,Phone,,5.5
 21051191C,,Xiaomi,,CyberDog 仿生四足机器人,,Phone,,5.5
-2503CVPC6C,,Xiaomi,,Xiaomi YU7 后排,,Phone,,5.5
+2405AVPB7C,,Xiaomi,,小米澎湃智能座舱,,Phone,,5.5
+25033VP3FC,,Xiaomi,,小米澎湃智能座舱,,Phone,,5.5
+2503CVPC6C,,Xiaomi,,小米汽车后排,,Phone,,5.5
 TA-1000,,Nokia,,Nokia 6,,Phone,,5.5
 TA-1054,,Nokia,,Nokia 6,,Phone,,5.5
 TA-1041,,Nokia,,Nokia 7,,Phone,,5.5
@@ -7603,7 +8091,7 @@ RMX3366,,Realme,,真我 GT 大师探索版,,Phone,,5.5
 RMX3310,,Realme,,真我 GT2,,Phone,,5.5
 RMX3300,,Realme,,真我 GT2 Pro,,Phone,,5.5
 RMX3551,,Realme,,真我 GT2 大师探索版,,Phone,,5.5
-RMX3820,,Realme,,真我 GT5 150W,,Phone,,5.5
+RMX3820,,Realme,,真我 GT5,,Phone,,5.5
 RMX3823,,Realme,,真我 GT5 240W,,Phone,,5.5
 RMX3888,,Realme,,真我 GT5 Pro,,Phone,,5.5
 RMX3800,,Realme,,真我 GT6,,Phone,,5.5
@@ -7616,9 +8104,9 @@ RMX3031,,Realme,,真我 GT Neo,,Phone,,5.5
 RMX3350,,Realme,,真我 GT Neo 闪速版,,Phone,,5.5
 RMX3370,,Realme,,真我 GT Neo2,,Phone,,5.5
 RMX3357,,Realme,,真我 GT Neo2T,,Phone,,5.5
-RMX3560,,Realme,,真我 GT Neo3 80W,,Phone,,5.5
+RMX3560,,Realme,,真我 GT Neo3,,Phone,,5.5
 RMX3562,,Realme,,真我 GT Neo3 150W,,Phone,,5.5
-RMX3706,,Realme,,真我 GT Neo5 150W,,Phone,,5.5
+RMX3706,,Realme,,真我 GT Neo5,,Phone,,5.5
 RMX3708,,Realme,,真我 GT Neo5 240W,,Phone,,5.5
 RMX3700,,Realme,,真我 GT Neo5 SE,,Phone,,5.5
 RMX3852,,Realme,,真我 GT Neo6,,Phone,,5.5
@@ -7663,6 +8151,9 @@ RMX5050,,Realme,,真我 14 Pro+,,Phone,,5.5
 RMX5105,,Realme,,真我 15,,Phone,,5.5
 RMX5100,,Realme,,真我 15 Pro,,Phone,,5.5
 RMX5112,,Realme,,真我 15T,,Phone,,5.5
+RMX5170,,Realme,,真我 16,,Phone,,5.5
+RMX5121,,Realme,,真我 16 Pro,,Phone,,5.5
+RMX5130,,Realme,,真我 16 Pro+,,Phone,,5.5
 RMX2200,,Realme,,真我 V3,,Phone,,5.5
 RMX2201,,Realme,,真我 V3,,Phone,,5.5
 RMX2111,,Realme,,真我 V5,,Phone,,5.5
@@ -7751,6 +8242,11 @@ DNY-NX9,,Honor,,HONOR 400,,Phone,,5.5
 DNP-NX9,,Honor,,HONOR 400 Pro,,Phone,,5.5
 ABR-NX1 ABR-NX3,,Honor,,HONOR 400,,Phone,,5.5
 LGN-NX1 LGN-NX3,,Honor,,HONOR 400 Smart,,Phone,,5.5
+NLA-NX1,,Honor,,HONOR 500 Smart,,Phone,,5.5
+VKJ-NX9,,Honor,,HONOR 600,,Phone,,5.5
+VKP-NX9,,Honor,,HONOR 600 Pro,,Phone,,5.5
+LNA-NX1,,Honor,,HONOR 600,,Phone,,5.5
+LNA-NX3,,Honor,,HONOR 600e,,Phone,,5.5
 LGE-NX9,,Honor,,HONOR Magic4 Pro,,Phone,,5.5
 ANY-LX1 ANY-LX2 ANY-LX3,,Honor,,HONOR Magic4,,Phone,,5.5
 ANY-NX1,,Honor,,HONOR Magic4,,Phone,,5.5
@@ -7777,6 +8273,8 @@ GFY-LX2 GFY-LX3,,Honor,,HONOR X5b,,Phone,,5.5
 GFY-LX2P,,Honor,,HONOR X5b Plus,,Phone,,5.5
 NLA-LX1 NLA-LX2 NLA-LX3,,Honor,,HONOR X5c,,Phone,,5.5
 NLA-LX1 NLA-LX2P,,Honor,,HONOR X5c Plus,,Phone,,5.5
+NAA-LX2,,Honor,,HONOR X5d,,Phone,,5.5
+NAA-LX2P,,Honor,,HONOR X5d Plus,,Phone,,5.5
 VNE-LX1 VNE-LX2 VNE-LX3,,Honor,,HONOR X6,,Phone,,5.5
 VNE-LX3,,Honor,,HONOR X6s,,Phone,,5.5
 RBN-NX1,,Honor,,HONOR X6,,Phone,,5.5
@@ -7786,6 +8284,7 @@ JDY-LX1 JDY-LX2 JDY-LX3P,,Honor,,HONOR X6b,,Phone,,5.5
 JDY-LX3,,Honor,,HONOR X6b Plus,,Phone,,5.5
 ALT-NX3,,Honor,,HONOR X6b,,Phone,,5.5
 NIC-LX1 NIC-LX2 NIC-LX3,,Honor,,HONOR X6c,,Phone,,5.5
+NLA-NX1 NLA-NX3,,Honor,,HONOR X6d,,Phone,,5.5
 CMA-LX1 CMA-LX2 CMA-LX3,,Honor,,HONOR X7,,Phone,,5.5
 RKY-LX1 RKY-LX2 RKY-LX3,,Honor,,HONOR X7a,,Phone,,5.5
 RKY-LX1,,Honor,,HONOR X7a Plus,,Phone,,5.5
@@ -7820,6 +8319,7 @@ HEY3-N09,,Honor,,HONOR Pad 10,,Phone,,5.5
 ROL-W00,,Honor,,HONOR Pad V9,,Phone,,5.5
 ROD2-W09,,Honor,,HONOR MagicPad2,,Phone,,5.5
 CGA-W00,,Honor,,HONOR MagicPad3,,Phone,,5.5
+YLE-W09,,Honor,,HONOR MagicPad4,,Phone,,5.5
 JMS-W09,,Honor,,HONOR Pad X7,,Phone,,5.5
 JMS-L09,,Honor,,HONOR Pad X7,,Phone,,5.5
 AGM3-W09HN,,Honor,,HONOR Pad X8,,Phone,,5.5
@@ -7827,6 +8327,8 @@ AGM3-AL09HN,,Honor,,HONOR Pad X8,,Phone,,5.5
 AGM-W09HN,,Honor,,HONOR Pad X8,,Phone,,5.5
 NDL-W09,,Honor,,HONOR Pad X8a,,Phone,,5.5
 NDL-L03 NDL-L09,,Honor,,HONOR Pad X8a,,Phone,,5.5
+NDL2-W09,,Honor,,HONOR Pad X8b,,Phone,,5.5
+NDL2-L03 NDL2-L09,,Honor,,HONOR Pad X8b,,Phone,,5.5
 ELN-W09,,Honor,,HONOR Pad X9,,Phone,,5.5
 ELN-L03 ELN-L09,,Honor,,HONOR Pad X9,,Phone,,5.5
 ELN2-W29,,Honor,,HONOR Pad X9a,,Phone,,5.5
@@ -7924,9 +8426,19 @@ ZTE 7553N,,ZTE,,中兴畅行 60 Plus,,Phone,,5.5
 ZTE 7661N,,ZTE,,中兴畅行 60 Ultra,,Phone,,5.5
 ZTE 7561N,,ZTE,,中兴远航 60 Plus,,Phone,,5.5
 ZTE 7533N Z9101,,ZTE,,中兴远航 3D,,Phone,,5.5
+ZTE 7671N,,ZTE,,中兴畅行 70 Plus,,Phone,,5.5
 ZTE 9041N,,ZTE,,中兴 V70,,Phone,,5.5
 ZTE 9043N,,ZTE,,中兴 V70 Pro,,Phone,,5.5
 ZTE PA01,,ZTE,,中兴 Axon Pad,,Phone,,5.5
+W200DS,,ZTE,,中兴云电脑 逍遥系列,,Phone,,5.5
+W200DS Pro,,ZTE,,中兴云电脑 逍遥系列 Pro,,Phone,,5.5
+W201DS,,ZTE,,中兴云电脑 逍遥系列,,Phone,,5.5
+W202DS W203DS,,ZTE,,中兴云电脑 逍遥系列,,Phone,,5.5
+W205DS,,ZTE,,中兴云电脑 逍遥系列,,Phone,,5.5
+W210DS,,ZTE,,中兴云电脑 逍遥 20,,Phone,,5.5
+W211DS,,ZTE,,中兴云电脑 逍遥 20,,Phone,,5.5
+W212DS W213DS,,ZTE,,中兴云电脑 逍遥 20,,Phone,,5.5
+W215S,,ZTE,,中兴云电脑 逍遥 20,,Phone,,5.5
 CPH1871 CPH1875,,OPPO,,OPPO Find X,,Phone,,5.5
 CPH2023,,OPPO,,OPPO Find X2,,Phone,,5.5
 CPH2025,,OPPO,,OPPO Find X2 Pro,,Phone,,5.5
@@ -7943,12 +8455,16 @@ CPH2371,,OPPO,,OPPO Find X5,,Phone,,5.5
 CPH2651,,OPPO,,OPPO Find X8,,Phone,,5.5
 CPH2659,,OPPO,,OPPO Find X8 Pro,,Phone,,5.5
 CPH2797,,OPPO,,OPPO Find X9,,Phone,,5.5
+OPG07,,OPPO,,OPPO Find X9,,Phone,,5.5
 CPH2791,,OPPO,,OPPO Find X9 Pro,,Phone,,5.5
+CPH2873,,OPPO,,OPPO Find X9s,,Phone,,5.5
+CPH2841,,OPPO,,OPPO Find X9 Ultra,,Phone,,5.5
 CPH2439,,OPPO,,OPPO Find N2,,Phone,,5.5
 CPH2437,,OPPO,,OPPO Find N2 Flip,,Phone,,5.5
 CPH2499,,OPPO,,OPPO Find N3,,Phone,,5.5
 CPH2519,,OPPO,,OPPO Find N3 Flip,,Phone,,5.5
 CPH2671,,OPPO,,OPPO Find N5,,Phone,,5.5
+CPH2765,,OPPO,,OPPO Find N6,,Phone,,5.5
 CPH1917,,OPPO,,OPPO Reno,,Phone,,5.5
 CPH1921,,OPPO,,OPPO Reno,,Phone,,5.5
 CPH1919,,OPPO,,OPPO Reno 10x Zoom,,Phone,,5.5
@@ -8044,6 +8560,8 @@ CPH2705,,OPPO,,OPPO F29 Pro,,Phone,,5.5
 CPH2781,,OPPO,,OPPO F31,,Phone,,5.5
 CPH2763,,OPPO,,OPPO F31 Pro,,Phone,,5.5
 CPH2757,,OPPO,,OPPO F31 Pro+,,Phone,,5.5
+CPH2777,,OPPO,,OPPO F33,,Phone,,5.5
+CPH2835,,OPPO,,OPPO F33 Pro,,Phone,,5.5
 CPH1835,,OPPO,,OPPO R15,,Phone,,5.5
 CPH1831 CPH1833,,OPPO,,OPPO R15 Pro,,Phone,,5.5
 CPH1879,,OPPO,,OPPO R17,,Phone,,5.5
@@ -8075,14 +8593,21 @@ CPH2725,,OPPO,,OPPO A5x,,Phone,,5.5
 CPH2733,,OPPO,,OPPO A5x,,Phone,,5.5
 CPH2817,,OPPO,,OPPO A6,,Phone,,5.5
 CPH2831,,OPPO,,OPPO A6,,Phone,,5.5
+CPH2785,,OPPO,,OPPO A6,,Phone,,5.5
 CPH2799,,OPPO,,OPPO A6 Pro,,Phone,,5.5
 CPH2781,,OPPO,,OPPO A6 Pro,,Phone,,5.5
+CPH2827,,OPPO,,OPPO A6 Pro,,Phone,,5.5
 CPH2815,,OPPO,,OPPO A6s,,Phone,,5.5
+CPH2789,,OPPO,,OPPO A6s,,Phone,,5.5
+CPH2889,,OPPO,,OPPO A6s,,Phone,,5.5
 CPH2819,,OPPO,,OPPO A6x,,Phone,,5.5
 CPH2783,,OPPO,,OPPO A6x,,Phone,,5.5
 CPH2823,,OPPO,,OPPO A6x,,Phone,,5.5
 CPH2847,,OPPO,,OPPO A6t,,Phone,,5.5
+CPH2853,,OPPO,,OPPO A6t,,Phone,,5.5
 CPH2849,,OPPO,,OPPO A6t Pro,,Phone,,5.5
+CPH2851,,OPPO,,OPPO A6t Pro,,Phone,,5.5
+CPH2895,,OPPO,,OPPO A6c,,Phone,,5.5
 CPH1901 CPH1905,,OPPO,,OPPO A7,,Phone,,5.5
 CPH1903,,OPPO,,OPPO AX7,,Phone,,5.5
 CPH1893 CPH1893RU,,OPPO,,OPPO AX7 Pro,,Phone,,5.5
@@ -8153,12 +8678,16 @@ CPH2729,,OPPO,,OPPO K13,,Phone,,5.5
 CPH2753,,OPPO,,OPPO K13x,,Phone,,5.5
 CPH2761,,OPPO,,OPPO K13 Turbo,,Phone,,5.5
 CPH2731,,OPPO,,OPPO K13 Turbo Pro,,Phone,,5.5
+CPH2869,,OPPO,,OPPO K14,,Phone,,5.5
+CPH2871,,OPPO,,OPPO K14x,,Phone,,5.5
 OPD2102A,,OPPO,,OPPO Pad Air,,Phone,,5.5
 OPD2202,,OPPO,,OPPO Pad 2,,Phone,,5.5
 OPD2302,,OPPO,,OPPO Pad Neo,,Phone,,5.5
 OPD2303,,OPPO,,OPPO Pad Neo,,Phone,,5.5
 OPD2406,,OPPO,,OPPO Pad 3,,Phone,,5.5
 OPD2402,,OPPO,,OPPO Pad 3 Pro,,Phone,,5.5
+OPD2502,,OPPO,,OPPO Pad 5,,Phone,,5.5
+OPD2503,,OPPO,,OPPO Pad 5,,Phone,,5.5
 OPD2419,,OPPO,,OPPO Pad SE,,Phone,,5.5
 OPD2420,,OPPO,,OPPO Pad SE,,Phone,,5.5
 OB19B1 OB19O3,,OPPO,,OPPO Band,,Phone,,5.5
@@ -8169,6 +8698,9 @@ OW19W8,,OPPO,,OPPO Watch 46mm,,Phone,,5.5
 OW19W12,,OPPO,,OPPO Watch 46mm,,Phone,,5.5
 OWWE231,,OPPO,,OPPO Watch X,,Phone,,5.5
 OWWE251,,OPPO,,OPPO Watch X2,,Phone,,5.5
+OWWE242,,OPPO,,OPPO Watch X2 Mini,,Phone,,5.5
+OWWE261,,OPPO,,OPPO Watch X3,,Phone,,5.5
+OWWE262,,OPPO,,OPPO Watch S,,Phone,,5.5
 A1324,,Apple,,iPhone,,Phone,,5.5
 A1303,,Apple,,iPhone,,Phone,,5.5
 A1325,,Apple,,iPhone,,Phone,,5.5
@@ -8246,6 +8778,7 @@ A3521,,Apple,,iPhone 17,,Phone,,5.5
 A3518,,Apple,,iPhone Air,,Phone,,5.5
 A3524,,Apple,,iPhone 17 Pro,,Phone,,5.5
 A3527,,Apple,,iPhone 17 Pro Max,,Phone,,5.5
+A3635,,Apple,,iPhone 17e,,Phone,,5.5
 A1219,,Apple,,iPad,,Phone,,5.5
 A1337,,Apple,,iPad,,Phone,,5.5
 A1395,,Apple,,iPad 2,,Phone,,5.5
@@ -8290,6 +8823,10 @@ A3266,,Apple,,iPad Air,,Phone,,5.5
 A3270,,Apple,,iPad Air,,Phone,,5.5
 A3268,,Apple,,iPad Air,,Phone,,5.5
 A3271,,Apple,,iPad Air,,Phone,,5.5
+A3459,,Apple,,iPad Air,,Phone,,5.5
+A3463,,Apple,,iPad Air,,Phone,,5.5
+A3461,,Apple,,iPad Air,,Phone,,5.5
+A3464,,Apple,,iPad Air,,Phone,,5.5
 A1584,,Apple,,iPad Pro,,Phone,,5.5
 A1652,,Apple,,iPad Pro,,Phone,,5.5
 A1673,,Apple,,iPad Pro,,Phone,,5.5
@@ -8443,6 +8980,9 @@ PKU110,,OPPO,,OPPO Find X8 Ultra 卫星通信版,,Phone,,5.5
 PLJ110,,OPPO,,OPPO Find X9,,Phone,,5.5
 PLG110,,OPPO,,OPPO Find X9 Pro,,Phone,,5.5
 PLG120,,OPPO,,OPPO Find X9 Pro 卫星通信版,,Phone,,5.5
+PME110,,OPPO,,OPPO Find X9s Pro,,Phone,,5.5
+PMA110,,OPPO,,OPPO Find X9 Ultra,,Phone,,5.5
+PMA120,,OPPO,,OPPO Find X9 Ultra 卫星通信版,,Phone,,5.5
 PEUM00,,OPPO,,OPPO Find N,,Phone,,5.5
 PGU110,,OPPO,,OPPO Find N2,,Phone,,5.5
 PGT110,,OPPO,,OPPO Find N2 Flip,,Phone,,5.5
@@ -8450,6 +8990,8 @@ PHN110,,OPPO,,OPPO Find N3,,Phone,,5.5
 PHT110,,OPPO,,OPPO Find N3 Flip,,Phone,,5.5
 PKH110,,OPPO,,OPPO Find N5,,Phone,,5.5
 PKH120,,OPPO,,OPPO Find N5 卫星通信版,,Phone,,5.5
+PLP110,,OPPO,,OPPO Find N6,,Phone,,5.5
+PLP120,,OPPO,,OPPO Find N6 卫星通信版,,Phone,,5.5
 PCAM00,,OPPO,,OPPO Reno,,Phone,,5.5
 PCAT00,,OPPO,,OPPO Reno,,Phone,,5.5
 PCCM00,,OPPO,,OPPO Reno,,Phone,,5.5
@@ -8505,6 +9047,8 @@ PKZ110,,OPPO,,OPPO Reno14 Pro,,Phone,,5.5
 PLW110,,OPPO,,OPPO Reno15,,Phone,,5.5
 PLV110,,OPPO,,OPPO Reno15 Pro,,Phone,,5.5
 PMD110,,OPPO,,OPPO Reno15c,,Phone,,5.5
+PMM110,,OPPO,,OPPO Reno16,,Phone,,5.5
+PMK110,,OPPO,,OPPO Reno16 Pro,,Phone,,5.5
 PCLM10,,OPPO,,OPPO Reno Ace,,Phone,,5.5
 PDHM00,,OPPO,,OPPO Ace2,,Phone,,5.5
 PACM00,,OPPO,,OPPO R15,,Phone,,5.5
@@ -8566,7 +9110,8 @@ PEHM00,,OPPO,,OPPO A93,,Phone,,5.5
 PEHT00,,OPPO,,OPPO A93,,Phone,,5.5
 PFGM00,,OPPO,,OPPO A93s,,Phone,,5.5
 PELM00,,OPPO,,OPPO A95,,Phone,,5.5
-PFUM10 PHA120,,OPPO,,OPPO A96,,Phone,,5.5
+PFUM10,,OPPO,,OPPO A96,,Phone,,5.5
+PHA120,,OPPO,,OPPO A96,,Phone,,5.5
 PFTM10,,OPPO,,OPPO A97,,Phone,,5.5
 PHS110,,OPPO,,OPPO A1,,Phone,,5.5
 PHQ110,,OPPO,,OPPO A1 Pro,,Phone,,5.5
@@ -8589,6 +9134,11 @@ PLS120,,OPPO,,OPPO A6,,Phone,,5.5
 PLL110,,OPPO,,OPPO A6 GT,,Phone,,5.5
 PLN110,,OPPO,,OPPO A6 Pro,,Phone,,5.5
 PKW120,,OPPO,,OPPO A6i,,Phone,,5.5
+PLT120,,OPPO,,OPPO A6s,,Phone,,5.5
+PMT110,,OPPO,,OPPO A6s Pro,,Phone,,5.5
+PLT130,,OPPO,,OPPO A6v,,Phone,,5.5
+PLT140,,OPPO,,OPPO A6x,,Phone,,5.5
+PMC110,,OPPO,,OPPO A6c,,Phone,,5.5
 PBCM30,,OPPO,,OPPO K1,,Phone,,5.5
 PCGM00,,OPPO,,OPPO K3,,Phone,,5.5
 PCGT00,,OPPO,,OPPO K3,,Phone,,5.5
@@ -8613,6 +9163,8 @@ PLL110,,OPPO,,OPPO K13s,,Phone,,5.5
 PKV110,,OPPO,,OPPO K13x,,Phone,,5.5
 PLM110,,OPPO,,OPPO K13 Turbo,,Phone,,5.5
 PLE110,,OPPO,,OPPO K13 Turbo Pro,,Phone,,5.5
+PMH110,,OPPO,,OPPO K15 Pro,,Phone,,5.5
+PMG110,,OPPO,,OPPO K15 Pro+,,Phone,,5.5
 OPD2101,,OPPO,,OPPO Pad,,Phone,,5.5
 OPD2102,,OPPO,,OPPO Pad Air,,Phone,,5.5
 OPD2201,,OPPO,,OPPO Pad 2,,Phone,,5.5
@@ -8623,6 +9175,9 @@ OPD2409,,OPPO,,OPPO Pad 4 Pro,,Phone,,5.5
 OPD2417,,OPPO,,OPPO Pad SE,,Phone,,5.5
 OPD2506,,OPPO,,OPPO Pad 5,,Phone,,5.5
 OPD2501,,OPPO,,OPPO Pad Air5,,Phone,,5.5
+OPD2511,,OPPO,,OPPO Pad 5 Pro,,Phone,,5.5
+OPD2515,,OPPO,,OPPO Pad Mini,,Phone,,5.5
+OPD2601,,OPPO,,OPPO Pad 6,,Phone,,5.5
 OB19B1 OB19O1,,OPPO,,OPPO Band 运动版,,Phone,,5.5
 OB19B1 OB19O3,,OPPO,,OPPO Band 运动版,,Phone,,5.5
 OB19B1 OB19O7,,OPPO,,OPPO Band 活力版,,Phone,,5.5
@@ -8651,6 +9206,7 @@ OWW242,,OPPO,,OPPO Watch X2 Mini,,Phone,,5.5
 OWW251,,OPPO,,OPPO Watch X2,,Phone,,5.5
 OWW262,,OPPO,,OPPO Watch S,,Phone,,5.5
 OWW261,,OPPO,,OPPO Watch X3,,Phone,,5.5
+OWW263,,OPPO,,OPPO Watch X3 Mini,,Phone,,5.5
 MI-ONE PLUS,,Xiaomi,,Mi 1 WCDMA,,Phone,,5.5
 MI-ONE C1,,Xiaomi,,Mi 1 CDMA,,Phone,,5.5
 MI-ONE,,Xiaomi,,Mi 1,,Phone,,5.5
@@ -8808,8 +9364,15 @@ A402XM,,Xiaomi,,Xiaomi 14T Pro Japan,,Phone,,5.5
 2512BPNDAG,,Xiaomi,,Xiaomi 17 Ultra Global,,Phone,,5.5
 2512BPNDAC,,Xiaomi,,Xiaomi 17 Ultra China,,Phone,,5.5
 2512BPNDAI,,Xiaomi,,Xiaomi 17 Ultra India,,Phone,,5.5
-25128PNA1G,,Xiaomi,,Leitzphone powered by Xiaomi,,Phone,,5.5
+25128PNA1G,,Xiaomi,,Leica Leitzphone powered by Xiaomi,,Phone,,5.5
 25128PNA1C,,Xiaomi,,Xiaomi 17 Ultra by Leica,,Phone,,5.5
+2605EPN8EC,,Xiaomi,,Xiaomi 17 Max,,Phone,,5.5
+2602DPT53G,,Xiaomi,,Xiaomi 17T Global,,Phone,,5.5
+2602DPT53I,,Xiaomi,,Xiaomi 17T India,,Phone,,5.5
+M531DA,,Xiaomi,,Xiaomi 17T China,,Phone,,5.5
+2602EPTC0G,,Xiaomi,,Xiaomi 17T Pro Global,,Phone,,5.5
+2602EPTC0R,,Xiaomi,,Xiaomi 17T Pro Japan,,Phone,,5.5
+M025EC,,Xiaomi,,Xiaomi 17T Pro China,,Phone,,5.5
 2015011,,Xiaomi,,Mi Note Global,,Phone,,5.5
 2014616,,Xiaomi,,Mi Note China,,Phone,,5.5
 2014619,,Xiaomi,,Mi Note China,,Phone,,5.5
@@ -9046,6 +9609,7 @@ A501XM,,Xiaomi,,REDMI 15,,Phone,,5.5
 2508CRN2BC,,Xiaomi,,REDMI 15C,,Phone,,5.5
 2508CRN2BR,,Xiaomi,,REDMI 15C,,Phone,,5.5
 25082RNC1C,,Xiaomi,,REDMI 15R,,Phone,,5.5
+2602BRNA4I,,Xiaomi,,REDMI 15A,,Phone,,5.5
 2014018,,Xiaomi,,Redmi Note WCDMA,,Phone,,5.5
 2013121,,Xiaomi,,Redmi Note WCDMA,,Phone,,5.5
 2014017,,Xiaomi,,Redmi Note TD-SCDMA,,Phone,,5.5
@@ -9227,14 +9791,18 @@ XIG05,,Xiaomi,,Redmi Note 13 Pro,,Phone,,5.5
 25098RA98E,,Xiaomi,,REDMI Note 15,,Phone,,5.5
 25098RA98I,,Xiaomi,,REDMI Note 15,,Phone,,5.5
 25098RA98C,,Xiaomi,,REDMI Note 15,,Phone,,5.5
+25098RA98T,,Xiaomi,,REDMI Note 15,,Phone,,5.5
+26022PCACI,,Xiaomi,,REDMI Note 15 SE,,Phone,,5.5
 25100RA69G,,Xiaomi,,REDMI Note 15 Pro Global,,Phone,,5.5
 25080RABDG,,Xiaomi,,REDMI Note 15 Pro,,Phone,,5.5
 25080RABDI,,Xiaomi,,REDMI Note 15 Pro,,Phone,,5.5
 25080RABDR,,Xiaomi,,REDMI Note 15 Pro,,Phone,,5.5
 25080RABDC,,Xiaomi,,REDMI Note 15 Pro,,Phone,,5.5
+25080RABDT,,Xiaomi,,REDMI Note 15 Pro,,Phone,,5.5
 2510ERA8BG,,Xiaomi,,REDMI Note 15 Pro+,,Phone,,5.5
 2510ERA8BI,,Xiaomi,,REDMI Note 15 Pro+,,Phone,,5.5
 2510ERA8BC,,Xiaomi,,REDMI Note 15 Pro+,,Phone,,5.5
+2510ERA8BT,,Xiaomi,,REDMI Note 15 Pro+,,Phone,,5.5
 25104RADAC,,Xiaomi,,REDMI Note 15 Pro+,,Phone,,5.5
 25057RA09C,,Xiaomi,,REDMI Note 15R China,,Phone,,5.5
 M2004J7AC,,Xiaomi,,Redmi 10X,,Phone,,5.5
@@ -9243,6 +9811,9 @@ M2003J15SC,,Xiaomi,,Redmi 10X,,Phone,,5.5
 24069RA21C,,Xiaomi,,Redmi Turbo 3 China,,Phone,,5.5
 24129RT7CC,,Xiaomi,,REDMI Turbo 4 China,,Phone,,5.5
 25053RT47C,,Xiaomi,,REDMI Turbo 4 Pro China,,Phone,,5.5
+2511FRT34C,,Xiaomi,,REDMI Turbo 5 China,,Phone,,5.5
+2606FRT34I,,Xiaomi,,REDMI Turbo 5 India,,Phone,,5.5
+2602BRT18C,,Xiaomi,,REDMI Turbo 5 Max China,,Phone,,5.5
 M1903F10A,,Xiaomi,,Redmi K20 China,,Phone,,5.5
 M1903F10C,,Xiaomi,,Redmi K20 Chinese Carrier Version,,Phone,,5.5
 M1903F10I,,Xiaomi,,Redmi K20 India,,Phone,,5.5
@@ -9283,6 +9854,7 @@ M2012K10C,,Xiaomi,,Redmi K40 Gaming China,,Phone,,5.5
 2510DRK44C,,Xiaomi,,REDMI K90 China,,Phone,,5.5
 25102RKBEC,,Xiaomi,,REDMI K90 Pro Max China,,Phone,,5.5
 25102RK69C,,Xiaomi,,REDMI K90 Pro Max Automobili Lamborghini Squadra Corse China,,Phone,,5.5
+2604FRK1EC,,Xiaomi,,REDMI K90 Max,,Phone,,5.5
 2016020,,Xiaomi,,Redmi Pro,,Phone,,5.5
 2016021,,Xiaomi,,Redmi Pro,,Phone,,5.5
 M1803E6G M1803E6H,,Xiaomi,,Redmi S2 Global,,Phone,,5.5
@@ -9315,6 +9887,14 @@ M1903C3GI,,Xiaomi,,Redmi Go India,,Phone,,5.5
 25028RN03G 25028RN03A 25028RN03Y,,Xiaomi,,REDMI A5 Global,,Phone,,5.5
 25028RN03I,,Xiaomi,,REDMI A5 India,,Phone,,5.5
 25028RN03L,,Xiaomi,,REDMI A5 Latin America,,Phone,,5.5
+26020RNB4A,,Xiaomi,,REDMI A7 Global,,Phone,,5.5
+26020RNB4I,,Xiaomi,,REDMI A7 India,,Phone,,5.5
+26020RNB4L,,Xiaomi,,REDMI A7 Latin America,,Phone,,5.5
+25128RN17A 25128RN17Y,,Xiaomi,,REDMI A7 Pro Global,,Phone,,5.5
+25128RN17I,,Xiaomi,,REDMI A7 Pro India,,Phone,,5.5
+25128RN17L,,Xiaomi,,REDMI A7 Pro Latin America,,Phone,,5.5
+26020RN1AI,,Xiaomi,,REDMI A7 Pro,,Phone,,5.5
+26020RN1AC,,Xiaomi,,REDMI R70,,Phone,,5.5
 M1805E10A,,Xiaomi,,POCO F1,,Phone,,5.5
 M2004J11G,,Xiaomi,,POCO F2 Pro Global,,Phone,,5.5
 M2012K11AG,,Xiaomi,,POCO F3 Global,,Phone,,5.5
@@ -9357,6 +9937,10 @@ M2102J20SI,,Xiaomi,,POCO X3 Pro India,,Phone,,5.5
 24095PCADI,,Xiaomi,,POCO X7 India,,Phone,,5.5
 2412DPC0AG,,Xiaomi,,POCO X7 Pro Global,,Phone,,5.5
 2412DPC0AI,,Xiaomi,,POCO X7 Pro India,,Phone,,5.5
+2511FPC34G,,Xiaomi,,POCO X8 Pro Global,,Phone,,5.5
+2511FPC34I,,Xiaomi,,POCO X8 Pro India,,Phone,,5.5
+2602BPC18G,,Xiaomi,,POCO X8 Pro Max Global,,Phone,,5.5
+2602BPC18I,,Xiaomi,,POCO X8 Pro Max India,,Phone,,5.5
 M2004J19PI,,Xiaomi,,POCO M2 India,,Phone,,5.5
 M2003J6CI,,Xiaomi,,POCO M2 Pro India,,Phone,,5.5
 M2010J19CG,,Xiaomi,,POCO M3 Global,,Phone,,5.5
@@ -9382,6 +9966,8 @@ M2103K19PI,,Xiaomi,,POCO M3 Pro,,Phone,,5.5
 25062PC34E,,Xiaomi,,POCO M7 Europe,,Phone,,5.5
 24108PCE2I,,Xiaomi,,POCO M7,,Phone,,5.5
 25057PC09I,,Xiaomi,,POCO M7 Plus,,Phone,,5.5
+26067PC09G,,Xiaomi,,POCO M8s,,Phone,,5.5
+26067PC09E,,Xiaomi,,POCO M8s,,Phone,,5.5
 2409FPCC4G,,Xiaomi,,POCO M7 Pro,,Phone,,5.5
 25118PC98G,,Xiaomi,,POCO M8,,Phone,,5.5
 25118PC98I,,Xiaomi,,POCO M8,,Phone,,5.5
@@ -9405,9 +9991,14 @@ M2006C3MI,,Xiaomi,,POCO C3 India,,Phone,,5.5
 2410FPCC5G,,Xiaomi,,POCO C75 Global,,Phone,,5.5
 2410FPCC5I,,Xiaomi,,POCO C75 India,,Phone,,5.5
 24116PCC1I,,Xiaomi,,POCO C75,,Phone,,5.5
+25128PC17G 25128PC17Y,,Xiaomi,,POCO C81 Pro Global,,Phone,,5.5
+25128PC17L,,Xiaomi,,POCO C81 Pro Latin America,,Phone,,5.5
+25128PC17I,,Xiaomi,,POCO C81 India,,Phone,,5.5
+26020PCB4I,,Xiaomi,,POCO C81x India,,Phone,,5.5
 25078PC3EG,,Xiaomi,,POCO C85 Global,,Phone,,5.5
 25078PC3EE,,Xiaomi,,POCO C85 Europe,,Phone,,5.5
 2508CPC2BI,,Xiaomi,,POCO C85,,Phone,,5.5
+26020PC1AI,,Xiaomi,,POCO C85x,,Phone,,5.5
 A0101,,Xiaomi,,Mi Pad,,Phone,,5.5
 2015716,,Xiaomi,,Mi Pad 2,,Phone,,5.5
 MCE91,,Xiaomi,,Mi Pad 3,,Phone,,5.5
@@ -9461,20 +10052,29 @@ M2105K81C,,Xiaomi,,Xiaomi Pad 5 Pro,,Phone,,5.5
 2505DRP06G,,Xiaomi,,REDMI Pad 2,,Phone,,5.5
 2505DRP06I,,Xiaomi,,REDMI Pad 2,,Phone,,5.5
 2505DRP06E,,Xiaomi,,REDMI Pad 2,,Phone,,5.5
-25079RPDCC,,Xiaomi,,REDMI K Pad China,,Phone,,5.5
 25099RP13G,,Xiaomi,,REDMI Pad 2 Pro Global,,Phone,,5.5
 25099RP13I,,Xiaomi,,REDMI Pad 2 Pro India,,Phone,,5.5
 25099RP13C,,Xiaomi,,REDMI Pad 2 Pro China,,Phone,,5.5
 2509BRP2DG,,Xiaomi,,REDMI Pad 2 Pro,,Phone,,5.5
 2509BRP2DI,,Xiaomi,,REDMI Pad 2 Pro,,Phone,,5.5
 2509BRP2DC,,Xiaomi,,REDMI Pad 2 Pro,,Phone,,5.5
+2603ARP14G,,Xiaomi,,REDMI Pad 2,,Phone,,5.5
+2603ARP14C,,Xiaomi,,REDMI Pad 2 SE China,,Phone,,5.5
+2604ERP4DG,,Xiaomi,,REDMI Pad 2,,Phone,,5.5
+2604ERP4DI,,Xiaomi,,REDMI Pad 2,,Phone,,5.5
+2604ERP4DC,,Xiaomi,,REDMI Pad 2 SE,,Phone,,5.5
+25079RPDCC,,Xiaomi,,REDMI K Pad China,,Phone,,5.5
+26048RP6AC,,Xiaomi,,REDMI K Pad 2 China,,Phone,,5.5
 2405CPCFBG,,Xiaomi,,POCO Pad,,Phone,,5.5
 24074PCD2I,,Xiaomi,,POCO Pad,,Phone,,5.5
 25099RP08G,,Xiaomi,,POCO Pad X1 Global,,Phone,,5.5
 2509ARPBDG,,Xiaomi,,POCO Pad M1 Global,,Phone,,5.5
+2603APC14G,,Xiaomi,,POCO Pad C1 Global,,Phone,,5.5
 FYJ01QP,,Xiaomi,,Xiaomi Mijia Translator,,Phone,,5.5
 21051191C,,Xiaomi,,Xiaomi CyberDog Bio-inspired Quadruped Robot,,Phone,,5.5
-2503CVPC6C,,Xiaomi,,Xiaomi YU7 Back Row Mobile Control Screen,,Phone,,5.5
+2405AVPB7C,,Xiaomi,,Xiaomi EV Cockpit,,Phone,,5.5
+25033VP3FC,,Xiaomi,,Xiaomi EV Cockpit,,Phone,,5.5
+2503CVPC6C,,Xiaomi,,Xiaomi EV Back Row Mobile Control Screen,,Phone,,5.5
 E2104 E2105,,Sony,,Xperia E4,,Phone,,5.5
 E2115,,Sony,,Xperia E4 dual,,Phone,,5.5
 E2114,,Sony,,Xperia E4 dual Brazil,,Phone,,5.5
@@ -9779,6 +10379,7 @@ MRK-BD00,,Huawei,,Hi nova 10 SE,,Phone,,5.5
 MIZ-BD00,,Huawei,,Hi nova 11,,Phone,,5.5
 SUP-BD00,,Huawei,,Hi nova 12 SE,,Phone,,5.5
 SPR-BD00,,Huawei,,Hi nova 12z,,Phone,,5.5
+BRO-W00,,Huawei,,Hi MatePad,,Phone,,5.5
 F810,,Huawei,,雷鸟 FF1,,Phone,,5.5
 NAT-TN70,,Huawei,,TD Tech N8 Pro,,Phone,,5.5
 TDT-MA01,,Huawei,,TD Tech M40,,Phone,,5.5
@@ -9795,7 +10396,6 @@ JLG-AN80,,Huawei,,Hi 畅享 80 GT,,Phone,,5.5
 SHR-AN00,,Huawei,,Hi 畅享 80 Pro,,Phone,,5.5
 SNP-AN00,,Huawei,,Hi 畅享 80 Plus,,Phone,,5.5
 CHE-AN00,,Huawei,,WIKO X70,,Phone,,5.5
-BRO-W00,,Huawei,,Hi MatePad,,Phone,,5.5
 MASH-16,,Huawei,,Hi MateBook 14,,Phone,,5.5
 MASH-32,,Huawei,,Hi MateBook 14,,Phone,,5.5
 MASI-16,,Huawei,,Hi MateBook 14 酷睿 Ultra 2,,Phone,,5.5
@@ -9840,9 +10440,9 @@ RMX3521,,Realme,,realme 9,,Phone,,5.5
 RMX3491,,Realme,,realme 9i India,,Phone,,5.5
 RMX3492,,Realme,,realme 9i,,Phone,,5.5
 RMX3493,,Realme,,realme 9i EU,,Phone,,5.5
-RMX3612,,Realme,,realme 9i,,Phone,,5.5
 RMX3388,,Realme,,realme 9,,Phone,,5.5
 RMX3474,,Realme,,realme 9,,Phone,,5.5
+RMX3612,,Realme,,realme 9i,,Phone,,5.5
 RMX3471,,Realme,,realme 9 Pro,,Phone,,5.5
 RMX3472,,Realme,,realme 9 Pro,,Phone,,5.5
 RMX3392,,Realme,,realme 9 Pro+,,Phone,,5.5
@@ -9883,8 +10483,10 @@ RMX5101,,Realme,,realme 15 Pro,,Phone,,5.5
 RMX5111,,Realme,,realme 15T,,Phone,,5.5
 RMX5000,,Realme,,realme 15,,Phone,,5.5
 RMX5250,,Realme,,realme 15x,,Phone,,5.5
+RMX5171,,Realme,,realme 16,,Phone,,5.5
 RMX5120,,Realme,,realme 16 Pro,,Phone,,5.5
 RMX5131,,Realme,,realme 16 Pro+,,Phone,,5.5
+RMX5268,,Realme,,realme 16T,,Phone,,5.5
 RMX1901,,Realme,,realme X,,Phone,,5.5
 RMX1921,,Realme,,realme XT Global,,Phone,,5.5
 RMX1922,,Realme,,realme XT India,,Phone,,5.5
@@ -9909,12 +10511,14 @@ RMX3301,,Realme,,realme GT 2 Pro,,Phone,,5.5
 RMX3561,,Realme,,realme GT NEO 3,,Phone,,5.5
 RMX3563,,Realme,,realme GT NEO 3 150W,,Phone,,5.5
 RMX3371,,Realme,,realme GT NEO 3T,,Phone,,5.5
+RMX3701,,Realme,,realme GT Neo5 SE,,Phone,,5.5
 RMX3709,,Realme,,realme GT 3 240W,,Phone,,5.5
 RMX3851,,Realme,,realme GT 6,,Phone,,5.5
 RMX3853,,Realme,,realme GT 6T,,Phone,,5.5
 RMX5061,,Realme,,realme GT 7,,Phone,,5.5
 RMX5085,,Realme,,realme GT 7T,,Phone,,5.5
 RMX5011,,Realme,,realme GT 7 Pro,,Phone,,5.5
+RMX5210,,Realme,,realme GT 8 Pro,,Phone,,5.5
 RMX1805,,Realme,,realme C1,,Phone,,5.5
 RMX1941 RMX1942 RMX1943 RMX1945 RMX1946,,Realme,,realme C2,,Phone,,5.5
 RMX2020 RMX2021 RMX2022,,Realme,,realme C3 Global,,Phone,,5.5
@@ -9959,12 +10563,17 @@ RMX3941,,Realme,,realme C75,,Phone,,5.5
 RMX3943,,Realme,,realme C75,,Phone,,5.5
 RMX3963,,Realme,,realme C75,,Phone,,5.5
 RMX5020,,Realme,,realme C75x,,Phone,,5.5
+RMX5256,,Realme,,realme C83,,Phone,,5.5
+RMX5566,,Realme,,realme C85,,Phone,,5.5
 RMX5253,,Realme,,realme C85,,Phone,,5.5
 RMX5555,,Realme,,realme C85 Pro,,Phone,,5.5
+RMX5258,,Realme,,realme C100,,Phone,,5.5
+RMX5377,,Realme,,realme C100i,,Phone,,5.5
 RMX3834,,Realme,,realme Note 50,,Phone,,5.5
 RMX3933,,Realme,,realme Note 60,,Phone,,5.5
 RMX3938,,Realme,,realme Note 60x,,Phone,,5.5
 RMX5313,,Realme,,realme Note 70,,Phone,,5.5
+RMX5388,,Realme,,realme Note 80,,Phone,,5.5
 RMX1831 RMX1833,,Realme,,realme U1,,Phone,,5.5
 RMX3870,,Realme,,realme P1,,Phone,,5.5
 RMX3844,,Realme,,realme P1 Pro,,Phone,,5.5
@@ -9978,6 +10587,9 @@ RMX3943,,Realme,,realme P3,,Phone,,5.5
 RMX5110,,Realme,,realme P4,,Phone,,5.5
 RMX5116,,Realme,,realme P4 Pro,,Phone,,5.5
 RMX5108,,Realme,,realme P4x,,Phone,,5.5
+RMX5107,,Realme,,realme P4 Power,,Phone,,5.5
+RMX5313,,Realme,,realme P4,,Phone,,5.5
+RMX5261,,Realme,,realme P4,,Phone,,5.5
 RMX2002,,Realme,,realme Narzo Indonesia,,Phone,,5.5
 RMX2040,,Realme,,realme Narzo 10 India,,Phone,,5.5
 RMX2020,,Realme,,realme Narzo 10A India,,Phone,,5.5
@@ -10017,6 +10629,8 @@ RMX3944,,Realme,,realme NARZO 80x,,Phone,,5.5
 RMX3945,,Realme,,realme NARZO 80,,Phone,,5.5
 RMX5111,,Realme,,realme NARZO 90,,Phone,,5.5
 RMX5264,,Realme,,realme NARZO 90x,,Phone,,5.5
+RMX5107,,Realme,,realme NARZO Power,,Phone,,5.5
+RMX5261,,Realme,,realme NARZO 100,,Phone,,5.5
 RMP2102,,Realme,,realme Pad,,Phone,,5.5
 RMP2103,,Realme,,realme Pad,,Phone,,5.5
 RMP2105,,Realme,,realme Pad mini,,Phone,,5.5
@@ -10026,6 +10640,8 @@ RMP2108,,Realme,,realme Pad X,,Phone,,5.5
 RMP2204,,Realme,,realme Pad 2,,Phone,,5.5
 RMP2205,,Realme,,realme Pad 2,,Phone,,5.5
 RMP2402,,Realme,,realme Pad 2,,Phone,,5.5
+RMP2501,,Realme,,realme Pad 3,,Phone,,5.5
+RMP2502,,Realme,,realme Pad 3,,Phone,,5.5
 GT-I9000,,Samsung,,Galaxy S,,Phone,,5.5
 GT-I9008 GT-I9008L GT-I9018,,Samsung,,Galaxy S,,Phone,,5.5
 SCH-i909,,Samsung,,Galaxy S,,Phone,,5.5
@@ -10097,6 +10713,9 @@ SM-S9310,,Samsung,,Galaxy S25,,Phone,,5.5
 SM-S9360,,Samsung,,Galaxy S25+,,Phone,,5.5
 SM-S9370,,Samsung,,Galaxy S25 Edge,,Phone,,5.5
 SM-S9380,,Samsung,,Galaxy S25 Ultra,,Phone,,5.5
+SM-S9420,,Samsung,,Galaxy S26,,Phone,,5.5
+SM-S9470,,Samsung,,Galaxy S26+,,Phone,,5.5
+SM-S9480,,Samsung,,Galaxy S26 Ultra,,Phone,,5.5
 GT-I9220,,Samsung,,Galaxy Note,,Phone,,5.5
 GT-I9228,,Samsung,,Galaxy Note,,Phone,,5.5
 SCH-I889,,Samsung,,Galaxy Note,,Phone,,5.5
@@ -10182,6 +10801,7 @@ SM-A5360,,Samsung,,Galaxy A53,,Phone,,5.5
 SM-A5460,,Samsung,,Galaxy A54,,Phone,,5.5
 SM-A5560,,Samsung,,Galaxy A55,,Phone,,5.5
 SM-A5660,,Samsung,,Galaxy A56,,Phone,,5.5
+SM-A5760,,Samsung,,Galaxy A57,,Phone,,5.5
 SM-E5260,,Samsung,,Galaxy F52,,Phone,,5.5
 SM-M3070,,Samsung,,Galaxy M30s,,Phone,,5.5
 SM-C5000,,Samsung,,Galaxy C5,,Phone,,5.5

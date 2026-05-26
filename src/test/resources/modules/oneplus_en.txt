@@ -177,10 +177,18 @@ PLR110: OnePlus Ace 6T China
 CPH2767: OnePlus 15R India
 CPH2769: OnePlus 15R Europe / Global
 CPH2771: OnePlus 15R North America
-OnePlus Turbo 6 (volkswagen):
+OnePlus 15T (fairlady):
+PLZ110: OnePlus 15T China
+OnePlus Ace 6 Ultra:
+PMB110: OnePlus Ace 6 Ultra China
+OnePlus Turbo 6 / OnePlus Nord 6 (volkswagen):
 PLU110: OnePlus Turbo 6 China
-OnePlus Turbo 6V (prado):
+CPH2793: OnePlus Nord 6 India
+CPH2795: OnePlus Nord 6 Global
+OnePlus Turbo 6V / OnePlus Nord CE 6 (prado):
 PLY110: OnePlus Turbo 6V China
+CPH2805: OnePlus Nord CE 6 India
+CPH2807: OnePlus Nord CE 6 Global
 OnePlus Nord (avicii):
 AC2001: OnePlus Nord India
 AC2003: OnePlus Nord Europe / Global
@@ -219,6 +227,8 @@ CPH2621: OnePlus Nord CE 4 Lite Europe / Global
 OnePlus Nord CE 5 (honda):
 CPH2717: OnePlus Nord CE 5 India
 CPH2719: OnePlus Nord CE 5 Global
+OnePlus Nord CE 6 Lite:
+CPH2943: OnePlus Nord CE 6 Lite India
 OnePlus Nord N10 (billie8):
 BE2025: OnePlus Nord N10 Metro
 BE2026: OnePlus Nord N10 North America
@@ -247,18 +257,18 @@ OnePlus Tablets/Foldable Phones
 OnePlus Open (hedwig) (~xueying-9~):
 CPH2551: OnePlus Open
 OnePlus Pad (2023) (aries-o):
-OPD2203: OnePlus Pad (2023)
+OPD2203: OnePlus Pad (2023) Global
 OnePlus Pad Go (bluey-o):
 OPD2304: OnePlus Pad Go LTE
 OPD2305: OnePlus Pad Go Wi-Fi
 OnePlus Pad (2024) (dunhuang-o):
-OPD2407: OnePlus Pad (2024)
+OPD2407: OnePlus Pad (2024) China
 OnePlus Pad 2 (2024) / OnePlus Pad Pro (rainbow) (~caihong-o~):
-OPD2404: OnePlus Pad Pro
-OPD2403: OnePlus Pad 2 (2024)
+OPD2404: OnePlus Pad Pro China
+OPD2403: OnePlus Pad 2 (2024) Global
 OnePlus Pad 3 / OnePlus Pad 2 Pro (erhai-o):
-OPD2413: OnePlus Pad 2 Pro
-OPD2415: OnePlus Pad 3
+OPD2413: OnePlus Pad 2 Pro China
+OPD2415: OnePlus Pad 3 Global
 OnePlus Pad Lite:
 OPD2480: OnePlus Pad Lite Wi-Fi
 OPD2481: OnePlus Pad Lite LTE
@@ -266,7 +276,10 @@ OnePlus Pad Go 2:
 OPD2504: OnePlus Pad Go 2 Wi-Fi
 OPD2505: OnePlus Pad Go 2 5G
 OnePlus Pad 2 (2025) (himalaya-o):
-OPD2508: OnePlus Pad 2 (2025)
+OPD2508: OnePlus Pad 2 (2025) China
+OnePlus Pad 3 Pro / OnePlus Pad 4:
+OPD2513: OnePlus Pad 3 Pro China
+OPD2514: OnePlus Pad 4 Global
 OnePlus Wearables
 OnePlus Band (audio):
 W101IN: OnePlus Band India
@@ -285,3 +298,5 @@ OnePlus Watch 3 (chili) (chilie):
 ~OPWW251: OnePlus Watch 3 (China)~
 OPWWE251: OnePlus Watch 3 (Global)
 OPWE242: OnePlus Watch 3 43mm (Global)
+OnePlus Watch 4:
+OPWWE261: OnePlus Watch 4 (Global)

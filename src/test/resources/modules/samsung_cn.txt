@@ -127,6 +127,12 @@ Galaxy S25 Edge (psq):
 SM-S9370: Galaxy S25 Edge
 Galaxy S25 Ultra (pa3q):
 SM-S9380: Galaxy S25 Ultra
+Galaxy S26 (m1q):
+SM-S9420: Galaxy S26
+Galaxy S26+ (m2q):
+SM-S9470: Galaxy S26+
+Galaxy S26 Ultra (m3q):
+SM-S9480: Galaxy S26 Ultra
 Galaxy Note 系列
 Galaxy Note:
 GT-I9220: Galaxy Note 公开版
@@ -287,6 +293,8 @@ Galaxy A55 5G (a55x):
 SM-A5560: Galaxy A55 5G
 Galaxy A56 5G (a56x):
 SM-A5660: Galaxy A56 5G
+Galaxy A57 5G (a57x):
+SM-A5760: Galaxy A57 5G
 Galaxy F 系列
 Galaxy F52 5G (f52x):
 SM-E5260: Galaxy F52 5G
