@@ -2,6 +2,7 @@ package com.tiger.useragent;
 
 import com.tiger.useragent.browser.Browser;
 import com.tiger.useragent.enums.DeviceType;
+import com.tiger.useragent.enums.OsType;
 import com.tiger.useragent.os.Os;
 import com.tiger.useragent.os.OsParser;
 import org.junit.BeforeClass;
@@ -46,6 +47,30 @@ public class OsParserTest {
 
     Os os = parse(uaString);
     assertThat(os.getBrand(), is("Windows"));
+  }
+
+  @Test
+  public void testOpenHarmony() throws IOException {
+    String ua =
+        "Mozilla/5.0 (Phone; OpenHarmony 6.1) AppleWebKit/537.36 (KHTML, like Gecko) "
+            + "Chrome/132.0.0.0 Safari/537.36 ArkWeb/6.0.0.46SP3 Mobile "
+            + "MicroMessenger/8.0.19.41(0xf3801329) Weixin NetType/WIFI Language/zh_CN "
+            + "MMWEBID/1397 MMWEBSDK/202606050006 XWEB/1320225";
+
+    Os os = parse(ua);
+
+    assertThat(os.getBrand(), is("OpenHarmony"));
+    assertThat(os.getFamily(), is("OpenHarmony"));
+    assertThat(os.getMajor(), is("6"));
+    assertThat(os.getMinor(), is("1"));
+    assertThat(os.isMobile(), is(true));
+
+    UserAgentInfo info = new Parser().parse(ua);
+    assertThat(info.getOsName().toString(), is("OpenHarmony"));
+    assertThat(info.getOsDetail().toString(), is("OpenHarmony 6.1"));
+    assertThat(info.getOsType(), is(OsType.OpenHarmony.getValue()));
+    assertThat(info.getIsMobile(), is(true));
+    assertThat(OsType.parseOf("openharmony"), is(OsType.OpenHarmony));
   }
 
   @Test

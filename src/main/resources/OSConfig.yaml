@@ -65,6 +65,11 @@
 ##########
 # Android
 ##########
+- regex: '(OpenHarmony|HarmonyOS) (\d+)\.(\d+)'
+  brand_replacement: 'OpenHarmony'
+  os_replacement: 'OpenHarmony'
+  is_mobile_replacement: 'true'
+
 - regex: '([A,a]ndroid)[/\- ]?(\d+)(?:[.\-]([a-z0-9]+))?'
   is_mobile_replacement: 'true'
 

@@ -9,7 +9,8 @@ public enum OsType {
   WinPhone(3, "winphone"),
   Windows(4, "windows"),
   Linux(5, "linux"),
-  Chrome(6, "chrome os");
+  Chrome(6, "chrome os"),
+  OpenHarmony(7, "openharmony");
 
   OsType(final int value, final String name) {
     this.value = value;
